@@ -1,0 +1,12 @@
+向前走路版：角色朝画面前方（下方）走近镜头，3.6 秒走六步，随后停下。
+角色的根骨实际移动 210 像素；显示大小从 65% 增加到 95%，用于表现走近。固定地面用于观察移动距离。
+
+walk_forward.gif / walk_forward.mp4：直接观看；包含终点短暂停留。
+walk_forward.html：可暂停、调速、显示骨骼与网格；走到终点后点击重播。
+walk_forward_transparent.webp：保留透明背景的向前移动动画。
+walk_forward_bones.gif：同一动作叠加骨骼。
+image.json + image.atlas + image.png：新增 walk_forward 的 Spine 风格动画，含根骨位移和缩放。未在官方 Spine 编辑器验证导入。
+image.tscn / godot_project：新增并自动播放 walk_forward 的 Godot 4 场景，包含根骨位移与缩放；工程入口为 godot_project/project.godot。场景已做静态检查，未在 Godot 引擎中运行验证。
+image.rig.json：在原工具中选择 walk_forward，可播放包含根骨向前位移的骨骼动作。原工具格式不包含缩放轨道，因此走近镜头的大小变化以网页、GIF、Spine 风格文件或 Godot 场景为准。
+
+原图、原始压缩包和上一版预览均保留。新动作沿用经过修正的腿部弯曲方向，并按步频推进位置。检查 241 个姿势，没有三角形翻转。
