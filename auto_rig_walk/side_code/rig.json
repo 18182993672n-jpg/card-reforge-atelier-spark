@@ -1,0 +1,113 @@
+{
+  "sourceSize": [
+    326,
+    640
+  ],
+  "root": [
+    172,
+    473
+  ],
+  "sourceGround": 640,
+  "legs": {
+    "near": {
+      "hip": [
+        184,
+        469
+      ],
+      "knee": [
+        207,
+        539
+      ],
+      "ankle": [
+        195,
+        586
+      ],
+      "sole": 639.5
+    },
+    "far": {
+      "hip": [
+        127,
+        456
+      ],
+      "knee": [
+        119,
+        536
+      ],
+      "ankle": [
+        121,
+        587
+      ],
+      "sole": 631.5
+    }
+  },
+  "arm": {
+    "shoulder": [
+      182,
+      311
+    ],
+    "elbow": [
+      207,
+      358
+    ],
+    "wrist": [
+      157,
+      402
+    ]
+  },
+  "parts": {
+    "nearThigh": {
+      "x": 156,
+      "y": 473,
+      "width": 75,
+      "height": 85
+    },
+    "nearShin": {
+      "x": 174,
+      "y": 537,
+      "width": 52,
+      "height": 54
+    },
+    "nearBoot": {
+      "x": 150,
+      "y": 574,
+      "width": 81,
+      "height": 66
+    },
+    "farThigh": {
+      "x": 77,
+      "y": 454,
+      "width": 74,
+      "height": 104
+    },
+    "farShin": {
+      "x": 103,
+      "y": 535,
+      "width": 65,
+      "height": 61
+    },
+    "farBoot": {
+      "x": 68,
+      "y": 574,
+      "width": 87,
+      "height": 61
+    },
+    "upperArm": {
+      "x": 162,
+      "y": 296,
+      "width": 79,
+      "height": 78
+    },
+    "forearm": {
+      "x": 134,
+      "y": 349,
+      "width": 93,
+      "height": 69
+    },
+    "body": {
+      "x": 0,
+      "y": 0,
+      "width": 326,
+      "height": 554
+    }
+  }
+}

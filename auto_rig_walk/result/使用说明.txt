@@ -1,0 +1,24 @@
+绑定检查结论：基本成功，可以由骨骼带动原图，但原包的 walk 动作需要调整。
+
+检查了 24 根骨骼、558 个顶点、791 个三角形。所有骨骼引用有效，顶点权重之和约为 1，初始姿势复原误差小于 0.000001 像素。
+原包 GIF 是待机；实际播放原包 walk 时，膝盖 IK 反向弯曲，裤腿和衣摆明显拉扯。检查 49 个采样姿势，最多 19 个三角形翻转。
+新动作 walk_preview 保持原骨骼、原网格和原权重，修正膝盖方向，用 1.2 秒的小步走路循环。左右脚交替抬起、脚底方向稳定、重心轻微摆动。相同采样检查未发生三角形翻转，首尾姿势一致。对烘焙后的导出动作进一步检查了 241 个姿势，也没有三角形翻转。网页渲染已检查通过。
+
+观看：
+1. walk.gif：双击即可看走路循环。
+2. walk_bones.gif：同一动作叠加骨骼，便于观察绑定。
+3. walk_preview.html：用现代浏览器打开，可暂停、调速、显示骨骼/网格、对比原包 walk。无需联网。
+4. walk.mp4：7.2 秒视频，包含 6 个循环。
+
+使用素材：
+- walk_transparent.webp：保留透明背景的动画。
+- transparent_frames/：30 张透明 PNG，480×720，25 fps，1.2 秒。
+- walk_spritesheet.png / .json：6 列 × 5 行的帧图及描述。
+- image.rig.json：在 GameImageToolkit 中重新打开，选择 walk_preview；已烘焙动作，footIk=false。
+- image.json + image.atlas + image.png：新增 walk_preview 的 Spine 风格导出，保留原有动作。未在官方 Spine 编辑器内验证导入。
+- image.tscn：Godot 4 场景，新增并自动播放 walk_preview。与 image.png 一起放入项目 res://auto_rig/。
+- godot_project/project.godot：最小 Godot 4 工程。场景内的动画节点路径、关键帧及权重数组已做静态检查；本次未在 Godot 引擎中运行验证。
+
+限制：本角色来自单张正面图，腿部与衣摆共用一个网格，脚骨轴心接近鞋底而非脚踝。因此这一版使用小步原地走路。要做明显的大步、侧身和前后遮挡，需要把腿、鞋和衣摆拆成独立图层，再调整脚踝轴心及局部权重。
+
+原压缩包未修改。binding_check.json 为检查数据，original_walk_contact.png 与 walk_contact.png 为动作对比。
