@@ -1,0 +1,19 @@
+Use case: stylized-concept.
+Asset type: ONE transparent PNG game walk sprite sheet, exactly SEVEN full-body frames in ONE horizontal row.
+Input image 1: strict seven-frame pose-and-order template, a brown-hatted adventurer facing screen LEFT. Use only its movement and layout, not its identity or outfit.
+Input image 2: character identity and visual-style reference; preserve this character's complete appearance.
+Scene/backdrop: truly transparent RGBA canvas, no painted black/white background, no checkerboard, no floor or cast shadow.
+Composition: seven evenly spaced cells with consistent scale, same torso anchor within each cell and generous separation. All hats, cape, hair, tails, ornaments and feet must fit without cropping or overlap. Side / slight three-quarter view facing LEFT in every frame, same angle as input image 1; do not turn frontal or mirror.
+Transfer the poses from input image 1 individually in exact left-to-right order:
+F1: neutral standing, feet together on the baseline.
+F2: small starting step; frontward shoe toward screen left and slightly lifted, other shoe behind; match the original arm positions.
+F3: broad stride; leading shoe extends left with toe tipped upward and visible sole edge, trailing leg extends right; match exact leg overlap and hands from template frame 3.
+F4: one shoe supports under the body, rear leg bends and rear shoe lifts up behind to screen right; match template frame 4 arm positions.
+F5: next broad stride, leading shoe forward left and other leg stretched back right; reproduce frame 5's own leg overlap and arm positions rather than duplicate frame 3.
+F6: supporting shoe below torso, trailing knee bent and trailing shoe raised behind; reproduce frame 6's own hands and leg overlap rather than duplicate frame 4.
+F7: return to the feet-together neutral standing pose resembling frame 1.
+The source image governs pose details; do not invent anatomical left/right labels from the side silhouette. Match source reference frames even when two broad-stride or lifted-rear-foot silhouettes look similar. Feet keep the side-view orientation; do not rotate the soles to face the camera as in a frontal walking sheet.
+Identity constraints: same face, head/body proportions, costume structure, colors, footwear, ornament count and equipment sides across all seven frames. Match input image 2's own pixel-art / painterly chibi treatment without redesign. Only tiny vertical body bob is allowed. Hair, fabric, tails and hanging accessories may move naturally but must not obscure the stepping shoe information. No extra limbs, fused boots, identity drift, labels, numbers, grid lines or watermark.
+
+Character identity: Preserve her dark brown and red flowing hair, red eyes, fox ears with white inner fur, red blossom and gold hairpins, red tassels, red-and-black floral kimono, gold ornaments, long voluminous red-and-brown fox tail and original open-toe heeled sandals. Preserve the original outfit coverage, opening and silhouette without adding exposure. Show the stepping footwear through existing garment openings and move the tail coherently.
+Variant constraint: Create an alternative complete rendering of the same seven exact poses, with slight natural cloth and hair follow-through. Keep identity, costume, framing, proportions and pose order unchanged.

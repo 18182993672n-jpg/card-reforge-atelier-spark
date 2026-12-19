@@ -1,0 +1,62 @@
+{
+  "a": {
+    "path": "./output\\customer-one\\2-1-2-a.png",
+    "width": 370,
+    "height": 619,
+    "scale": 0.327217125382263
+  },
+  "b": {
+    "path": "./output\\customer-one\\2-1-2-b.png",
+    "width": 370,
+    "height": 622,
+    "scale": 0.39263803680981596
+  },
+  "c0": {
+    "path": "./output\\customer-one\\2-1-2-c-0.png",
+    "width": 1636,
+    "height": 623,
+    "scale": 0.34
+  },
+  "c1": {
+    "path": "./output\\customer-one\\2-1-2-c-1.png",
+    "width": 260,
+    "height": 442,
+    "scale": 0.4
+  },
+  "c2": {
+    "path": "./output\\customer-one\\2-1-2-c-2.png",
+    "width": 260,
+    "height": 442,
+    "scale": 0.4
+  },
+  "c3": {
+    "path": "./output\\customer-one\\2-1-2-c-3.png",
+    "width": 260,
+    "height": 442,
+    "scale": 0.4
+  },
+  "c4": {
+    "path": "./output\\customer-one\\2-1-2-c-4.png",
+    "width": 260,
+    "height": 442,
+    "scale": 0.4
+  },
+  "c5": {
+    "path": "./output\\customer-one\\2-1-2-c-5.png",
+    "width": 260,
+    "height": 442,
+    "scale": 0.4
+  },
+  "c6": {
+    "path": "./output\\customer-one\\2-1-2-c-6.png",
+    "width": 260,
+    "height": 442,
+    "scale": 0.4
+  },
+  "c7": {
+    "path": "./output\\customer-one\\2-1-2-c-7.png",
+    "width": 260,
+    "height": 442,
+    "scale": 0.4
+  }
+}

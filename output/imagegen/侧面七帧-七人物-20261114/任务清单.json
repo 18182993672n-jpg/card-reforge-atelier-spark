@@ -1,0 +1,312 @@
+{
+  "status": "prepared_not_generated",
+  "requested_characters": 7,
+  "variants_per_character": 3,
+  "requested_images": 21,
+  "frames_per_image": 7,
+  "background": "true RGBA transparency",
+  "facing": "screen left, same side / three-quarter angle as reference",
+  "image_generation_tool_available": false,
+  "references": [
+    {
+      "name": "动作模板",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "size": [
+        1882,
+        627
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 633370,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "name": "01-白发女法师",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\01-白发女法师.png",
+      "size": [
+        370,
+        622
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 69718,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "name": "02-白帽骑士",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\02-白帽骑士.png",
+      "size": [
+        398,
+        689
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 107630,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "name": "03-紫衣持牌法师",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\03-紫衣持牌法师.png",
+      "size": [
+        325,
+        638
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 63858,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "name": "04-红黑狐耳人物",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\04-红黑狐耳人物.png",
+      "size": [
+        426,
+        657
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 76399,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "name": "05-骷髅旅人",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\05-骷髅旅人.png",
+      "size": [
+        317,
+        599
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 71558,
+      "alpha_extrema": [
+        0,
+        254
+      ]
+    },
+    {
+      "name": "06-红帽木偶旅人",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\06-红帽木偶旅人.png",
+      "size": [
+        342,
+        529
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 61052,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "name": "07-金星帽少年法师",
+      "file": "./walk-reference\\侧面朝左-七帧-20261114\\07-金星帽少年法师.png",
+      "size": [
+        349,
+        492
+      ],
+      "mode": "RGBA",
+      "transparent_pixels": 74339,
+      "alpha_extrema": [
+        0,
+        254
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "character": "01-白发女法师",
+      "status": "prepared_not_generated",
+      "pose_reference": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "identity_reference": "./walk-reference\\侧面朝左-七帧-20261114\\01-白发女法师.png",
+      "variants": [
+        {
+          "version": "A",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\01-白发女法师\\01-白发女法师-A-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\01-白发女法师\\01-白发女法师-A-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "B",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\01-白发女法师\\01-白发女法师-B-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\01-白发女法师\\01-白发女法师-B-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "C",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\01-白发女法师\\01-白发女法师-C-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\01-白发女法师\\01-白发女法师-C-七帧-透明.png",
+          "status": "not_generated"
+        }
+      ]
+    },
+    {
+      "character": "02-白帽骑士",
+      "status": "prepared_not_generated",
+      "pose_reference": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "identity_reference": "./walk-reference\\侧面朝左-七帧-20261114\\02-白帽骑士.png",
+      "variants": [
+        {
+          "version": "A",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\02-白帽骑士\\02-白帽骑士-A-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\02-白帽骑士\\02-白帽骑士-A-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "B",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\02-白帽骑士\\02-白帽骑士-B-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\02-白帽骑士\\02-白帽骑士-B-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "C",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\02-白帽骑士\\02-白帽骑士-C-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\02-白帽骑士\\02-白帽骑士-C-七帧-透明.png",
+          "status": "not_generated"
+        }
+      ]
+    },
+    {
+      "character": "03-紫衣持牌法师",
+      "status": "prepared_not_generated",
+      "pose_reference": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "identity_reference": "./walk-reference\\侧面朝左-七帧-20261114\\03-紫衣持牌法师.png",
+      "variants": [
+        {
+          "version": "A",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\03-紫衣持牌法师\\03-紫衣持牌法师-A-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\03-紫衣持牌法师\\03-紫衣持牌法师-A-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "B",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\03-紫衣持牌法师\\03-紫衣持牌法师-B-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\03-紫衣持牌法师\\03-紫衣持牌法师-B-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "C",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\03-紫衣持牌法师\\03-紫衣持牌法师-C-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\03-紫衣持牌法师\\03-紫衣持牌法师-C-七帧-透明.png",
+          "status": "not_generated"
+        }
+      ]
+    },
+    {
+      "character": "04-红黑狐耳人物",
+      "status": "prepared_not_generated",
+      "pose_reference": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "identity_reference": "./walk-reference\\侧面朝左-七帧-20261114\\04-红黑狐耳人物.png",
+      "variants": [
+        {
+          "version": "A",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\04-红黑狐耳人物\\04-红黑狐耳人物-A-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\04-红黑狐耳人物\\04-红黑狐耳人物-A-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "B",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\04-红黑狐耳人物\\04-红黑狐耳人物-B-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\04-红黑狐耳人物\\04-红黑狐耳人物-B-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "C",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\04-红黑狐耳人物\\04-红黑狐耳人物-C-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\04-红黑狐耳人物\\04-红黑狐耳人物-C-七帧-透明.png",
+          "status": "not_generated"
+        }
+      ]
+    },
+    {
+      "character": "05-骷髅旅人",
+      "status": "prepared_not_generated",
+      "pose_reference": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "identity_reference": "./walk-reference\\侧面朝左-七帧-20261114\\05-骷髅旅人.png",
+      "variants": [
+        {
+          "version": "A",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\05-骷髅旅人\\05-骷髅旅人-A-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\05-骷髅旅人\\05-骷髅旅人-A-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "B",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\05-骷髅旅人\\05-骷髅旅人-B-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\05-骷髅旅人\\05-骷髅旅人-B-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "C",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\05-骷髅旅人\\05-骷髅旅人-C-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\05-骷髅旅人\\05-骷髅旅人-C-七帧-透明.png",
+          "status": "not_generated"
+        }
+      ]
+    },
+    {
+      "character": "06-红帽木偶旅人",
+      "status": "prepared_not_generated",
+      "pose_reference": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "identity_reference": "./walk-reference\\侧面朝左-七帧-20261114\\06-红帽木偶旅人.png",
+      "variants": [
+        {
+          "version": "A",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\06-红帽木偶旅人\\06-红帽木偶旅人-A-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\06-红帽木偶旅人\\06-红帽木偶旅人-A-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "B",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\06-红帽木偶旅人\\06-红帽木偶旅人-B-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\06-红帽木偶旅人\\06-红帽木偶旅人-B-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "C",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\06-红帽木偶旅人\\06-红帽木偶旅人-C-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\06-红帽木偶旅人\\06-红帽木偶旅人-C-七帧-透明.png",
+          "status": "not_generated"
+        }
+      ]
+    },
+    {
+      "character": "07-金星帽少年法师",
+      "status": "prepared_not_generated",
+      "pose_reference": "./walk-reference\\侧面朝左-七帧-20261114\\动作模板.png",
+      "identity_reference": "./walk-reference\\侧面朝左-七帧-20261114\\07-金星帽少年法师.png",
+      "variants": [
+        {
+          "version": "A",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\07-金星帽少年法师\\07-金星帽少年法师-A-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\07-金星帽少年法师\\07-金星帽少年法师-A-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "B",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\07-金星帽少年法师\\07-金星帽少年法师-B-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\07-金星帽少年法师\\07-金星帽少年法师-B-七帧-透明.png",
+          "status": "not_generated"
+        },
+        {
+          "version": "C",
+          "prompt_file": "./output\\imagegen\\侧面七帧-七人物-20261114\\07-金星帽少年法师\\07-金星帽少年法师-C-生成提示.txt",
+          "planned_output": "./output\\imagegen\\侧面七帧-七人物-20261114\\07-金星帽少年法师\\07-金星帽少年法师-C-七帧-透明.png",
+          "status": "not_generated"
+        }
+      ]
+    }
+  ],
+  "default_script_environment_OPENAI_API_KEY_configured": false,
+  "codex_uses_custom_api_provider": true,
+  "configured_provider_key_available_to_scripts": true,
+  "configured_provider_image_api_support": "not_verified"
+}

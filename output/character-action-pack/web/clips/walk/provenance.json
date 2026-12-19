@@ -1,0 +1,228 @@
+{
+  "schema": "video2dsprite.provenance.v1",
+  "tool": "engine_export.py",
+  "version": "0.6.0",
+  "params": {
+    "name": "walk",
+    "formats": [
+      "packed",
+      "png",
+      "webm"
+    ],
+    "maxSide": 448,
+    "cropUnion": false,
+    "fps": null,
+    "loopPolicy": "cycle",
+    "tiers": [],
+    "resampler": "lanczos",
+    "pixelArt": false,
+    "key": [
+      255,
+      0,
+      255
+    ],
+    "keySource": "registration",
+    "allowKeyResidue": false,
+    "crfWebm": 20,
+    "crfPacked": 16,
+    "sourceSize": null,
+    "sourceAnchor": null,
+    "actionPadding": null,
+    "tickExpansion": null,
+    "engineExport": "3.0.0"
+  },
+  "inputs": [
+    {
+      "path": "frame_000035.png",
+      "sha256": "f7a0d336a7047cc69dbd76a9f91cab93c10239eecea7c69d1c0f06c573190343",
+      "bytes": 92008,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000036.png",
+      "sha256": "a7737b8521207673cb87526639f2834461732487889b657222b29f2d5e119671",
+      "bytes": 90507,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000037.png",
+      "sha256": "7b57dc1fe947a5bc716608a8eeb113210fdbad0b6507938afb260d004861f88b",
+      "bytes": 89597,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000038.png",
+      "sha256": "7002bfb25bf2f9d0aad0a339deef85dc6566efad3615e17e8dc74b46a1346f33",
+      "bytes": 88706,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000039.png",
+      "sha256": "dc2cb91574e8fb215b232818b0027d8671f7e886637d3415ed57a589464af3e4",
+      "bytes": 88963,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000040.png",
+      "sha256": "830b0d59ce8ae96ec69722f675e1a8c7a92dd4ff53d05f93768a8018899df123",
+      "bytes": 91387,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000041.png",
+      "sha256": "eef6ae2e6297cf396a42528510e33b10743e545ce5acd291d4c04270d2ed29b8",
+      "bytes": 89496,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000042.png",
+      "sha256": "b332074a10f46b47ff700884e71cf346d882ff413b21deffb52bc864dee6e833",
+      "bytes": 89502,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000043.png",
+      "sha256": "1fd8022e4e2c3b9a13d0d4616e23a96361b852a320a1df35211f0dd8794b09d0",
+      "bytes": 89335,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000044.png",
+      "sha256": "173372b03b7dc0d605f2cf20a5633c0420416b27eac189a07717b87f78255a45",
+      "bytes": 89425,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000045.png",
+      "sha256": "c6c85bac1d0816121185517e6e0077f46e263c30bd2360d298284f4386189d8f",
+      "bytes": 89924,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000046.png",
+      "sha256": "f21d92eff13f9dd37dba05ad5bcf5313e6bb43ec7d2942d276b64e077da8950b",
+      "bytes": 91005,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000047.png",
+      "sha256": "b37321ef94ce975ece4aac1e63d3818ff3bd2f01ae301041c21d82f9f7700168",
+      "bytes": 91750,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000048.png",
+      "sha256": "dc87618dfc8a8aedbb041eac39c8987c0bae7ace58c8e7bf497ff8a5bb2bac41",
+      "bytes": 92743,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000049.png",
+      "sha256": "3a2ea52286c35a04955f91a4a2db419359d805f0b766ebc0b448c4a043071c7f",
+      "bytes": 94033,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000050.png",
+      "sha256": "bd117e5b234948398cb86b9873ee6e96d810539695315300f7e85421546b085a",
+      "bytes": 96611,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000051.png",
+      "sha256": "3284f8a7a8f85005b5193c57f8777dd8e0bbcc31da54b9730396364172e7cfaf",
+      "bytes": 94719,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000052.png",
+      "sha256": "c6c9c6a69899b7b1d76f9ed084ac1ef7becd78c07c8eec3fca00c8e8c52895cd",
+      "bytes": 94773,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000053.png",
+      "sha256": "857ae25b0f315961835b555b0700ae6c5f6a018350f389d74b68aa7339da0679",
+      "bytes": 94775,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000054.png",
+      "sha256": "283588081657dfdf81a189dff3d54946b7c72a739b6ce3fcf1a1431b023af5bd",
+      "bytes": 93434,
+      "role": "frame"
+    },
+    {
+      "path": "selection.json",
+      "sha256": "41709e407a9a1764e3e9f38b52414023722dff55f7dedc5ea14744f7d8af920b",
+      "bytes": 3165,
+      "role": "selection"
+    },
+    {
+      "path": "registration.json",
+      "sha256": "539a14664de20e7b6f8401043e17cc6d86ec8e02cf27c66bffb46daa76035b6b",
+      "bytes": 44041,
+      "role": "registration"
+    },
+    {
+      "path": "review-verdict.json",
+      "sha256": "7dd1244dc09f7f6fc2beb8001f6da63334e62045c92e0c1ec0630c034ff149b0",
+      "bytes": 184,
+      "role": "review"
+    }
+  ],
+  "inputDigest": "ff73686901d706c9c0d0dea7cde37509edd5a67a50a3becda65300928752a727",
+  "libraries": {
+    "forge_core": "1.1",
+    "forge_matte": "1.1",
+    "forge_av": "1"
+  },
+  "inputDirectory": "../../../../../tmp/character-action-work/walk/registered/frames",
+  "renderer": {
+    "name": "ffmpeg",
+    "version": "8.1.1-full_build-www.gyan.dev"
+  },
+  "selection": {
+    "schema": "forge-frame-selection/v2",
+    "start": 35,
+    "endExclusive": 55,
+    "status": "selected-needs-visual-review",
+    "method": "Authored two-step period measured with gait_loop.sequence_seam and classify_window",
+    "loopPolicy": "cycle",
+    "sha256": "41709e407a9a1764e3e9f38b52414023722dff55f7dedc5ea14744f7d8af920b"
+  },
+  "registration": {
+    "mode": "construction",
+    "registrationSha256": "539a14664de20e7b6f8401043e17cc6d86ec8e02cf27c66bffb46daa76035b6b",
+    "jobSha256": "985172831eea1de0765bcd2de321e7876c192f5d05a2b017cbe37ce347c63848",
+    "baseSize": [
+      384,
+      448
+    ],
+    "baseAnchor": [
+      192.0,
+      416.0
+    ],
+    "padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sourceSize": [
+      384,
+      448
+    ],
+    "sourceAnchor": [
+      192.0,
+      416.0
+    ]
+  },
+  "review": {
+    "status": "accepted",
+    "reviewedSha256": "41709e407a9a1764e3e9f38b52414023722dff55f7dedc5ea14744f7d8af920b",
+    "boundTo": "selection",
+    "issues": 0,
+    "sha256": "7dd1244dc09f7f6fc2beb8001f6da63334e62045c92e0c1ec0630c034ff149b0"
+  }
+}
