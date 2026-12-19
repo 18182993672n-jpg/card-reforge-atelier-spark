@@ -1,0 +1,4 @@
+<p><b>走路动画通用规则</b></p>
+<p><b>制作</b>　按编号复用已验收的动画。新动画每个朝向用一张角色图，通过 <a href="https://github.com/0x0funky/agent-sprite-forge/tree/main/skills/video2dsprite">Sprite Forge 的 video2dsprite</a> 生成、去背、对齐并选取循环。缺少图生视频时，用原图分层制作源帧，再用同一套后处理。</p>
+<p><b>验收</b>　保持角色外观，统一画布、比例和脚底锚点。检查双脚交替、滑步、边缘闪动和循环接缝。动画原地播放，游戏控制位移，并按移动速度校准步频。</p>
+<p><b>交付</b>　按编号登记循环预览和动画包。Godot 用 SpriteFrames。Web 用透明 PNG 图集和 animation.json，记录帧时长、循环标记和锚点。</p>
