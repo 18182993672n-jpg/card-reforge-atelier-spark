@@ -1,0 +1,50 @@
+{
+  "frame_width": 480,
+  "frame_height": 720,
+  "columns": 6,
+  "rows": 5,
+  "frame_count": 30,
+  "fps": 25,
+  "duration_seconds": 1.2,
+  "loop": true,
+  "frame_names": [
+    "walk_00.png",
+    "walk_01.png",
+    "walk_02.png",
+    "walk_03.png",
+    "walk_04.png",
+    "walk_05.png",
+    "walk_06.png",
+    "walk_07.png",
+    "walk_08.png",
+    "walk_09.png",
+    "walk_10.png",
+    "walk_11.png",
+    "walk_12.png",
+    "walk_13.png",
+    "walk_14.png",
+    "walk_15.png",
+    "walk_16.png",
+    "walk_17.png",
+    "walk_18.png",
+    "walk_19.png",
+    "walk_20.png",
+    "walk_21.png",
+    "walk_22.png",
+    "walk_23.png",
+    "walk_24.png",
+    "walk_25.png",
+    "walk_26.png",
+    "walk_27.png",
+    "walk_28.png",
+    "walk_29.png"
+  ],
+  "origin": {
+    "x": 236.5,
+    "y": 470.56
+  },
+  "image_offset": {
+    "x": 76.5,
+    "y": 40
+  }
+}
