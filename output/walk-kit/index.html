@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101218">
+  <title>冒险家走路动画</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="walk.js"></script>
+  <script defer id="character-rig" data-asset="adventurerRig" src="characters/adventurer/rig.js"></script>
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand"><span class="brand-mark" aria-hidden="true"></span>角色动作</span>
+      <nav aria-label="走路动画">
+        <a class="guide" href="front.html">正面走路与换图 <span aria-hidden="true">↗</span></a>
+        <a class="guide" href="README.md">接入说明 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="page-heading">
+      <h1 id="title">冒险家走路动画</h1>
+      <p>正面走近镜头，侧面沿地面行走。</p>
+    </div>
+
+    <div class="viewports">
+      <section class="viewport" aria-labelledby="front-title">
+        <header>
+          <span class="view-icon" aria-hidden="true">↓</span>
+          <h2 id="front-title">正面前进</h2>
+        </header>
+        <canvas id="front" width="1104" height="820" aria-label="正面走路动画">此浏览器无法显示画布。</canvas>
+      </section>
+      <section class="viewport" aria-labelledby="side-title">
+        <header>
+          <span class="view-icon" id="side-arrow" aria-hidden="true">←</span>
+          <h2 id="side-title">侧面行走</h2>
+        </header>
+        <canvas id="side" width="1104" height="820" aria-label="侧面走路动画">此浏览器无法显示画布。</canvas>
+      </section>
+    </div>
+
+    <p class="status" role="status" id="status">正在加载角色素材…</p>
+    <div class="transport" id="transport" hidden>
+      <div class="toolbar">
+        <div class="playback">
+          <button type="button" class="primary" id="play">
+            <span class="play-symbol" aria-hidden="true"></span><span id="play-label">暂停</span>
+          </button>
+          <button type="button" class="reset" id="reset"><span aria-hidden="true">↺</span> 回到起点</button>
+        </div>
+        <div class="toggle-row">
+          <fieldset class="setting">
+            <legend>预览</legend>
+            <div class="segments">
+              <label><input type="radio" name="travel" value="moving" checked><span>移动</span></label>
+              <label><input type="radio" name="travel" value="stationary"><span>原地</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="setting">
+            <legend>侧面方向</legend>
+            <div class="segments">
+              <label><input type="radio" name="direction" value="left" checked><span>向左</span></label>
+              <label><input type="radio" name="direction" value="right"><span>向右</span></label>
+            </div>
+          </fieldset>
+          <div class="setting">
+            <label for="rate">速度</label>
+            <select id="rate">
+              <option value="0.5">0.5×</option>
+              <option value="0.75">0.75×</option>
+              <option value="1" selected>1×</option>
+              <option value="1.25">1.25×</option>
+              <option value="1.5">1.5×</option>
+            </select>
+          </div>
+          <label class="bones"><input type="checkbox" id="bones"> 显示步态标记</label>
+        </div>
+      </div>
+      <div class="timeline">
+        <label for="phase">步态进度</label>
+        <input type="range" id="phase" min="0" max="1000" value="0" aria-valuetext="0%">
+        <output id="position" for="phase">0%</output>
+      </div>
+    </div>
+    <p class="shortcut"><kbd>空格</kbd> 播放或暂停 <span aria-hidden="true">·</span> 拖动进度条查看单步动作</p>
+  </main>
+</body>
+</html>

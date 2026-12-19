@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>正面走路预览</title>
+  <link rel="stylesheet" href="front.css">
+  <script defer src="walk.js"></script>
+  <script defer src="front-walk.js"></script>
+  <script defer src="characters/adventurer/front-storyboard.js"></script>
+  <script defer src="front-demo.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="brand"><i class="footsteps" aria-hidden="true"></i>角色动作工坊</span>
+      <a href="front-guide.md">代码接入 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <header class="heading">
+      <h1>正面走路预览</h1>
+      <p>播放原始分镜，或上传一个角色的站立正视图生成走路动作。</p>
+    </header>
+
+    <div class="workspace">
+      <section class="player" aria-label="走路预览">
+        <div class="stage">
+          <canvas id="stage" width="760" height="396" aria-label="角色正面走路动画"></canvas>
+          <div class="stage-label"><span id="stage-source">原始分镜</span><output id="frame-tag">F02 / 07</output></div>
+        </div>
+        <div class="controls">
+          <div class="controls-start">
+            <button type="button" class="play" id="play" disabled><span id="play-icon" aria-hidden="true">Ⅱ</span><span id="play-label">暂停</span></button>
+            <button type="button" class="reset" id="reset" disabled><span aria-hidden="true">↺</span> 站立</button>
+          </div>
+          <div class="controls-end">
+            <div class="segments view-toggle" aria-label="移动方式">
+              <button type="button" id="in-place" aria-pressed="true">原地</button>
+              <button type="button" id="advance" aria-pressed="false">向前</button>
+            </div>
+            <label class="rate">速度 <select id="speed" aria-label="播放速度">
+              <option value="0.5">0.5×</option>
+              <option value="0.75">0.75×</option>
+              <option value="1" selected>1×</option>
+              <option value="1.25">1.25×</option>
+              <option value="1.5">1.5×</option>
+            </select></label>
+          </div>
+        </div>
+      </section>
+
+      <aside class="source" aria-labelledby="source-title">
+        <h2 id="source-title">角色素材</h2>
+        <div class="segments source-toggle" aria-label="素材类型">
+          <button type="button" id="use-reference" aria-pressed="true" disabled>原始分镜</button>
+          <button type="button" id="use-portrait" aria-pressed="false" disabled>单图生成</button>
+        </div>
+
+        <div id="reference-panel">
+          <div class="asset">
+            <canvas id="thumbnail" width="104" height="104" aria-hidden="true"></canvas>
+            <div>
+              <strong>冒险家</strong>
+              <span>正面 · 7 帧</span>
+            </div>
+          </div>
+          <p class="hint reference-hint">第 1 帧用于站立。第 2 到 7 帧左右交替迈步，连续循环。</p>
+        </div>
+
+        <div id="portrait-panel" hidden>
+          <p id="portrait-name" class="portrait-name"></p>
+          <div class="calibrate" id="calibrate">
+            <canvas id="rig-view" width="304" height="210" aria-label="正视图关节位置"></canvas>
+            <button type="button" class="marker waist" data-point="waist" aria-label="腰部中心" title="腰部中心"></button>
+            <button type="button" class="marker hand" data-point="hand0" aria-label="画面左手" title="画面左手"></button>
+            <button type="button" class="marker hand" data-point="hand1" aria-label="画面右手" title="画面右手"></button>
+            <button type="button" class="marker foot" data-point="foot0" aria-label="画面左脚鞋底" title="画面左脚鞋底"></button>
+            <button type="button" class="marker foot" data-point="foot1" aria-label="画面右脚鞋底" title="画面右脚鞋底"></button>
+          </div>
+          <div class="legend"><span class="waist">腰部</span><span class="hand">手</span><span class="foot">鞋底</span><button type="button" class="text-button" id="reset-rig">重定位</button></div>
+          <p class="hint">拖动标记微调。持物时可关闭对应手的摆动。</p>
+          <div class="swing">
+            <label><input type="checkbox" id="swing-left" checked> 画面左手摆动</label>
+            <label><input type="checkbox" id="swing-right" checked> 画面右手摆动</label>
+          </div>
+        </div>
+
+        <div class="asset-actions">
+          <button type="button" class="upload" id="choose" disabled><span aria-hidden="true">↑</span> 上传正视图</button>
+          <input type="file" id="image-file" accept="image/png,image/jpeg,image/webp" hidden>
+          <p class="hint">透明背景的正面全身图效果最好。</p>
+        </div>
+        <p class="status" id="status" role="status">正在加载分镜…</p>
+      </aside>
+    </div>
+
+    <section class="filmstrip" aria-labelledby="frames-title">
+      <div class="filmstrip-heading">
+        <div><h2 id="frames-title">逐帧查看</h2><p>点击任意帧暂停查看</p></div>
+        <div class="export-actions">
+          <button type="button" class="export" id="export" disabled><span aria-hidden="true">↓</span> 透明帧图</button>
+          <button type="button" class="export" id="export-smooth" hidden><span aria-hidden="true">↓</span> 平滑图集</button>
+        </div>
+      </div>
+      <div class="frames" id="frames"></div>
+    </section>
+  </main>
+</body>
+</html>
