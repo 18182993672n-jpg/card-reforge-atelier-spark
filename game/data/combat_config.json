@@ -1,0 +1,123 @@
+{
+  "player_base": {
+    "max_hp": 100,
+    "attack": 16,
+    "attack_speed": 1.5,
+    "move_speed": 190,
+    "crit_rate": 0.1,
+    "crit_damage": 1.5,
+    "damage_reduction": 0,
+    "evasion": 0,
+    "lifesteal": 0
+  },
+  "stat_groups": {
+    "numeric": [
+      "attack",
+      "max_hp",
+      "crit_damage",
+      "attack_speed",
+      "move_speed"
+    ],
+    "mechanic": [
+      "damage_reduction",
+      "lifesteal",
+      "crit_rate",
+      "evasion"
+    ]
+  },
+  "statuses": {
+    "burn": {
+      "name": "燃烧",
+      "target": "enemy",
+      "duration_sec": 5,
+      "tick_interval_sec": 1,
+      "max_hp_damage_pct_per_tick": 0.02,
+      "default_max_stacks": 1,
+      "refresh_on_reapply": true
+    },
+    "poison": {
+      "name": "中毒",
+      "target": "enemy",
+      "duration_sec": 5,
+      "tick_interval_sec": 1,
+      "max_hp_damage_pct_per_tick": 0.02,
+      "default_max_stacks": 1,
+      "refresh_on_reapply": true
+    },
+    "freeze": {
+      "name": "冰冻",
+      "target": "enemy",
+      "duration_sec": 2,
+      "immobilize": true,
+      "max_hp_damage_pct_on_apply": 0.05,
+      "after_expiry": {
+        "duration_sec": 5,
+        "move_speed_pct": -0.2
+      }
+    },
+    "shock": {
+      "name": "感电",
+      "target": "enemy",
+      "duration_sec": 5,
+      "move_speed_pct": -0.2,
+      "attack_speed_pct": -0.2,
+      "damage_taken_pct": 0.1,
+      "refresh_on_reapply": true
+    },
+    "atrophy": {
+      "name": "萎缩",
+      "target": "player",
+      "duration_sec": 5,
+      "tick_interval_sec": 1,
+      "max_hp_damage_pct_per_tick": 0.05,
+      "refresh_on_reapply": true
+    },
+    "suppression": {
+      "name": "压制",
+      "target": "player",
+      "duration_sec": 5,
+      "stats": [
+        "attack",
+        "attack_speed"
+      ],
+      "positive_bonus_multiplier": 0.5,
+      "affects_base_stats": false,
+      "refresh_on_reapply": true
+    },
+    "trauma": {
+      "name": "创伤",
+      "target": "player",
+      "duration_sec": 5,
+      "damage_taken_pct": 0.25,
+      "refresh_on_reapply": true
+    }
+  },
+  "guardrails": {
+    "damage_reduction_cap": 0.9,
+    "evasion_cap": 0.9,
+    "attack_speed_multiplier_cap": 5,
+    "projectile_split_max_depth": 2,
+    "max_active_projectiles": 120,
+    "boss_percent_hp_damage_cap": 0.05
+  },
+  "dungeon": {
+    "room_count": 6,
+    "branch_rate": 0.35
+  },
+  "themes": {
+    "forest": {
+      "name": "迷雾森林",
+      "difficulty_mult": 1.0,
+      "reward_mult": 1.0,
+      "floor_prefix": "floor",
+      "wall_prefix": "wall"
+    },
+    "mine": {
+      "name": "水晶矿洞",
+      "difficulty_mult": 1.3,
+      "reward_mult": 1.45,
+      "floor_prefix": "mine_floor",
+      "wall_prefix": "mine_wall"
+    }
+  }
+}

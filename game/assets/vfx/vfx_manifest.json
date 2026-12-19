@@ -1,0 +1,115 @@
+{
+  "generated_by": "tools/export_pixelfx.mjs",
+  "effects": {
+    "burn": {
+      "source_id": "status/burning",
+      "sheet": "res://assets/vfx/burn.png",
+      "frame_w": 72,
+      "frame_h": 80,
+      "cols": 8,
+      "rows": 3,
+      "frames": 17,
+      "fps": 16,
+      "additive": true
+    },
+    "poison": {
+      "source_id": "nature/poison-cloud",
+      "sheet": "res://assets/vfx/poison.png",
+      "frame_w": 256,
+      "frame_h": 100,
+      "cols": 8,
+      "rows": 3,
+      "frames": 24,
+      "fps": 16,
+      "additive": false
+    },
+    "freeze": {
+      "source_id": "ice/frost-nova",
+      "sheet": "res://assets/vfx/freeze.png",
+      "frame_w": 288,
+      "frame_h": 192,
+      "cols": 8,
+      "rows": 3,
+      "frames": 24,
+      "fps": 16,
+      "additive": true
+    },
+    "shock": {
+      "source_id": "lightning/lightning-strike",
+      "sheet": "res://assets/vfx/shock.png",
+      "frame_w": 240,
+      "frame_h": 264,
+      "cols": 8,
+      "rows": 3,
+      "frames": 24,
+      "fps": 18,
+      "additive": true
+    },
+    "explosion": {
+      "source_id": "explosions/big-explosion",
+      "sheet": "res://assets/vfx/explosion.png",
+      "frame_w": 360,
+      "frame_h": 300,
+      "cols": 8,
+      "rows": 3,
+      "frames": 24,
+      "fps": 16,
+      "additive": true
+    },
+    "hit": {
+      "source_id": "impacts/hit-spark",
+      "sheet": "res://assets/vfx/hit.png",
+      "frame_w": 136,
+      "frame_h": 80,
+      "cols": 8,
+      "rows": 2,
+      "frames": 11,
+      "fps": 20,
+      "additive": true
+    },
+    "crit": {
+      "source_id": "impacts/crit-hit",
+      "sheet": "res://assets/vfx/crit.png",
+      "frame_w": 216,
+      "frame_h": 136,
+      "cols": 8,
+      "rows": 3,
+      "frames": 19,
+      "fps": 20,
+      "additive": true
+    },
+    "chest": {
+      "source_id": "pickups/chest-open",
+      "sheet": "res://assets/vfx/chest.png",
+      "frame_w": 176,
+      "frame_h": 112,
+      "cols": 8,
+      "rows": 3,
+      "frames": 24,
+      "fps": 16,
+      "additive": false
+    },
+    "coin": {
+      "source_id": "pickups/collect-burst",
+      "sheet": "res://assets/vfx/coin.png",
+      "frame_w": 112,
+      "frame_h": 108,
+      "cols": 8,
+      "rows": 3,
+      "frames": 24,
+      "fps": 18,
+      "additive": true
+    },
+    "forge_glow": {
+      "source_id": "arcane/magic-circle-cast",
+      "sheet": "res://assets/vfx/forge_glow.png",
+      "frame_w": 200,
+      "frame_h": 220,
+      "cols": 8,
+      "rows": 3,
+      "frames": 24,
+      "fps": 16,
+      "additive": true
+    }
+  }
+}

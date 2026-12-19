@@ -1,0 +1,16 @@
+exec(open("work/polish.py",encoding="utf8").read().split('patch("studio.gd"')[0])
+patch('ink.gd',('var font=SystemFont.new()','var font=preload("res://type/Body.otf")'),('var serif=SystemFont.new()','var serif=preload("res://type/Title.ttf")'),('	font.font_names=PackedStringArray(["Noto Sans SC Medium","Microsoft YaHei","Noto Sans CJK SC","sans-serif"])\n	serif.font_names=PackedStringArray(["Noto Serif SC","STKaiti","KaiTi","Noto Serif CJK SC"])\n	serif.font_weight=800\n',''),('label(521,49,398,"%02d / 05     %s"%( [q.step+1,area] ),27,BONE,1)','if a.mode!="boss" or a.mobs.is_empty():label(521,49,398,"%02d / 05     %s"%[q.step+1,area],27,BONE,1)'),('frame(457,91,526,44,INK)\n			label(471,113,95,"花雨" if a.enraged else "鹿王",22,PINK if a.enraged else GOLD)\n			rect(571,108,387,11,Color("643045"))\n			rect(571,108,387*clampf(m.hp/m.total,0,1),11,PINK)','''label(521,49,88,"花雨" if a.enraged else "鹿王",24,PINK if a.enraged else GOLD)
+			rect(612,42,296,15,Color("643045"))
+			rect(612,42,296*clampf(m.hp/m.total,0,1),15,PINK)'''),('label(499,498,442,"宝箱   +35 金币   +2 星砂   ·   再选一项",22,GOLD,1)','label(499,498,442,"宝箱   +%d 金币   +2 星砂   ·   再选一项"%int(db.rules.drops.cache),22,GOLD,1)'))
+patch("trail.gd",('Vector2(240,102) if kind=="stag"','Vector2(240,124) if kind=="stag"'),('if "bull_market_quant" in ids:atk*=1+0.1*mobs.size()','if "bull_market_quant" in ids:rate*=1+0.1*mobs.size()'),('if m[k]>0:dmg+=0.5*stats.attack','if m[k]>0:bonus+=0.5\n		dmg*=bonus'),('if "demanding_client" in ids:\n		for','if "demanding_client" in ids:\n		var bonus=1.0\n		for'),('m.p=dest\n		m.moving','m.p=dest\n		if boss:m.p.y=maxf(110,m.p.y)\n		m.moving'),('if "nicotine" in ids and age','if "nicotine" in ids and age'))
+patch("project.godot",('[display]','[application_unused]\n[display]'),('[application_unused]','[physics]\ncommon/physics_ticks_per_second=60'),('config/name="星灯制卡屋"','config/name="星灯制卡屋"\nrun/max_fps=60'))
+patch("export_presets.cfg",('include_filter="data/*.json"','include_filter="data/*.json,type/*.txt"'))
+patch("main.gd",('if not trail.dead:trail.tick(dt,axis())','if not trail.dead:trail.tick(dt,axis())'),('if panel!="" or confirm!="":return','if panel!="" or confirm!="":return'),('if step==0:', 'if step==0:') if False else ('if what==NOTIFICATION_WM_CLOSE_REQUEST:get_tree().quit()', 'if what==NOTIFICATION_WM_CLOSE_REQUEST:get_tree().quit()'))
+import json
+p=root/'data/book.json'
+s=json.loads(p.read_text('utf8'))
+for a in s['affixes']:
+ if a['id'] in ['insult_the_designer','heavenly_music','watermelon_ambush','electric_spark','steam','tech_bro','fail_exam','retake_course','bull_market_quant']:
+  a['source_description']=a['description']
+  a['description']={'insult_the_designer':'英雄进入战斗后，生命上限变为 1。','heavenly_music':'身旁的敌人每秒损失 2% 最大生命。','watermelon_ambush':'每次命中随机附加燃烧、中毒、冰冻或感电，替换之前的异常。','electric_spark':'燃烧与感电同时存在时，额外扣除 20% 最大生命（鹿王 5%），清除两种状态，5 秒内免疫这两种效果。','steam':'命中有 50% 概率冰冻。目标正在燃烧时，额外扣除 5% 最大生命，命中率再降低 20%。','tech_bro':'增加 3 个词条槽，自动填入非场外词条。单张卡最多 13 槽。','fail_exam':'随机抹去一个其他词条，保留重铸次数。没有其他词条时移除一个空槽。','retake_course':'立刻抹去其他词条，重置可用次数，重铸费翻倍。新卡未抽取的槽仍会继续抽取。','bull_market_quant':'房间中每有一只怪物，攻击速度提高 10%。'}[a['id']]
+p.write_text(json.dumps(s,ensure_ascii=False,indent=1),'utf8')

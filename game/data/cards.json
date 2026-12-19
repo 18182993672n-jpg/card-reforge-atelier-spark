@@ -1,0 +1,73 @@
+{
+  "blank_cards": [
+    {
+      "id": "light_3",
+      "name": "轻型白卡",
+      "slots": 3,
+      "price": 40,
+      "reforge_cost": 12,
+      "base_reforges_per_slot": 3,
+      "dangerous_reforges_per_slot": 3,
+      "dangerous_break_chances": [
+        0.2,
+        0.45,
+        0.75
+      ]
+    },
+    {
+      "id": "standard_5",
+      "name": "标准白卡",
+      "slots": 5,
+      "price": 90,
+      "reforge_cost": 18,
+      "base_reforges_per_slot": 3,
+      "dangerous_reforges_per_slot": 3,
+      "dangerous_break_chances": [
+        0.2,
+        0.45,
+        0.75
+      ]
+    },
+    {
+      "id": "heavy_8",
+      "name": "重型白卡",
+      "slots": 8,
+      "price": 180,
+      "reforge_cost": 26,
+      "base_reforges_per_slot": 3,
+      "dangerous_reforges_per_slot": 3,
+      "dangerous_break_chances": [
+        0.2,
+        0.45,
+        0.75
+      ]
+    }
+  ],
+  "forge_rules": {
+    "auto_fill_initial_slots": true,
+    "reforge_mode": "overwrite",
+    "enable_dangerous_reforge": true,
+    "max_total_slots": 14,
+    "max_expand_triggers_per_card": 2,
+    "allow_duplicate_affix_on_card": false
+  },
+  "economy_defaults": {
+    "starting_gold": 160,
+    "starting_materials": 0,
+    "recycle_refund_ratio": 0.35,
+    "bankruptcy_free_card_type": "light_3",
+    "max_equipped_cards_p0": 1
+  },
+  "valuation": {
+    "base_cost_multiplier": 1,
+    "score_to_gold": 1.5,
+    "min_card_value": 15,
+    "max_price_ratio": 2.5
+  },
+  "master_plate": {
+    "enabled": true,
+    "craft_material_cost": 3,
+    "replica_material_cost": 2,
+    "max_copies": 6
+  }
+}

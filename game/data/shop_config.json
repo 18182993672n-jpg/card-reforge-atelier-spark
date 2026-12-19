@@ -1,0 +1,98 @@
+{
+  "shelf_count": 6,
+  "arrival_interval_sec": [
+    6,
+    11
+  ],
+  "max_concurrent_customers": 4,
+  "browse_duration_sec": [
+    2.5,
+    4.5
+  ],
+  "customer_archetypes": [
+    {
+      "id": "fire_enthusiast",
+      "name": "火焰狂热者",
+      "preferred_tags": [
+        "burn",
+        "area"
+      ],
+      "budget_range": [
+        110,
+        340
+      ],
+      "price_sensitivity": 0.9,
+      "base_buy_likelihood": 0.54,
+      "sprite_folder": "角色设计资产/2.1.7顾客六",
+      "sprite_prefix": "cust_fire"
+    },
+    {
+      "id": "frost_shock_controller",
+      "name": "冰雷控场师",
+      "preferred_tags": [
+        "freeze",
+        "shock",
+        "control"
+      ],
+      "budget_range": [
+        110,
+        360
+      ],
+      "price_sensitivity": 1,
+      "base_buy_likelihood": 0.5,
+      "sprite_folder": "角色设计资产/2.1.2顾客一",
+      "sprite_prefix": "cust_ice"
+    },
+    {
+      "id": "wealthy_stat_collector",
+      "name": "数值党土豪",
+      "preferred_tags": [
+        "stat",
+        "crit",
+        "premium"
+      ],
+      "budget_range": [
+        240,
+        720
+      ],
+      "price_sensitivity": 0.45,
+      "base_buy_likelihood": 0.61,
+      "sprite_folder": "角色设计资产/2.1.5顾客四",
+      "sprite_prefix": "cust_rich"
+    },
+    {
+      "id": "gag_seeker",
+      "name": "整活乐子人",
+      "preferred_tags": [
+        "fun",
+        "chaos",
+        "transform"
+      ],
+      "budget_range": [
+        100,
+        330
+      ],
+      "price_sensitivity": 0.85,
+      "base_buy_likelihood": 0.51,
+      "sprite_folder": "角色设计资产/2.1.8顾客七",
+      "sprite_prefix": "cust_gag"
+    },
+    {
+      "id": "frugal_beginner",
+      "name": "节俭新手",
+      "preferred_tags": [
+        "defense",
+        "sustain",
+        "survival"
+      ],
+      "budget_range": [
+        45,
+        155
+      ],
+      "price_sensitivity": 1.5,
+      "base_buy_likelihood": 0.48,
+      "sprite_folder": "角色设计资产/2.1.9顾客八",
+      "sprite_prefix": "cust_rookie"
+    }
+  ]
+}

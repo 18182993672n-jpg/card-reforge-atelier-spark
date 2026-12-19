@@ -1,0 +1,268 @@
+{
+  "monsters": [
+    {
+      "id": "forest_slime",
+      "name": "森林史莱姆",
+      "biome": "forest",
+      "behavior": "melee_chase",
+      "phase": "P0",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.1森林怪兽一",
+      "stats": {
+        "max_hp": 45,
+        "attack": 8,
+        "attack_speed": 0.85,
+        "move_speed": 105,
+        "attack_range": 30
+      },
+      "rewards": {
+        "gold": 5,
+        "materials": 0
+      }
+    },
+    {
+      "id": "forest_spore",
+      "name": "森林孢子射手",
+      "biome": "forest",
+      "behavior": "ranged_shooter",
+      "phase": "P0",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.3森林怪兽三",
+      "stats": {
+        "max_hp": 38,
+        "attack": 9,
+        "attack_speed": 0.65,
+        "move_speed": 0,
+        "attack_range": 310,
+        "projectile_speed": 260
+      },
+      "rewards": {
+        "gold": 7,
+        "materials": 0
+      }
+    },
+    {
+      "id": "forest_wolf",
+      "name": "森林灰狼",
+      "biome": "forest",
+      "behavior": "melee_chase",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.2森林怪兽二",
+      "stats": {
+        "max_hp": 58,
+        "attack": 11,
+        "attack_speed": 1.05,
+        "move_speed": 145,
+        "attack_range": 32
+      },
+      "rewards": {
+        "gold": 8,
+        "materials": 0
+      }
+    },
+    {
+      "id": "forest_sprout",
+      "name": "树苗精怪",
+      "biome": "forest",
+      "behavior": "melee_chase",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.4森林怪兽四",
+      "stats": {
+        "max_hp": 72,
+        "attack": 10,
+        "attack_speed": 0.75,
+        "move_speed": 82,
+        "attack_range": 32
+      },
+      "rewards": {
+        "gold": 9,
+        "materials": 0
+      }
+    },
+    {
+      "id": "forest_fairy",
+      "name": "森林花灵",
+      "biome": "forest",
+      "behavior": "ranged_shooter",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.5森林怪兽五",
+      "stats": {
+        "max_hp": 48,
+        "attack": 11,
+        "attack_speed": 0.8,
+        "move_speed": 0,
+        "attack_range": 330,
+        "projectile_speed": 275
+      },
+      "rewards": {
+        "gold": 9,
+        "materials": 0
+      }
+    },
+    {
+      "id": "forest_guard",
+      "name": "森林卫兵",
+      "biome": "forest",
+      "behavior": "melee_chase",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.6森林怪兽六",
+      "stats": {
+        "max_hp": 95,
+        "attack": 15,
+        "attack_speed": 0.7,
+        "move_speed": 90,
+        "attack_range": 42
+      },
+      "rewards": {
+        "gold": 12,
+        "materials": 1
+      }
+    },
+    {
+      "id": "mine_crystal_hound",
+      "name": "晶背矿兽",
+      "biome": "mine",
+      "behavior": "melee_chase",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.7矿洞怪兽一",
+      "stats": {
+        "max_hp": 86,
+        "attack": 16,
+        "attack_speed": 0.95,
+        "move_speed": 120,
+        "attack_range": 34
+      },
+      "rewards": {
+        "gold": 12,
+        "materials": 0
+      }
+    },
+    {
+      "id": "mine_bat",
+      "name": "矿洞蝙蝠",
+      "biome": "mine",
+      "behavior": "melee_chase",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.8矿洞怪兽二",
+      "stats": {
+        "max_hp": 58,
+        "attack": 12,
+        "attack_speed": 1.15,
+        "move_speed": 153,
+        "attack_range": 30
+      },
+      "rewards": {
+        "gold": 10,
+        "materials": 0
+      }
+    },
+    {
+      "id": "mine_crystal_spider",
+      "name": "晶矿蜘蛛",
+      "biome": "mine",
+      "behavior": "melee_chase",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.9矿洞怪兽三",
+      "stats": {
+        "max_hp": 78,
+        "attack": 14,
+        "attack_speed": 1.05,
+        "move_speed": 133,
+        "attack_range": 35
+      },
+      "rewards": {
+        "gold": 12,
+        "materials": 0
+      }
+    },
+    {
+      "id": "mine_crystal_serpent",
+      "name": "晶矿蛇",
+      "biome": "mine",
+      "behavior": "ranged_shooter",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.10矿洞怪兽四",
+      "stats": {
+        "max_hp": 82,
+        "attack": 16,
+        "attack_speed": 0.72,
+        "move_speed": 0,
+        "attack_range": 300,
+        "projectile_speed": 270
+      },
+      "rewards": {
+        "gold": 14,
+        "materials": 1
+      }
+    },
+    {
+      "id": "mine_mushroom",
+      "name": "矿洞孢子射手",
+      "biome": "mine",
+      "behavior": "ranged_shooter",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.11矿洞怪兽五",
+      "stats": {
+        "max_hp": 72,
+        "attack": 14,
+        "attack_speed": 0.8,
+        "move_speed": 0,
+        "attack_range": 320,
+        "projectile_speed": 250
+      },
+      "rewards": {
+        "gold": 13,
+        "materials": 0
+      }
+    },
+    {
+      "id": "mine_mole",
+      "name": "晶爪鼹鼠",
+      "biome": "mine",
+      "behavior": "melee_chase",
+      "phase": "P1",
+      "is_boss": false,
+      "sprite_folder": "怪物设计资产/2.2.12矿洞怪兽六",
+      "stats": {
+        "max_hp": 120,
+        "attack": 18,
+        "attack_speed": 0.75,
+        "move_speed": 100,
+        "attack_range": 44
+      },
+      "rewards": {
+        "gold": 16,
+        "materials": 1
+      }
+    },
+    {
+      "id": "forest_deer_boss",
+      "name": "森林鹿王",
+      "biome": "forest",
+      "behavior": "boss",
+      "phase": "P1",
+      "is_boss": true,
+      "sprite_folder": "怪物设计资产/2.2.13Boss一",
+      "stats": {
+        "max_hp": 600,
+        "attack": 28,
+        "attack_speed": 0.7,
+        "move_speed": 108,
+        "attack_range": 60
+      },
+      "rewards": {
+        "gold": 90,
+        "materials": 4
+      }
+    }
+  ]
+}

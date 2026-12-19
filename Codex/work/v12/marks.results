@@ -1,0 +1,10 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+fan predicted 0.44210526315789 measured 0.417
+dash predicted 0.99789473684211 measured 0.997
+ward predicted 0.11052631578947 measured 0.116
+sale predicted 0 measured 0
+3 slots /1000 [271, 278, 111, 108] any 634
+5 slots /1000 [550, 519, 278, 259] any 922
+8 slots /1000 [786, 755, 525, 469] any 960
+MARKS=48 FAILED=0
