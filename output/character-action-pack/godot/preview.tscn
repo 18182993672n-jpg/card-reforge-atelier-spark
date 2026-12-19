@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://character_actions/hero.tscn" id="1"]
+[ext_resource type="Script" path="res://preview.gd" id="2"]
+
+[node name="ActionPreview" type="Node2D"]
+script = ExtResource("2")
+
+[node name="Hero" parent="." instance=ExtResource("1")]
+position = Vector2(294, 468)
+
+[node name="Ground" type="Line2D" parent="."]
+z_index = -1
+points = PackedVector2Array(95, 468, 484, 468)
+width = 1.0
+default_color = Color(0.55, 0.53, 0.46, 0.70)
+
+[node name="Menu" type="VBoxContainer" parent="."]
+offset_left = 538.0
+offset_top = 128.0
+offset_right = 704.0
+theme_override_constants/separation = 10
