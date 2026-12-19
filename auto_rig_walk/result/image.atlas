@@ -1,0 +1,12 @@
+image.png
+size: 327,635
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 0, 0
+  size: 327, 635
+  orig: 327, 635
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://auto_rig/image.tscn" id="1"]
+
+[node name="WalkPreview" type="Node2D"]
+
+[node name="Character" parent="." instance=ExtResource("1")]
+position = Vector2(240, 357.5)

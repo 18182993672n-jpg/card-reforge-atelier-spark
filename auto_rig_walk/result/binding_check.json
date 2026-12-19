@@ -1,0 +1,44 @@
+{
+  "bone_count": 24,
+  "vertex_count": 558,
+  "triangle_count": 791,
+  "missing_bone_references": [],
+  "max_weight_sum_error": 2.220446049250313e-16,
+  "bind_pose_max_error_px": 1.7053025658242404e-13,
+  "original_clips": [
+    "idle",
+    "wave",
+    "walk"
+  ],
+  "observations": [
+    "All original vertices have normalized skin weights and valid bone references.",
+    "The original preview GIF shows idle rather than walk.",
+    "The original knee/foot IK changes to the opposite knee bend branch.",
+    "The sprite uses a single mesh; the garment and legs are not independent layers.",
+    "The foot pivots are placed near the sole rather than the ankle."
+  ],
+  "original_walk": {
+    "max_flipped_triangles": 19,
+    "loop_vertex_max_error_px": 0.0
+  },
+  "walk_preview": {
+    "max_flipped_triangles": 0,
+    "loop_vertex_max_error_px": 0.0
+  },
+  "exported_clip_check": {
+    "sampled_poses": 241,
+    "max_flipped_triangles": 0,
+    "baked_key_max_error_px": 7e-06
+  },
+  "browser_check": {
+    "page_errors": 0,
+    "webgl_errors": 0,
+    "max_vertex_difference_px": 3.1e-05
+  },
+  "godot_scene_check": {
+    "static_paths_valid": true,
+    "keys_per_track": 61,
+    "weight_array_length": 558,
+    "engine_runtime_tested": false
+  }
+}
