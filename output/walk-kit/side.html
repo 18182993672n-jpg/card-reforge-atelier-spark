@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>侧面走路预览</title>
+  <link rel="stylesheet" href="front.css">
+  <link rel="stylesheet" href="side.css">
+  <script defer src="walk.js"></script>
+  <script defer src="front-walk.js"></script>
+  <script defer src="side-walk.js"></script>
+  <script defer src="characters/knight/side-storyboard.js"></script>
+  <script defer src="characters/scarf/side-idle.js"></script>
+  <script defer src="side-demo.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="brand"><i class="footsteps" aria-hidden="true"></i>角色动作工坊</span>
+      <a href="side-guide.md">代码接入 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <header class="heading">
+      <h1>侧面走路预览</h1>
+      <p>预览连续侧面步态，或上传新角色的站立侧视图。</p>
+    </header>
+
+    <div class="workspace">
+      <section class="player" aria-label="侧面走路演示">
+        <div class="stage side-stage">
+          <canvas id="side-stage" width="760" height="396" aria-label="角色侧面走路动画"></canvas>
+          <div class="stage-label"><span id="stage-source">连续走路</span><span id="frame-tag"></span></div>
+        </div>
+        <div class="controls">
+          <div class="controls-start">
+            <button type="button" class="play" id="play" disabled><span id="play-icon" aria-hidden="true">Ⅱ</span><span id="play-label">暂停</span></button>
+            <button type="button" class="reset" id="stop" disabled>站立</button>
+          </div>
+          <div class="controls-end side-controls">
+            <div class="segments" aria-label="移动方式">
+              <button type="button" id="stationary" aria-pressed="false">原地</button>
+              <button type="button" id="travel" aria-pressed="true">横移</button>
+            </div>
+            <label class="rate">方向 <select id="direction" aria-label="行走方向"><option value="left">向左</option><option value="right">向右</option></select></label>
+            <label class="rate">速度 <select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
+          </div>
+        </div>
+      </section>
+
+      <aside class="source" aria-labelledby="source-title">
+        <h2 id="source-title">角色素材</h2>
+        <div class="segments source-toggle" aria-label="素材类型">
+          <button type="button" id="knight" aria-pressed="true" disabled>连续走路</button>
+          <button type="button" id="reference" aria-pressed="false" disabled>原始分镜</button>
+          <button type="button" id="generate" aria-pressed="false" disabled>单图生成</button>
+        </div>
+        <div id="reference-panel">
+          <label class="rate source-facing sample-picker">示例角色
+            <select id="sample-character" disabled><option value="scarf">红围巾冒险家</option><option value="knight">白帽骑士</option></select>
+          </label>
+          <div class="asset">
+            <canvas id="thumbnail" width="104" height="104" aria-hidden="true"></canvas>
+            <div><strong id="built-in-name">红围巾冒险家</strong><span id="knight-description">实时侧面步态</span></div>
+          </div>
+          <p class="hint reference-hint" id="reference-hint">切换「原地」可在同一位置观察步态。</p>
+        </div>
+
+        <div id="portrait-panel" hidden>
+          <p id="portrait-name" class="portrait-name"></p>
+          <div class="calibrate" id="calibrate">
+            <canvas id="rig-view" width="304" height="218" aria-label="侧面关节位置"></canvas>
+            <button type="button" class="marker waist" data-point="hip" title="髋部" aria-label="髋部"></button>
+            <button type="button" class="marker waist" data-point="knee" title="近侧膝盖" aria-label="近侧膝盖"></button>
+            <button type="button" class="marker waist" data-point="ankle" title="近侧脚踝" aria-label="近侧脚踝"></button>
+            <button type="button" class="marker foot" data-point="toe" title="近侧脚尖" aria-label="近侧脚尖"></button>
+            <button type="button" class="marker foot" data-point="heel" title="近侧脚跟" aria-label="近侧脚跟"></button>
+            <button type="button" class="marker hand" data-point="shoulder" title="近侧肩膀" aria-label="近侧肩膀"></button>
+            <button type="button" class="marker hand" data-point="elbow" title="近侧手肘" aria-label="近侧手肘"></button>
+            <button type="button" class="marker hand" data-point="palm" title="近侧手掌" aria-label="近侧手掌"></button>
+          </div>
+          <div class="legend"><span class="waist">腿部</span><span class="foot">鞋底</span><span class="hand">手臂</span><button type="button" class="text-button" id="reset-rig">重定位</button></div>
+          <p class="hint">标记放在靠近镜头的腿和手上。拖动或按方向键微调。</p>
+          <label class="swing swing-arm"><input type="checkbox" id="arm" checked> 摆动近侧手臂</label>
+          <details class="side-tuning">
+            <summary>调整步态</summary>
+            <label for="stride">步幅 <input type="range" id="stride" min="0.68" max="1.18" step="0.01" value="1"></label>
+            <label for="leg-width">腿部取图范围 <input type="range" id="leg-width" min="0.72" max="1.3" step="0.01" value="1"></label>
+          </details>
+        </div>
+
+        <div class="asset-actions">
+          <label class="rate source-facing">原图朝向 <select id="facing"><option value="left">朝左</option><option value="right">朝右</option></select></label>
+          <button type="button" class="upload" id="choose"><span aria-hidden="true">↑</span> 上传侧视图</button>
+          <input type="file" id="image-file" accept="image/png,image/jpeg,image/webp" hidden>
+          <p class="hint">建议使用侧面站立、鞋靴可见的透明全身图。</p>
+        </div>
+        <p class="status" id="status" role="status">正在准备连续步态…</p>
+      </aside>
+    </div>
+
+    <section class="filmstrip" aria-labelledby="frames-title">
+      <div class="filmstrip-heading">
+        <div><h2 id="frames-title">步态姿势</h2><p id="frames-hint">点选姿势可暂停查看</p></div>
+        <div class="export-actions">
+          <button type="button" class="export" id="export" disabled><span aria-hidden="true">↓</span> <span id="export-label">关键姿势图</span></button>
+          <button type="button" class="export" id="export-smooth" hidden><span aria-hidden="true">↓</span> 平滑图集</button>
+        </div>
+      </div>
+      <div class="frames" id="frames"></div>
+    </section>
+  </main>
+</body>
+</html>

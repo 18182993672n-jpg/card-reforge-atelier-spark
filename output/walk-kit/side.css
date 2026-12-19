@@ -1,0 +1,15 @@
+.side-stage { background: #222a38; }
+#side-stage, #rig-view { display: block; width: 100%; height: auto; }
+.side-controls { gap: 8px; flex-wrap: wrap; }
+.source-facing { justify-content: space-between; margin-bottom: 10px; padding-left: 0; }
+.source-facing select { height: 31px; min-width: 76px; }
+.sample-picker { margin: 12px 0 0; }
+.sample-picker + .asset { margin-top: 10px; }
+.swing-arm { gap: 5px; align-items: center; width: max-content; }
+.side-tuning { margin-top: 10px; padding: 8px 0 2px; border-top: 1px solid var(--line); color: #56495f; font-size: 12px; }
+.side-tuning summary { cursor: pointer; }
+.side-tuning label { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 7px; }
+.side-tuning input { width: 54%; min-height: 22px; margin: 0; accent-color: #624b72; }
+.frame-name { font-size: 10px; }
+.cycle-frame .frame-name { grid-column: 1 / -1; font-size: 11px; }
+.stage-label #frame-tag { font-variant-numeric: tabular-nums; color: #ffdcaa; }

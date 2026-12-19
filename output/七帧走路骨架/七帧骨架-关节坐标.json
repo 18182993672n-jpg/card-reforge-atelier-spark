@@ -1,0 +1,638 @@
+{
+  "source_image": "./local-inputs/input-4ed79def.png",
+  "canvas": {
+    "width": 1882,
+    "height": 627
+  },
+  "colors": {
+    "right": "#54C8FF",
+    "left": "#FFAF69",
+    "core": "#DDE6F1"
+  },
+  "coordinate_note": "Each x is local to its frame origin. All y use original-image coordinates. Covered joints are manually estimated.",
+  "frames": [
+    {
+      "origin": 0,
+      "label": "起始站姿",
+      "phase": "双脚落地",
+      "head": [
+        128,
+        225
+      ],
+      "neck": [
+        134,
+        277
+      ],
+      "chest": [
+        135,
+        311
+      ],
+      "waist": [
+        138,
+        353
+      ],
+      "pelvis": [
+        139,
+        407
+      ],
+      "right_shoulder": [
+        109,
+        292
+      ],
+      "right_elbow": [
+        94,
+        342
+      ],
+      "right_wrist": [
+        76,
+        376
+      ],
+      "left_shoulder": [
+        162,
+        296
+      ],
+      "left_elbow": [
+        174,
+        339
+      ],
+      "left_wrist": [
+        156,
+        365
+      ],
+      "right_hip": [
+        125,
+        409
+      ],
+      "right_knee": [
+        119,
+        479
+      ],
+      "right_ankle": [
+        120,
+        525
+      ],
+      "right_ball": [
+        98,
+        541
+      ],
+      "right_toe": [
+        82,
+        542
+      ],
+      "left_hip": [
+        153,
+        411
+      ],
+      "left_knee": [
+        165,
+        480
+      ],
+      "left_ankle": [
+        171,
+        526
+      ],
+      "left_ball": [
+        152,
+        541
+      ],
+      "left_toe": [
+        138,
+        542
+      ]
+    },
+    {
+      "origin": 274,
+      "label": "迈右脚",
+      "phase": "右脚向前摆",
+      "head": [
+        130,
+        228
+      ],
+      "neck": [
+        138,
+        279
+      ],
+      "chest": [
+        140,
+        313
+      ],
+      "waist": [
+        141,
+        354
+      ],
+      "pelvis": [
+        142,
+        406
+      ],
+      "right_shoulder": [
+        116,
+        292
+      ],
+      "right_elbow": [
+        107,
+        328
+      ],
+      "right_wrist": [
+        69,
+        325
+      ],
+      "left_shoulder": [
+        171,
+        298
+      ],
+      "left_elbow": [
+        186,
+        338
+      ],
+      "left_wrist": [
+        200,
+        365
+      ],
+      "right_hip": [
+        128,
+        408
+      ],
+      "right_knee": [
+        116,
+        468
+      ],
+      "right_ankle": [
+        109,
+        495
+      ],
+      "right_ball": [
+        85,
+        508
+      ],
+      "right_toe": [
+        69,
+        508
+      ],
+      "left_hip": [
+        156,
+        410
+      ],
+      "left_knee": [
+        175,
+        478
+      ],
+      "left_ankle": [
+        196,
+        530
+      ],
+      "left_ball": [
+        176,
+        541
+      ],
+      "left_toe": [
+        158,
+        542
+      ]
+    },
+    {
+      "origin": 539,
+      "label": "迈右脚",
+      "phase": "右脚迈出 · 脚尖抬起",
+      "head": [
+        132,
+        230
+      ],
+      "neck": [
+        141,
+        280
+      ],
+      "chest": [
+        145,
+        315
+      ],
+      "waist": [
+        146,
+        356
+      ],
+      "pelvis": [
+        148,
+        407
+      ],
+      "right_shoulder": [
+        119,
+        294
+      ],
+      "right_elbow": [
+        110,
+        333
+      ],
+      "right_wrist": [
+        86,
+        363
+      ],
+      "left_shoulder": [
+        174,
+        299
+      ],
+      "left_elbow": [
+        203,
+        344
+      ],
+      "left_wrist": [
+        214,
+        378
+      ],
+      "right_hip": [
+        134,
+        410
+      ],
+      "right_knee": [
+        108,
+        477
+      ],
+      "right_ankle": [
+        91,
+        520
+      ],
+      "right_ball": [
+        59,
+        515
+      ],
+      "right_toe": [
+        33,
+        503
+      ],
+      "left_hip": [
+        162,
+        411
+      ],
+      "left_knee": [
+        199,
+        475
+      ],
+      "left_ankle": [
+        221,
+        519
+      ],
+      "left_ball": [
+        201,
+        537
+      ],
+      "left_toe": [
+        184,
+        538
+      ]
+    },
+    {
+      "origin": 800,
+      "label": "迈右脚",
+      "phase": "右脚支撑 · 左脚后抬",
+      "head": [
+        130,
+        230
+      ],
+      "neck": [
+        141,
+        280
+      ],
+      "chest": [
+        148,
+        315
+      ],
+      "waist": [
+        150,
+        356
+      ],
+      "pelvis": [
+        157,
+        408
+      ],
+      "right_shoulder": [
+        121,
+        294
+      ],
+      "right_elbow": [
+        120,
+        338
+      ],
+      "right_wrist": [
+        114,
+        369
+      ],
+      "left_shoulder": [
+        172,
+        299
+      ],
+      "left_elbow": [
+        173,
+        343
+      ],
+      "left_wrist": [
+        139,
+        379
+      ],
+      "right_hip": [
+        144,
+        410
+      ],
+      "right_knee": [
+        151,
+        481
+      ],
+      "right_ankle": [
+        145,
+        528
+      ],
+      "right_ball": [
+        123,
+        542
+      ],
+      "right_toe": [
+        104,
+        542
+      ],
+      "left_hip": [
+        170,
+        411
+      ],
+      "left_knee": [
+        192,
+        466
+      ],
+      "left_ankle": [
+        215,
+        477
+      ],
+      "left_ball": [
+        199,
+        503
+      ],
+      "left_toe": [
+        190,
+        514
+      ]
+    },
+    {
+      "origin": 1070,
+      "label": "迈左脚",
+      "phase": "左脚迈出 · 脚尖抬起",
+      "head": [
+        126,
+        229
+      ],
+      "neck": [
+        133,
+        278
+      ],
+      "chest": [
+        140,
+        313
+      ],
+      "waist": [
+        140,
+        354
+      ],
+      "pelvis": [
+        143,
+        407
+      ],
+      "right_shoulder": [
+        113,
+        292
+      ],
+      "right_elbow": [
+        105,
+        330
+      ],
+      "right_wrist": [
+        65,
+        324
+      ],
+      "left_shoulder": [
+        171,
+        297
+      ],
+      "left_elbow": [
+        197,
+        340
+      ],
+      "left_wrist": [
+        217,
+        372
+      ],
+      "right_hip": [
+        157,
+        410
+      ],
+      "right_knee": [
+        183,
+        472
+      ],
+      "right_ankle": [
+        200,
+        509
+      ],
+      "right_ball": [
+        180,
+        533
+      ],
+      "right_toe": [
+        164,
+        536
+      ],
+      "left_hip": [
+        129,
+        409
+      ],
+      "left_knee": [
+        108,
+        469
+      ],
+      "left_ankle": [
+        89,
+        516
+      ],
+      "left_ball": [
+        61,
+        506
+      ],
+      "left_toe": [
+        33,
+        492
+      ]
+    },
+    {
+      "origin": 1332,
+      "label": "迈左脚",
+      "phase": "左脚支撑 · 右脚后抬",
+      "head": [
+        132,
+        229
+      ],
+      "neck": [
+        140,
+        279
+      ],
+      "chest": [
+        144,
+        314
+      ],
+      "waist": [
+        146,
+        355
+      ],
+      "pelvis": [
+        153,
+        408
+      ],
+      "right_shoulder": [
+        116,
+        293
+      ],
+      "right_elbow": [
+        108,
+        339
+      ],
+      "right_wrist": [
+        80,
+        353
+      ],
+      "left_shoulder": [
+        173,
+        298
+      ],
+      "left_elbow": [
+        192,
+        345
+      ],
+      "left_wrist": [
+        203,
+        386
+      ],
+      "right_hip": [
+        166,
+        410
+      ],
+      "right_knee": [
+        180,
+        469
+      ],
+      "right_ankle": [
+        206,
+        482
+      ],
+      "right_ball": [
+        194,
+        507
+      ],
+      "right_toe": [
+        185,
+        520
+      ],
+      "left_hip": [
+        140,
+        411
+      ],
+      "left_knee": [
+        153,
+        480
+      ],
+      "left_ankle": [
+        147,
+        529
+      ],
+      "left_ball": [
+        127,
+        543
+      ],
+      "left_toe": [
+        109,
+        543
+      ]
+    },
+    {
+      "origin": 1601,
+      "label": "回到站姿",
+      "phase": "双脚落地 · 接回第 1 帧",
+      "head": [
+        128,
+        225
+      ],
+      "neck": [
+        134,
+        277
+      ],
+      "chest": [
+        135,
+        311
+      ],
+      "waist": [
+        138,
+        353
+      ],
+      "pelvis": [
+        139,
+        407
+      ],
+      "right_shoulder": [
+        109,
+        292
+      ],
+      "right_elbow": [
+        94,
+        342
+      ],
+      "right_wrist": [
+        76,
+        376
+      ],
+      "left_shoulder": [
+        162,
+        296
+      ],
+      "left_elbow": [
+        174,
+        339
+      ],
+      "left_wrist": [
+        156,
+        365
+      ],
+      "right_hip": [
+        125,
+        409
+      ],
+      "right_knee": [
+        119,
+        479
+      ],
+      "right_ankle": [
+        120,
+        525
+      ],
+      "right_ball": [
+        98,
+        541
+      ],
+      "right_toe": [
+        82,
+        542
+      ],
+      "left_hip": [
+        153,
+        411
+      ],
+      "left_knee": [
+        165,
+        480
+      ],
+      "left_ankle": [
+        171,
+        526
+      ],
+      "left_ball": [
+        152,
+        541
+      ],
+      "left_toe": [
+        138,
+        542
+      ]
+    }
+  ]
+}

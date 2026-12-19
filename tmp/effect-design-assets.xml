@@ -1,0 +1,5 @@
+<p><b>【2-3-1】挥击轨迹</b>　出手时在手部或武器位置播放，随攻击方向调整。挥砍用 melee/sword-slash，突刺用 melee/thrust。</p>
+<p><b>【2-3-2】普通命中</b>　命中确认后，在目标受击点播放 impacts/hit-spark。</p>
+<p><b>【2-3-3】重击与暴击</b>　命中时替换普通火花。重击用 impacts/blunt-hit，暴击用 impacts/crit-hit。</p>
+<p><b>【2-3-4】受击闪白</b>　命中后让目标当前贴图短暂闪白，与受击动作同步。</p>
+<p><b>交付</b>　PixelFX 特效按编号导出透明 PNG 图集与 JSON，记录逐帧时长和锚点。<a href="https://github.com/patch-gg/pixelfx/blob/main/docs/CATALOG.md">PixelFX 特效目录</a></p>

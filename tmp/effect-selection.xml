@@ -1,0 +1,6 @@
+<p><b>人物</b>　挥砍用刀光（melee/sword-slash），突刺用尖芒（melee/thrust），法术牌可用奥术飞弹（arcane/arcane-missiles）。</p>
+<p><b>森林怪兽</b>　史莱姆落地用绿色飞溅（water/splash 改色），狼形怪用爪痕（melee/claw-swipe），蘑菇怪用孢子喷散（nature/spore-burst 的孢子部分）。</p>
+<p><b>矿洞怪兽</b>　晶石怪重踏用碎石冲击（impacts/ground-slam），掘地类怪物用地刺（nature/earth-spike）。</p>
+<p><b>鹿角 Boss</b>　用荆棘从地面成排冒出（nature/thorns）。</p>
+<p><b>人物与怪兽共用</b>　普通命中用火花（impacts/hit-spark），暴击用星芒（impacts/crit-hit），击败退场可用烟雾（spawn/poof）。</p>
+<p><a href="https://github.com/patch-gg/pixelfx/blob/main/docs/CATALOG.md">PixelFX 特效目录</a></p>
