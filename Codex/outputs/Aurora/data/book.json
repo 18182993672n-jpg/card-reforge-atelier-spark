@@ -1,0 +1,4314 @@
+{
+ "schema_version": 1,
+ "roll_weights": {
+  "polarity": {
+   "positive": 0.5,
+   "negative": 0.2,
+   "chaos": 0.3
+  },
+  "category_by_polarity": {
+   "positive": {
+    "stat": 0.3,
+    "effect": 0.3,
+    "mechanic": 0.2,
+    "meta": 0.1,
+    "fun": 0.1
+   },
+   "negative": {
+    "stat": 0.3,
+    "effect": 0.3,
+    "mechanic": 0.2,
+    "meta": 0.1,
+    "fun": 0.1
+   },
+   "chaos": {
+    "mechanic": 0.5,
+    "meta": 0.3,
+    "fun": 0.2
+   }
+  }
+ },
+ "affixes": [
+  {
+   "id": "pos_stat_atk_100",
+   "name": "攻击+100%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力提升 100%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_hp_100",
+   "name": "血量+100%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限提升 100%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_dr_80",
+   "name": "减伤+80%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "减伤提升 80%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_reduction",
+    "mode": "add_pct",
+    "value": 0.8
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "defense",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_aspd_200",
+   "name": "攻速+200%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速提升 200%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": 2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_ms_200",
+   "name": "移速+200%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速提升 200%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": 2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_lifesteal_100",
+   "name": "吸血+100%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血提升 100%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_damage_200",
+   "name": "暴击伤害+200%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害提升 200%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": 2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_rate_75",
+   "name": "暴击率+75%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率提升 75%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": 0.75
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_evasion_75",
+   "name": "闪避率+75%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率提升 75%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": 0.75
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_atk_80",
+   "name": "攻击+80%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力提升 80%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": 0.8
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_hp_80",
+   "name": "血量+80%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限提升 80%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": 0.8
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_dr_50",
+   "name": "减伤+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "减伤提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_reduction",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "defense",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_aspd_100",
+   "name": "攻速+100%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速提升 100%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_ms_100",
+   "name": "移速+100%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速提升 100%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_lifesteal_80",
+   "name": "吸血+80%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血提升 80%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": 0.8
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_damage_150",
+   "name": "暴击伤害+150%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害提升 150%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": 1.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_rate_50",
+   "name": "暴击率+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_evasion_50",
+   "name": "闪避率+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_atk_50",
+   "name": "攻击+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_hp_50",
+   "name": "血量+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_dr_30",
+   "name": "减伤+30%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "减伤提升 30%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_reduction",
+    "mode": "add_pct",
+    "value": 0.3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "defense",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_aspd_50",
+   "name": "攻速+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_ms_50",
+   "name": "移速+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_lifesteal_50",
+   "name": "吸血+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_damage_100",
+   "name": "暴击伤害+100%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害提升 100%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_rate_30",
+   "name": "暴击率+30%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率提升 30%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": 0.3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_evasion_30",
+   "name": "闪避率+30%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率提升 30%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": 0.3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_atk_20",
+   "name": "攻击+20%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力提升 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": 0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_hp_20",
+   "name": "血量+20%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限提升 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": 0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_dr_10",
+   "name": "减伤+10%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "减伤提升 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_reduction",
+    "mode": "add_pct",
+    "value": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "defense",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_aspd_20",
+   "name": "攻速+20%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速提升 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": 0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_ms_20",
+   "name": "移速+20%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速提升 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": 0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_lifesteal_20",
+   "name": "吸血+20%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血提升 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": 0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_damage_50",
+   "name": "暴击伤害+50%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_crit_rate_10",
+   "name": "暴击率+10%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率提升 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "pos_stat_evasion_10",
+   "name": "闪避率+10%",
+   "polarity": "positive",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率提升 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "forest_arson",
+   "name": "放火烧山",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "burn",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "每次攻击有 50% 概率附加燃烧，攻击燃烧中的怪物可以叠加燃烧，最高五层，每层增加每秒扣血 2%（最高五层为 10%）",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "burn",
+    "chance": 0.5,
+    "max_stacks": 5,
+    "stack_on_hit_if_active": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "burn",
+    "damage"
+   ],
+   "active": true
+  },
+  {
+   "id": "artist",
+   "name": "艺术家",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "burn",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "每次攻击有 50% 概率附加燃烧，击杀燃烧中的怪物可以让怪物爆炸，对周围一圈怪物造成同等层数的燃烧",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "burn",
+    "chance": 0.5,
+    "follow_up": {
+     "kind": "spread_status_on_kill",
+     "trigger": "on_kill",
+     "target": "nearby_enemies",
+     "copy_stacks": true,
+     "radius": 128
+    }
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "burn",
+    "area"
+   ],
+   "active": false
+  },
+  {
+   "id": "hydrogen_bomb",
+   "name": "氢弹",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "burn",
+   "trigger": "on_kill",
+   "target": "room_enemies",
+   "description": "若怪物因燃烧击杀（非攻击），则爆炸对全房怪物造成血量 20% 的伤害，并对全房怪物附带两层中毒",
+   "flavor_text": "",
+   "params": {
+    "kind": "status_kill_burst",
+    "required_status": "burn",
+    "damage_source": "status_tick",
+    "max_hp_damage_pct": 0.2,
+    "apply_status": {
+     "status": "poison",
+     "stacks": 2,
+     "max_stacks": 2
+    }
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "burn",
+    "poison",
+    "area",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "ignite",
+   "name": "引燃",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "burn",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击有 50% 概率使怪物进入燃烧状态",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "burn",
+    "chance": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "burn",
+    "damage"
+   ],
+   "active": true
+  },
+  {
+   "id": "plague_doctor",
+   "name": "鸟嘴医生",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "poison",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击有 50% 概率附加中毒，中毒从怪物以两秒一个的速度蔓延至整个房间的怪物身上",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "poison",
+    "chance": 0.5,
+    "follow_up": {
+     "kind": "spread_status_over_time",
+     "target": "room_enemies",
+     "interval_sec": 2,
+     "targets_per_interval": 1
+    }
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "poison",
+    "area"
+   ],
+   "active": false
+  },
+  {
+   "id": "breaking_bad",
+   "name": "绝命毒师",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "poison",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击有 50% 概率附加中毒，中毒的怪物命中率降低 50%，攻击降低 20%",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "poison",
+    "chance": 0.5,
+    "while_active": {
+     "accuracy_pct": -0.5,
+     "attack_pct": -0.2
+    }
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "poison",
+    "control"
+   ],
+   "active": true
+  },
+  {
+   "id": "doctor",
+   "name": "医生",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "poison",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "中毒中的敌人受到的伤害将以每五秒敌人受到伤害的 10% 的速度为玩家回血",
+   "flavor_text": "",
+   "params": {
+    "kind": "heal_from_status_target_damage",
+    "required_status": "poison",
+    "interval_sec": 5,
+    "healing_ratio": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "poison",
+    "sustain",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "envenom",
+   "name": "投毒",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "poison",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击有 50% 概率使怪物进入中毒状态",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "poison",
+    "chance": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "poison",
+    "damage"
+   ],
+   "active": true
+  },
+  {
+   "id": "ice_ice_ice",
+   "name": "冰冰冰",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "freeze",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "每次攻击有 50% 的概率将敌人冰冻",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "freeze",
+    "chance": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "freeze",
+    "control"
+   ],
+   "active": true
+  },
+  {
+   "id": "blizzard",
+   "name": "暴风雪，赐予我力量！",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "freeze",
+   "trigger": "on_hit",
+   "target": "room_enemies",
+   "description": "每有十次有效命中触发一次全屏冰冻，全屏每一个敌人都有 50% 的概率被附带冰冻状态",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status_after_hits",
+    "status": "freeze",
+    "chance": 0.5,
+    "hits": 10
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "freeze",
+    "control",
+    "area"
+   ],
+   "active": true
+  },
+  {
+   "id": "steam",
+   "name": "水蒸气",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "freeze",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "命中有 50% 概率冰冻。目标正在燃烧时，额外扣除 5% 最大生命，命中率再降低 20%。",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "freeze",
+    "chance": 0.5,
+    "follow_up": {
+     "kind": "status_combo",
+     "trigger": "on_status_applied",
+     "requires_status": "burn",
+     "max_hp_damage_pct": 0.05,
+     "accuracy_pct": -0.2,
+     "debuff_duration_sec": 2
+    }
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "freeze",
+    "burn",
+    "synergy"
+   ],
+   "active": true,
+   "source_description": "每次攻击有 50% 的概率将敌人冰冻，若冰冻到有燃烧效果的敌人则扣除敌人血量上限 5%，并降低敌人命中率 20%"
+  },
+  {
+   "id": "toxic_ice",
+   "name": "我超，冰！",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "freeze",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "每次攻击有 50% 的概率将敌人冰冻，若冰冻到有中毒效果的敌人则将周围一圈敌人全部冰冻，并且附加一层中毒",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "freeze",
+    "chance": 0.5,
+    "follow_up": {
+     "kind": "status_combo",
+     "trigger": "on_status_applied",
+     "requires_status": "poison",
+     "target": "nearby_enemies",
+     "radius": 128,
+     "allow_recursive_spread": false,
+     "statuses": [
+      {
+       "status": "freeze",
+       "stacks": 1
+      },
+      {
+       "status": "poison",
+       "stacks": 1
+      }
+     ]
+    }
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "freeze",
+    "poison",
+    "area",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "electric_shock",
+   "name": "触电",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "shock",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "每次攻击有 50% 的概率使怪物进入感电状态",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "shock",
+    "chance": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "shock",
+    "control"
+   ],
+   "active": true
+  },
+  {
+   "id": "rolling_thunder",
+   "name": "天雷滚滚我好怕怕",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "shock",
+   "trigger": "on_hit",
+   "target": "room_enemies",
+   "description": "十次有效命中触发一次全屏感电，全屏每一个敌人都有 50% 的概率被附带感电状态",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status_after_hits",
+    "status": "shock",
+    "chance": 0.5,
+    "hits": 10
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "shock",
+    "control",
+    "area"
+   ],
+   "active": true
+  },
+  {
+   "id": "chain_conduction",
+   "name": "头痒痒的，感觉...卧槽好麻",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "shock",
+   "trigger": "on_status_applied",
+   "target": "nearby_enemies",
+   "description": "感电中敌人周围范围内的敌人将被传导导电",
+   "flavor_text": "",
+   "params": {
+    "kind": "spread_status_in_radius",
+    "status": "shock",
+    "radius": 128,
+    "allow_recursive_spread": false
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "shock",
+    "area",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "electric_spark",
+   "name": "电火花",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "shock",
+   "trigger": "on_status_applied",
+   "target": "enemy",
+   "description": "燃烧与感电同时存在时，额外扣除 20% 最大生命（鹿王 5%），清除两种状态，5 秒内免疫这两种效果。",
+   "flavor_text": "",
+   "params": {
+    "kind": "status_combo",
+    "applied_status": "shock",
+    "requires_status": "burn",
+    "max_hp_damage_pct": 0.2,
+    "remove_statuses": [
+     "shock",
+     "burn"
+    ],
+    "block_statuses": [
+     "burn",
+     "shock"
+    ],
+    "block_duration_sec": 5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "shock",
+    "burn",
+    "damage",
+    "synergy"
+   ],
+   "active": true,
+   "source_description": "令燃烧中的敌人感电时，对敌人造成总血量 20% 的伤害，清空感电与引燃状态，五秒内敌人无法被引燃或感电"
+  },
+  {
+   "id": "big_dog_bark",
+   "name": "大狗叫",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "combo",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击连击一次，每次攻击使连击数+1，最高五层",
+   "flavor_text": "",
+   "params": {
+    "kind": "ramping_combo",
+    "starting_hits": 2,
+    "additional_hits_per_attack": 1,
+    "max_stacks": 5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "combo",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "triple_bark",
+   "name": "大狗叫叫叫",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "combo",
+   "trigger": "on_hit",
+   "target": "enemy",
+   "description": "攻击碰到敌人后分裂为三发，向不同方向打去",
+   "flavor_text": "",
+   "params": {
+    "kind": "split_projectile",
+    "projectiles": 3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "projectile",
+    "area"
+   ],
+   "active": false
+  },
+  {
+   "id": "bloom_everywhere",
+   "name": "遍地开花",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "combo",
+   "trigger": "on_hit",
+   "target": "enemy",
+   "description": "分裂的子弹还可以再次分裂",
+   "flavor_text": "",
+   "params": {
+    "kind": "enable_projectile_resplit"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "projectile",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "ding_dong_chicken",
+   "name": "叮咚鸡",
+   "polarity": "positive",
+   "category": "effect",
+   "sub_group": "combo",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击裂变两发，向两个方向，每次攻击使裂变发数+1 方向+1 最多五层",
+   "flavor_text": "",
+   "params": {
+    "kind": "ramping_projectile_split",
+    "starting_projectiles": 2,
+    "additional_projectiles_per_attack": 1,
+    "max_stacks": 5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "projectile",
+    "area"
+   ],
+   "active": false
+  },
+  {
+   "id": "buy_one_get_one",
+   "name": "买一送一",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_status_applied",
+   "target": "enemy",
+   "description": "对敌效果若触发则同一时间可以触发两层（除非效果可以叠加多层否则最高叠加两层）",
+   "flavor_text": "",
+   "params": {
+    "kind": "double_status_application",
+    "additional_stacks": 1,
+    "min_stack_cap": 2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "good_luck",
+   "name": "好运连连",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "卡牌正向词条数越多则攻击力越强，每个正向词条增加 5%",
+   "flavor_text": "",
+   "params": {
+    "kind": "stat_per_affix",
+    "stat": "attack",
+    "polarity": "positive",
+    "mode": "add_pct",
+    "value_per_affix": 0.05
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "synergy"
+   ],
+   "active": true
+  },
+  {
+   "id": "bounce_back",
+   "name": "触底反弹",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "卡牌负面词条数量越多则攻击力越强，每个负面词条增加 50%",
+   "flavor_text": "",
+   "params": {
+    "kind": "stat_per_affix",
+    "stat": "attack",
+    "polarity": "negative",
+    "mode": "add_pct",
+    "value_per_affix": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "synergy"
+   ],
+   "active": true
+  },
+  {
+   "id": "bull_market_quant",
+   "name": "在牛市做量化投资",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "房间中每有一只怪物，攻击速度提高 10%。",
+   "flavor_text": "牛市就给我老老实实增加交易频率啊喂！",
+   "params": {
+    "kind": "stat_per_living_enemy",
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value_per_enemy": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "synergy"
+   ],
+   "active": true,
+   "source_description": "房间中的怪物越多攻速越高，每只怪物增加 10% 攻速"
+  },
+  {
+   "id": "acquisition",
+   "name": "并购",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "攻击可以吸取怪物攻击力，每次攻击增加自身攻击的 5%，效果持续 10 秒（若 10 秒内再次攻击则刷新效果倒计时），上限 1000%",
+   "flavor_text": "据说让大企业并购也是创业成功",
+   "params": {
+    "kind": "stacking_attack_buff",
+    "value_per_attack": 0.05,
+    "duration_sec": 10,
+    "max_value": 10,
+    "refresh_on_attack": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "speed"
+   ],
+   "active": false
+  },
+  {
+   "id": "revenge",
+   "name": "报复",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hurt",
+   "target": "player",
+   "description": "受到攻击后的三秒内攻击力与攻速各提高 100%",
+   "flavor_text": "",
+   "params": {
+    "kind": "temporary_stat_modifiers",
+    "duration_sec": 3,
+    "modifiers": [
+     {
+      "stat": "attack",
+      "mode": "add_pct",
+      "value": 1
+     },
+     {
+      "stat": "attack_speed",
+      "mode": "add_pct",
+      "value": 1
+     }
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "speed"
+   ],
+   "active": true
+  },
+  {
+   "id": "boxing_first_step",
+   "name": "练拳第一步",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hurt",
+   "target": "player",
+   "description": "被攻击后增加减伤 50%",
+   "flavor_text": "练拳第一步：挨揍",
+   "params": {
+    "kind": "damage_reduction_on_hurt",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "defense"
+   ],
+   "active": false
+  },
+  {
+   "id": "adult_choice",
+   "name": "成年人的选择",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "卡牌词条数越多攻击力越强，每个词条增加 5%",
+   "flavor_text": "成年人的选择是我全都要",
+   "params": {
+    "kind": "stat_per_affix",
+    "stat": "attack",
+    "polarity": "any",
+    "mode": "add_pct",
+    "value_per_affix": 0.05
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "synergy"
+   ],
+   "active": true
+  },
+  {
+   "id": "demanding_client",
+   "name": "甲方",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "enemy",
+   "description": "对触发效果的怪物伤害增加，怪物每增加一个效果则受到伤害增加 50%（效果定义：燃烧，中毒，冰冻，感电）（实时变化，效果消失取消增伤，按效果种类数量判断）",
+   "flavor_text": "我要五彩斑斓的黑！",
+   "params": {
+    "kind": "damage_per_distinct_status",
+    "statuses": [
+     "burn",
+     "poison",
+     "freeze",
+     "shock"
+    ],
+    "value_per_status": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "synergy"
+   ],
+   "active": true
+  },
+  {
+   "id": "overtime",
+   "name": "加班",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "战斗时间越长攻速和减伤越高，最高增加 300% 攻速以及 90% 减伤（玩家减伤上限）",
+   "flavor_text": "",
+   "params": {
+    "kind": "ramping_battle_stats",
+    "max_attack_speed_pct": 3,
+    "max_damage_reduction": 0.9
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "defense"
+   ],
+   "active": false
+  },
+  {
+   "id": "second_life",
+   "name": "这一世，我发誓夺回属于我的一切！",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hurt",
+   "target": "player",
+   "description": "玩家获得一次重生机会，重生后数值类全属性+100%",
+   "flavor_text": "某策划最近刷抖音看到太多短剧于是写出这条",
+   "params": {
+    "kind": "revive",
+    "max_uses": 1,
+    "stat_group": "numeric",
+    "value": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "rare"
+   ],
+   "active": true
+  },
+  {
+   "id": "king_of_qin",
+   "name": "秦王",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "移动时闪避率增加 75%（玩家闪避率上限 90%）",
+   "flavor_text": "王负剑！王负剑！",
+   "params": {
+    "kind": "stat_while_moving",
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": 0.75
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "defense"
+   ],
+   "active": true
+  },
+  {
+   "id": "illegal_turret",
+   "name": "违章建筑",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "room",
+   "description": "玩家每次房间内的战斗第一次攻击在原地召唤一个箭塔，箭塔数值属性与玩家相等，可以自动攻击怪物",
+   "flavor_text": "",
+   "params": {
+    "kind": "summon_player_turret",
+    "first_attack_per_room": true,
+    "inherit_numeric_stats": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "summon",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "kung_fu",
+   "name": "功夫",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "近战玩家可以发射气功波",
+   "flavor_text": "",
+   "params": {
+    "kind": "melee_energy_wave"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "projectile",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "three_kingdoms_cartoon",
+   "name": "三国动画片",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "近战英雄攻击可以挡子弹",
+   "flavor_text": "三国动画片里的武将都能用兵器挡弓箭，我相信你也可以的",
+   "params": {
+    "kind": "melee_projectile_block"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "projectile",
+    "defense"
+   ],
+   "active": false
+  },
+  {
+   "id": "chicken_rib",
+   "name": "鸡肋",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "元素类效果触发概率变为 75%",
+   "flavor_text": "就增加 25% 的概率能干嘛！...某副策划如是吐槽道",
+   "params": {
+    "kind": "set_effect_proc_chance",
+    "statuses": [
+     "burn",
+     "poison",
+     "freeze",
+     "shock"
+    ],
+    "chance": 0.75
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "control",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "bold_werewolf",
+   "name": "悍跳狼",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_kill",
+   "target": "player",
+   "description": "玩家每击杀十个敌人，下次攻击将变为狼人五秒。（狼人：数值类属性+200%，攻击吸血，攻击必暴击，攻击变为近战，外观变化）",
+   "flavor_text": "狼人杀最勇敢的决策在这呢",
+   "params": {
+    "kind": "werewolf_transform",
+    "kills": 10,
+    "activate_on_next_attack": true,
+    "duration_sec": 5,
+    "numeric_stat_pct": 2,
+    "guaranteed_crit": true,
+    "lifesteal": true,
+    "attack_style": "melee"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "transform",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "heartbreaker",
+   "name": "渣男",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hit",
+   "target": "room_enemies",
+   "description": "攻击命中怪物的同时场上其余三个随机怪物默认受到同等伤害，每次命中触发一次",
+   "flavor_text": "",
+   "params": {
+    "kind": "mirror_damage_to_enemies",
+    "targets": 3,
+    "damage_ratio": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "area"
+   ],
+   "active": false
+  },
+  {
+   "id": "true_love",
+   "name": "纯爱",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hit",
+   "target": "enemy",
+   "description": "所有怪物同时受到的额外伤害将集中累加在被攻击的怪物身上，每次命中仅触发一次",
+   "flavor_text": "",
+   "params": {
+    "kind": "consolidate_extra_damage"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "broaden_horizons",
+   "name": "长见识",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_room_enter",
+   "target": "player",
+   "description": "一轮游戏中每探索一个房间攻击力+5%",
+   "flavor_text": "",
+   "params": {
+    "kind": "stat_per_explored_room",
+    "stat": "attack",
+    "mode": "add_pct",
+    "value_per_room": 0.05,
+    "count_unique_rooms": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "exploration"
+   ],
+   "active": true
+  },
+  {
+   "id": "advanced_math",
+   "name": "高数课",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_room_enter",
+   "target": "room_enemies",
+   "description": "所有怪物昏昏欲睡，在玩家攻击怪物前怪物不会主动攻击玩家",
+   "flavor_text": "中午吃啥？",
+   "params": {
+    "kind": "suppress_enemy_aggro_until_attacked"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "control",
+    "fun"
+   ],
+   "active": false
+  },
+  {
+   "id": "easy_class",
+   "name": "水课",
+   "polarity": "positive",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_room_enter",
+   "target": "player",
+   "description": "玩家准备逃课，在上一个房间战斗的时间越短本房间战斗的伤害增幅越高，最高 300%",
+   "flavor_text": "我孩子在澳洲刚留学回来",
+   "params": {
+    "kind": "damage_from_previous_clear_speed",
+    "max_value": 3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "exploration"
+   ],
+   "active": false
+  },
+  {
+   "id": "tech_bro",
+   "name": "科技哥",
+   "polarity": "positive",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_forge_apply",
+   "target": "card",
+   "description": "增加 3 个词条槽，自动填入非场外词条。每张卡只能扩槽一次。",
+   "flavor_text": "上课不努力，考试用科技",
+   "params": {
+    "kind": "expand_slots",
+    "add_slots": 3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "forge",
+    "rare"
+   ],
+   "active": true,
+   "source_description": "本卡牌增加三个词条槽位"
+  },
+  {
+   "id": "handsome_designer",
+   "name": "我认为主策划长的太帅了",
+   "polarity": "positive",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "passive_meta",
+   "target": "card",
+   "description": "选择这条你的卡牌价值将增加 100%",
+   "flavor_text": "我认为你必须选这条",
+   "params": {
+    "kind": "card_valuation_multiplier",
+    "card_value_mult": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "economy",
+    "premium"
+   ],
+   "active": true
+  },
+  {
+   "id": "investment_banker",
+   "name": "投行金融男",
+   "polarity": "positive",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_battle_end",
+   "target": "player",
+   "description": "使用本卡牌的战斗资源收益变为原来的 300%",
+   "flavor_text": "主策划也不知道为啥投行金融男会是这个效果，可又想给自己的主业加点存在感",
+   "params": {
+    "kind": "battle_reward_multiplier",
+    "multiplier": 3,
+    "resources": [
+     "gold",
+     "materials"
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "economy",
+    "reward"
+   ],
+   "active": true
+  },
+  {
+   "id": "quant_financier",
+   "name": "量化金融男",
+   "polarity": "positive",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "passive_meta",
+   "target": "player",
+   "description": "使用本卡牌的战斗爆出好东西的概率增加 10%",
+   "flavor_text": "这才叫策略！",
+   "params": {
+    "kind": "rare_drop_chance_bonus",
+    "chance_bonus": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "reward",
+    "rare"
+   ],
+   "active": false
+  },
+  {
+   "id": "venture_capitalist",
+   "name": "VC 金融男",
+   "polarity": "positive",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_battle_start",
+   "target": "player",
+   "description": "战斗前扣除 50 金币并增加初始数值类属性 50%，若本次战斗胜利则返还 500 金币",
+   "flavor_text": "风险对冲！风险对冲！",
+   "params": {
+    "kind": "battle_investment",
+    "gold_cost": 50,
+    "stat_group": "numeric",
+    "stat_pct": 0.5,
+    "victory_gold": 500,
+    "skip_if_unaffordable": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "economy",
+    "reward",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "shadow_dancer",
+   "name": "影流之主",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "躲闪率+30%，英雄外观变为影流之主跳舞，游戏内 BGM 变为《爱河（DJ 版）》",
+   "flavor_text": "如果让你重新来过你会不会爱我",
+   "params": {
+    "kind": "appearance_music_and_stats",
+    "appearance_id": "shadow_dancer",
+    "music_id": "ai_he_dj",
+    "modifiers": [
+     {
+      "stat": "evasion",
+      "mode": "add_pct",
+      "value": 0.3
+     }
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "transform",
+    "evasion"
+   ],
+   "active": false
+  },
+  {
+   "id": "heavenly_music",
+   "name": "如闻仙乐耳暂明",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "nearby_enemies",
+   "description": "身旁的敌人每秒损失 2% 最大生命。",
+   "flavor_text": "歌声相关的音频由本人倾情演唱提供",
+   "params": {
+    "kind": "singing_damage_aura",
+    "max_hp_damage_pct_per_sec": 0.02
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "damage",
+    "area"
+   ],
+   "active": true,
+   "source_description": "英雄旁一定范围内的敌人持续扣血，每秒 2%，英雄将五音不全的唱歌"
+  },
+  {
+   "id": "trash_talk",
+   "name": "互喷垃圾话",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "攻击键消失，玩家开麦，每次玩家说话时英雄进行攻击，分贝越高攻击强度提升越大，最高提升 100%",
+   "flavor_text": "职业大赛战前必备环节",
+   "params": {
+    "kind": "voice_attack",
+    "max_attack_pct": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "programmer",
+   "name": "程序猿",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "每次攻击有 0.5% 的概率跳出程序弹窗，玩家在程序弹窗可以对本次伤害进行数值修改，该词条不能与产品经理词条同时存在",
+   "flavor_text": "等有钱了开一家程序猿主题餐厅，招牌菜叫红烧产品经理...某程序猿含泪加班做需求的时候如是说",
+   "params": {
+    "kind": "edit_attack_damage_popup",
+    "chance": 0.005
+   },
+   "exclusive_groups": [
+    "dev_vs_pm"
+   ],
+   "tags": [
+    "fun",
+    "rare"
+   ],
+   "active": false
+  },
+  {
+   "id": "product_manager",
+   "name": "产品经理",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_attack",
+   "target": "room",
+   "description": "每次攻击有 0.5% 的概率跳出原型图弹窗，玩家在原型图弹窗内可对本关地图与怪物数量进行修改，该词条不能与程序猿词条同时存在",
+   "flavor_text": "这群臭打字的怎么就是理解不了需求呢...某产品经理需求文档被第三次打回时惆怅道",
+   "params": {
+    "kind": "edit_room_popup",
+    "chance": 0.005
+   },
+   "exclusive_groups": [
+    "dev_vs_pm"
+   ],
+   "tags": [
+    "fun",
+    "rare"
+   ],
+   "active": false
+  },
+  {
+   "id": "martian_prince",
+   "name": "葬爱的火星王子",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "enemy",
+   "description": "攻击视觉效果变为火星文，攻击变为范围攻击",
+   "flavor_text": "你若折她翅膀，我便毁你天堂",
+   "params": {
+    "kind": "area_attack_style",
+    "visual_id": "martian_script"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "area"
+   ],
+   "active": false
+  },
+  {
+   "id": "red_umbrella",
+   "name": "红伞伞",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "玩家显示的敌人都变成小精灵，移速增加 200%（玩家有概率摇摇晃晃往相反的方向行动）",
+   "flavor_text": "诶嘿嘿...地上有好多小精灵在跑诶...",
+   "params": {
+    "kind": "erratic_movement_and_enemy_appearance",
+    "move_speed_pct": 2,
+    "enemy_appearance_id": "sprite"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "speed"
+   ],
+   "active": false
+  },
+  {
+   "id": "i_choose_you",
+   "name": "就决定是你了！",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_kill",
+   "target": "enemy",
+   "description": "击杀的怪物可以被玩家驯服一次，驯服概率为 20%，若驯服则怪物帮玩家战斗，若未驯服则怪物消失，上限两个，若超过两个则自动替换掉玩家驯服的第一个，怪物存在时间可持续一局游戏",
+   "flavor_text": "",
+   "params": {
+    "kind": "tame_enemy",
+    "chance": 0.2,
+    "max_tamed": 2,
+    "overflow": "replace_oldest",
+    "lifetime": "expedition"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "summon"
+   ],
+   "active": false
+  },
+  {
+   "id": "chinese_can_fly",
+   "name": "中国人能飞",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "每个房间的战斗英雄的第一次攻击可以让英雄浮空，在此期间免疫近战伤害且受到远程伤害减半，BGM 变为《中国人能飞》。持续十五秒",
+   "flavor_text": "中国人能飞，中国人能飞",
+   "params": {
+    "kind": "flight_and_music",
+    "first_attack_per_room": true,
+    "duration_sec": 15,
+    "melee_damage_multiplier": 0,
+    "ranged_damage_multiplier": 0.5,
+    "music_id": "chinese_can_fly"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "defense"
+   ],
+   "active": false
+  },
+  {
+   "id": "magnet",
+   "name": "吸铁石！",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "开启后每次攻击消耗 1 金币，子弹外观变为吸铁石或铁，被命中的怪物眩晕 1 秒",
+   "flavor_text": "",
+   "params": {
+    "kind": "paid_stun_projectile",
+    "gold_cost": 1,
+    "stun_sec": 1,
+    "appearance_id": "magnet_or_iron"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "control",
+    "economy"
+   ],
+   "active": false
+  },
+  {
+   "id": "watermelon_ambush",
+   "name": "萨日朗！萨日朗！",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_hit",
+   "target": "enemy",
+   "description": "每次命中随机附加燃烧、中毒、冰冻或感电，替换之前的异常。",
+   "flavor_text": "哥们，你这瓜多少钱一斤呀",
+   "params": {
+    "kind": "replace_with_random_status",
+    "statuses": [
+     "burn",
+     "poison",
+     "freeze",
+     "shock"
+    ],
+    "appearance_id": "watermelon_ambush"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "control",
+    "synergy"
+   ],
+   "active": true,
+   "source_description": "攻击为怪物附带任意效果（燃烧，中毒，冰冻，感电），若攻击已有效果的怪物则覆盖已有效果，怪物的外观变为肚子上插着一把刀，旁边有一个劈成半个的西瓜"
+  },
+  {
+   "id": "successful_person",
+   "name": "成功人士",
+   "polarity": "positive",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "英雄外观变为西装精英，数值类属性+100%",
+   "flavor_text": "成功人士，高端生活",
+   "params": {
+    "kind": "appearance_and_stats",
+    "appearance_id": "suited_elite",
+    "modifiers": [
+     {
+      "stat_group": "numeric",
+      "mode": "add_pct",
+      "value": 1
+     }
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "transform",
+    "premium",
+    "stat"
+   ],
+   "active": false
+  },
+  {
+   "id": "neg_stat_atk_50",
+   "name": "攻击-50%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力降低 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": -0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_hp_50",
+   "name": "血量-50%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限降低 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": -0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_damage_taken_80",
+   "name": "受到伤害+80%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "受到伤害提升 80%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_taken",
+    "mode": "add_pct",
+    "value": 0.8
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage_taken",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_aspd_60",
+   "name": "攻速-60%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速降低 60%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": -0.6
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_ms_40",
+   "name": "移速-40%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速降低 40%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": -0.4
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_lifesteal_50",
+   "name": "吸血-50%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血降低 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": -0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_damage_50",
+   "name": "暴击伤害-50%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害降低 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": -0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_rate_50",
+   "name": "暴击率-50%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率降低 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": -0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_evasion_50",
+   "name": "闪避率-50%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_1",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率降低 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": -0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_atk_40",
+   "name": "攻击-40%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力降低 40%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": -0.4
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_hp_40",
+   "name": "血量-40%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限降低 40%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": -0.4
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_damage_taken_50",
+   "name": "受到伤害+50%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "受到伤害提升 50%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_taken",
+    "mode": "add_pct",
+    "value": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage_taken",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_aspd_40",
+   "name": "攻速-40%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速降低 40%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": -0.4
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_ms_30",
+   "name": "移速-30%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速降低 30%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": -0.3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_lifesteal_40",
+   "name": "吸血-40%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血降低 40%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": -0.4
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_damage_40",
+   "name": "暴击伤害-40%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害降低 40%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": -0.4
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_rate_40",
+   "name": "暴击率-40%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率降低 40%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": -0.4
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_evasion_30",
+   "name": "闪避率-30%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_2",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率降低 30%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": -0.3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_atk_25",
+   "name": "攻击-25%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力降低 25%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": -0.25
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_hp_25",
+   "name": "血量-25%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限降低 25%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": -0.25
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_damage_taken_30",
+   "name": "受到伤害+30%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "受到伤害提升 30%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_taken",
+    "mode": "add_pct",
+    "value": 0.3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage_taken",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_aspd_25",
+   "name": "攻速-25%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速降低 25%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": -0.25
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_ms_20",
+   "name": "移速-20%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速降低 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": -0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_lifesteal_20",
+   "name": "吸血-20%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血降低 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": -0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_damage_30",
+   "name": "暴击伤害-30%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害降低 30%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": -0.3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_rate_20",
+   "name": "暴击率-20%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率降低 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": -0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_evasion_20",
+   "name": "闪避率-20%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_3",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率降低 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": -0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_atk_10",
+   "name": "攻击-10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻击力降低 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack",
+    "mode": "add_pct",
+    "value": -0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_hp_10",
+   "name": "血量-10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "血量上限降低 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "max_hp",
+    "mode": "add_pct",
+    "value": -0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "survival",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_damage_taken_10",
+   "name": "受到伤害+10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "受到伤害提升 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "damage_taken",
+    "mode": "add_pct",
+    "value": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "damage_taken",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_aspd_10",
+   "name": "攻速-10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速降低 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "attack_speed",
+    "mode": "add_pct",
+    "value": -0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "speed",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_ms_10",
+   "name": "移速-10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "移速降低 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "move_speed",
+    "mode": "add_pct",
+    "value": -0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "movement",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_lifesteal_10",
+   "name": "吸血-10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "吸血降低 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "lifesteal",
+    "mode": "add_pct",
+    "value": -0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "sustain",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_damage_20",
+   "name": "暴击伤害-20%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击伤害降低 20%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_damage",
+    "mode": "add_pct",
+    "value": -0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_crit_rate_10",
+   "name": "暴击率-10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "暴击率降低 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "crit_rate",
+    "mode": "add_pct",
+    "value": -0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "crit",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "neg_stat_evasion_10",
+   "name": "闪避率-10%",
+   "polarity": "negative",
+   "category": "stat",
+   "sub_group": "tier_4",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "闪避率降低 10%",
+   "flavor_text": "",
+   "params": {
+    "stat": "evasion",
+    "mode": "add_pct",
+    "value": -0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "evasion",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "autumn",
+   "name": "秋",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "atrophy",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "每次攻击有 25% 概率附加萎缩，单局内不超过 3 次",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "atrophy",
+    "chance": 0.25,
+    "max_triggers_per_expedition": 3
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": false
+  },
+  {
+   "id": "paraquat",
+   "name": "百草枯",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "atrophy",
+   "trigger": "on_kill",
+   "target": "player",
+   "description": "若怪物因燃烧击杀（非攻击），则有 5% 概率萎缩，不限次数",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "atrophy",
+    "chance": 0.05,
+    "required_status": "burn",
+    "damage_source": "status_tick"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "burn",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "western_branch",
+   "name": "西方树枝",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "atrophy",
+   "trigger": "on_hit",
+   "target": "player",
+   "description": "若吸血，有 7% 概率触发萎缩",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "atrophy",
+    "chance": 0.07,
+    "requires_lifesteal": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "lifesteal",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "mentor",
+   "name": "Mentor",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "suppression",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "每次攻击有 25% 概率压制",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "suppression",
+    "chance": 0.25
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage"
+   ],
+   "active": true
+  },
+  {
+   "id": "mother_in_law",
+   "name": "丈母娘",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "suppression",
+   "trigger": "on_kill",
+   "target": "player",
+   "description": "每杀十个敌人，有 20% 概率触发",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "suppression",
+    "chance": 0.2,
+    "kills_per_check": 10
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "student_council_officer",
+   "name": "学生会干部",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "suppression",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "每次攻击有 10% 概率被压制",
+   "flavor_text": "“以后记住我们几个的脸”",
+   "params": {
+    "kind": "apply_status",
+    "status": "suppression",
+    "chance": 0.1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage"
+   ],
+   "active": true
+  },
+  {
+   "id": "salt_in_the_wound",
+   "name": "伤口撒盐",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "trauma",
+   "trigger": "on_hurt",
+   "target": "player",
+   "description": "每次被攻击有 1% 概率被创伤",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "trauma",
+    "chance": 0.01
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": true
+  },
+  {
+   "id": "buzz_cut",
+   "name": "剃光头",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "trauma",
+   "trigger": "on_hurt",
+   "target": "player",
+   "description": "每十次被攻击，触发创伤",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status",
+    "status": "trauma",
+    "chance": 1,
+    "hits_received_per_check": 10
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": false
+  },
+  {
+   "id": "wei_di",
+   "name": "伟弟",
+   "polarity": "negative",
+   "category": "effect",
+   "sub_group": "trauma",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "一局内每隔两分钟自动有 10% 概率触发，持续一分钟，不限次数",
+   "flavor_text": "",
+   "params": {
+    "kind": "apply_status_periodically",
+    "status": "trauma",
+    "chance": 0.1,
+    "interval_sec": 120,
+    "duration_sec": 60
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": false
+  },
+  {
+   "id": "bootleg_liquor",
+   "name": "喝假酒",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "英雄的行动轨迹以及行动速度飘忽不定",
+   "flavor_text": "假烟假酒假朋友假情假意你假温柔",
+   "params": {
+    "kind": "erratic_movement"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "fun"
+   ],
+   "active": false
+  },
+  {
+   "id": "gun_freedom",
+   "name": "持枪自由",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_room_enter",
+   "target": "room_enemies",
+   "description": "怪物全部变为远程攻击，且攻击力增加 100%",
+   "flavor_text": "FBI Open The Door！",
+   "params": {
+    "kind": "convert_enemies_to_ranged",
+    "attack_pct": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": false
+  },
+  {
+   "id": "illegal_turret_cluster",
+   "name": "违章建筑群",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_room_enter",
+   "target": "room_enemies",
+   "description": "进入战斗后怪物旁一格的位置生成箭塔攻击玩家",
+   "flavor_text": "",
+   "params": {
+    "kind": "summon_enemy_turrets",
+    "offset_tiles": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "summon"
+   ],
+   "active": false
+  },
+  {
+   "id": "boiling_frog",
+   "name": "温水煮青蛙",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_battle_start",
+   "target": "player",
+   "description": "战斗开始，每秒损失 5% 最大生命持续 5 秒",
+   "flavor_text": "",
+   "params": {
+    "kind": "timed_max_hp_loss",
+    "max_hp_damage_pct_per_tick": 0.05,
+    "tick_interval_sec": 1,
+    "duration_sec": 5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": true
+  },
+  {
+   "id": "perpetual_motion",
+   "name": "永动机",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "玩家停止移动时扣血，1 秒 2%",
+   "flavor_text": "这个词条本来想叫反物理学家的，被吐槽看不懂",
+   "params": {
+    "kind": "max_hp_loss_while_stationary",
+    "max_hp_damage_pct_per_tick": 0.02,
+    "tick_interval_sec": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": true
+  },
+  {
+   "id": "repay_evil_with_kindness",
+   "name": "以德报怨",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hurt",
+   "target": "enemy",
+   "description": "怪物击中玩家时回复和玩家所扣血量相同血量",
+   "flavor_text": "",
+   "params": {
+    "kind": "heal_attacker_from_damage",
+    "healing_ratio": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "sustain"
+   ],
+   "active": true
+  },
+  {
+   "id": "shared_rise_and_fall",
+   "name": "一荣俱损",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "吃红药的时候有 5% 机率扣 50% 的血",
+   "flavor_text": "",
+   "params": {
+    "kind": "potion_backfire",
+    "chance": 0.05,
+    "max_hp_loss_pct": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "sustain"
+   ],
+   "active": false
+  },
+  {
+   "id": "peach_garden_oath",
+   "name": "桃园结义",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "room_enemies",
+   "description": "玩家回血时怪物回复同等血量",
+   "flavor_text": "桃园结义！杀！闪！",
+   "params": {
+    "kind": "mirror_player_healing",
+    "healing_ratio": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "sustain"
+   ],
+   "active": false
+  },
+  {
+   "id": "left_on_read",
+   "name": "已读不回",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "玩家施加给敌人的攻击均延迟 1.5 秒生效",
+   "flavor_text": "",
+   "params": {
+    "kind": "delay_attack_damage",
+    "delay_sec": 1.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "survivorship_bias",
+   "name": "幸存者偏差",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_kill",
+   "target": "room_enemies",
+   "description": "每有一只怪物死亡，当前房间剩余怪物的减伤提高 5 个百分点，最多提高 25 个百分点",
+   "flavor_text": "",
+   "params": {
+    "kind": "stack_room_enemy_stat",
+    "stat": "damage_reduction",
+    "mode": "add_pct",
+    "value_per_kill": 0.05,
+    "max_value": 0.25
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "defense"
+   ],
+   "active": false
+  },
+  {
+   "id": "carve_the_boat",
+   "name": "刻舟求剑",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "每次攻击怪物，怪物有 20% 概率闪避",
+   "flavor_text": "",
+   "params": {
+    "kind": "enemy_dodge_chance",
+    "chance": 0.2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "evasion"
+   ],
+   "active": true
+  },
+  {
+   "id": "throw_the_fight",
+   "name": "打假拳",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hurt",
+   "target": "player",
+   "description": "被攻击时增加 50% 所受到的伤害",
+   "flavor_text": "打假赛怎么这么难输呢哥们",
+   "params": {
+    "kind": "incoming_hit_damage_multiplier",
+    "multiplier": 1.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage_taken"
+   ],
+   "active": true
+  },
+  {
+   "id": "empty_city",
+   "name": "空城计",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "人物攻击怪物，人物攻击减弱 10%，怪兽攻击增加 5% 持续 10 秒",
+   "flavor_text": "",
+   "params": {
+    "kind": "opposing_attack_stat_changes",
+    "player_attack_pct": -0.1,
+    "enemy_attack_pct": 0.05,
+    "duration_sec": 10
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "quantum_mechanics",
+   "name": "量子力学",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "room_enemies",
+   "description": "怪物可以穿墙",
+   "flavor_text": "",
+   "params": {
+    "kind": "enemy_wall_phasing"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "movement"
+   ],
+   "active": false
+  },
+  {
+   "id": "spin_jump_eyes_closed",
+   "name": "旋转，跳跃，我闭着眼",
+   "polarity": "negative",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "玩家屏幕每隔两秒黑屏一秒",
+   "flavor_text": "",
+   "params": {
+    "kind": "periodic_blackout",
+    "interval_sec": 2,
+    "duration_sec": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "debuff",
+    "fun"
+   ],
+   "active": false
+  },
+  {
+   "id": "fail_exam",
+   "name": "挂科",
+   "polarity": "negative",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_forge_apply",
+   "target": "card",
+   "description": "随机抹去一个其他词条，保留重铸次数。没有其他词条时移除一个空槽。",
+   "flavor_text": "大一时：老师求求你让我毕业吧！毕业时：孩子求求你快毕业吧！",
+   "params": {
+    "kind": "remove_other_affix_or_slot",
+    "remove_affixes": 1,
+    "remove_empty_slots_if_no_other_affixes": 1,
+    "exclude_current_slot": true,
+    "keep_reforges": true,
+    "min_slots": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "forge",
+    "debuff"
+   ],
+   "active": true,
+   "source_description": "刷到本词条后强制随机删除一个已有词条，且词条刷新数量不变，若卡牌没有任何词条则强制删除一个槽位"
+  },
+  {
+   "id": "bear_market_retailer",
+   "name": "熊市里的散户",
+   "polarity": "negative",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_battle_end",
+   "target": "player",
+   "description": "每局结算资源减少为 50%",
+   "flavor_text": "这么一加仓就跌，一减持就涨呢",
+   "params": {
+    "kind": "battle_reward_multiplier",
+    "multiplier": 0.5,
+    "resources": [
+     "gold",
+     "materials"
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "economy",
+    "reward",
+    "debuff"
+   ],
+   "active": true
+  },
+  {
+   "id": "retake_course",
+   "name": "重修",
+   "polarity": "negative",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_forge_apply",
+   "target": "card",
+   "description": "立刻抹去其他词条，重置可用次数，重铸费翻倍。新卡未抽取的槽仍会继续抽取。",
+   "flavor_text": "“大学生重修得上交重修费！”（注：若重修前触发科技哥或挂科则槽位保持现状）",
+   "params": {
+    "kind": "reset_other_affixes",
+    "keep_current_affix": true,
+    "preserve_slot_count": true,
+    "reset_reforges_to": "blank_card_defaults",
+    "reforge_cost_multiplier_add": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "forge",
+    "debuff"
+   ],
+   "active": true,
+   "source_description": "刷到本词条后强制删除卡面已有的词条（除了重修这个词条自身的），词条刷新数量变回白卡数量，且词条刷新价格增加 100%"
+  },
+  {
+   "id": "blind_date",
+   "name": "相亲",
+   "polarity": "negative",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_forge_apply",
+   "target": "player",
+   "description": "刷到本词条后强制扣除 50 金币，若金币不足则强制扣除下次战斗 50% 数值类属性",
+   "flavor_text": "相亲总得请客吃饭吧",
+   "params": {
+    "kind": "gold_or_battle_penalty",
+    "gold_cost": 50,
+    "pending_battle_penalty": {
+     "id": "blind_date_penalty",
+     "stat_mult": -0.5,
+     "remaining_battles": 1
+    }
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "forge",
+    "economy",
+    "debuff"
+   ],
+   "active": true
+  },
+  {
+   "id": "short_holiday",
+   "name": "小长假",
+   "polarity": "negative",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_forge_apply",
+   "target": "shop",
+   "description": "刷到本条后强制令客人类 NPC 出现数量与概率减 20%，持续 30 分钟",
+   "flavor_text": "假期了，回老家探个亲",
+   "params": {
+    "kind": "shop_modifier",
+    "customer_spawn_rate_mult": -0.2,
+    "duration_sec": 1800
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "forge",
+    "economy",
+    "debuff"
+   ],
+   "active": true
+  },
+  {
+   "id": "binbin_is_weak",
+   "name": "这个彬彬就是逊啦",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "英雄因为喝了酒头旁边冒泡，移动方向和玩家操作方向相反，且飘忽不定",
+   "flavor_text": "快哉啊！快哉！",
+   "params": {
+    "kind": "reverse_erratic_movement",
+    "visual_id": "tipsy_bubbles"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "movement"
+   ],
+   "active": false
+  },
+  {
+   "id": "come_here",
+   "name": "你，过来呀！",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_battle_start",
+   "target": "room_enemies",
+   "description": "英雄挑衅怪物，吸引全图怪物火力的同时令怪物数量增加 50%，且怪物攻速提升 100%",
+   "flavor_text": "自从我练了功夫之后看到谁都想过两招",
+   "params": {
+    "kind": "taunt_and_empower_room",
+    "enemy_count_pct": 0.5,
+    "enemy_attack_speed_pct": 1,
+    "taunt_all": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "damage_taken"
+   ],
+   "active": true
+  },
+  {
+   "id": "unsporting",
+   "name": "不讲武德",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "英雄攻击效果变为闪电五连鞭，且英雄受到伤害提升 100%，英雄击中怪物时触发音效改变为“偷袭！”",
+   "flavor_text": "一个左正蹬，一个右鞭腿，很快奥",
+   "params": {
+    "kind": "attack_cosmetics_and_damage_taken",
+    "attack_visual_id": "lightning_whip",
+    "hit_sound_id": "sneak_attack",
+    "damage_taken_pct": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "damage_taken"
+   ],
+   "active": false
+  },
+  {
+   "id": "moral_victory",
+   "name": "精神胜利法",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_hurt",
+   "target": "player",
+   "description": "被敌人直接命中后，头顶弹出金色“赢”字，并播放胜利音效；接下来三秒，对该敌人造成的直接攻击伤害降低 30%",
+   "flavor_text": "",
+   "params": {
+    "kind": "attacker_specific_damage_penalty",
+    "requires_direct_hit": true,
+    "damage_multiplier": 0.7,
+    "duration_sec": 3,
+    "visual_text": "赢",
+    "visual_color": "#FFD700",
+    "sound_id": "victory"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "fairy_descends",
+   "name": "仙女下凡",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "英雄不能攻击，只能通过碰到怪物对怪物造成伤害，每次战斗时触发音效“仙女下凡”且英雄头上一直亮巴啦啦小魔仙光效",
+   "flavor_text": "“仙女下凡”",
+   "params": {
+    "kind": "contact_damage_only",
+    "sound_id": "fairy_descends",
+    "appearance_id": "magical_girl_glow"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "cao_bandit",
+   "name": "曹贼",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "passive_combat",
+   "target": "room",
+   "description": "英雄在任何房间的任何地方每次移动到不同的格子都有 1% 概率在旁边突然刷新一只怪物",
+   "flavor_text": "我笑他们无智无谋...“前面那个有胡子的就是曹贼！”",
+   "params": {
+    "kind": "spawn_enemy_on_tile_change",
+    "chance": 0.01
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "summon"
+   ],
+   "active": false
+  },
+  {
+   "id": "insult_the_designer",
+   "name": "辱骂策划",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_battle_start",
+   "target": "player",
+   "description": "英雄进入战斗后，生命上限变为 1。",
+   "flavor_text": "你敢！",
+   "params": {
+    "kind": "set_max_hp_and_music",
+    "max_hp": 1,
+    "music_id": "tightening_spell"
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "survival"
+   ],
+   "active": true,
+   "source_description": "英雄进入战斗后血量上限变为 1，且局内 BGM 变为紧箍咒"
+  },
+  {
+   "id": "mushroom_lover",
+   "name": "我爱吃蘑菇",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "room",
+   "description": "每五秒在地上生成一颗蘑菇，英雄必须在五秒内踩掉这颗蘑菇，蘑菇的数量超过两颗后本局游戏结束且剥夺英雄本局游戏奖励",
+   "flavor_text": "嘿嘿嘿小精灵...",
+   "params": {
+    "kind": "mandatory_mushroom_pickups",
+    "spawn_interval_sec": 5,
+    "step_on_deadline_sec": 5,
+    "max_uncollected": 2,
+    "forfeit_rewards_on_failure": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "reward"
+   ],
+   "active": false
+  },
+  {
+   "id": "noisy_enemy_choir",
+   "name": "反客为主的喧嚣天籁",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "怪物都开始五音不全的唱歌，靠近怪物一定范围内以每秒 2% 的速度掉血",
+   "flavor_text": "我们也会唱歌，你最好会跳舞",
+   "params": {
+    "kind": "enemy_singing_damage_aura",
+    "max_hp_damage_pct_per_sec": 0.02
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "area"
+   ],
+   "active": false
+  },
+  {
+   "id": "foreigners_can_fly",
+   "name": "外国人能飞",
+   "polarity": "negative",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "on_battle_start",
+   "target": "room_enemies",
+   "description": "进入战斗的前十五秒，图中怪物全都飞起来，免疫近战伤害且远程伤害减半",
+   "flavor_text": "想不到吧，我们也能飞！Hiahiahia！",
+   "params": {
+    "kind": "enemy_flight",
+    "duration_sec": 15,
+    "melee_damage_multiplier": 0,
+    "ranged_damage_multiplier": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "fun",
+    "debuff",
+    "defense"
+   ],
+   "active": false
+  },
+  {
+   "id": "jing_ke",
+   "name": "荆轲",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_hit",
+   "target": "enemy",
+   "description": "正面攻击怪物伤害-50%，侧面与背面攻击怪物伤害+100%",
+   "flavor_text": "",
+   "params": {
+    "kind": "directional_damage",
+    "front_multiplier": 0.5,
+    "side_multiplier": 2,
+    "back_multiplier": 2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "damage"
+   ],
+   "active": false
+  },
+  {
+   "id": "hundred_days_to_exam",
+   "name": "高三一百天",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "player",
+   "description": "玩家初始攻击降低 20%，每次攻击有 20% 概率增加初始攻击的 5% 攻击力以及 1% 攻速，上限 200%",
+   "flavor_text": "拼搏百天，我要考上华清大学！",
+   "params": {
+    "kind": "random_ramping_attack_and_speed",
+    "initial_attack_pct": -0.2,
+    "chance": 0.2,
+    "attack_pct_per_proc": 0.05,
+    "attack_speed_pct_per_proc": 0.01,
+    "max_value": 2
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "damage",
+    "speed"
+   ],
+   "active": true
+  },
+  {
+   "id": "market_correction",
+   "name": "主力尝试回调",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击有 50% 概率增加 100% 本次攻击最终伤害，有 50% 概率减少 100% 本次攻击最终伤害，按次计",
+   "flavor_text": "",
+   "params": {
+    "kind": "random_attack_damage_multiplier",
+    "outcomes": [
+     {
+      "chance": 0.5,
+      "multiplier": 2
+     },
+     {
+      "chance": 0.5,
+      "multiplier": 0
+     }
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "damage"
+   ],
+   "active": true
+  },
+  {
+   "id": "nicotine",
+   "name": "尼古丁",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "增加 100% 攻击力，增加 50% 所受最终伤害，每隔 12 秒移速减半 2 秒",
+   "flavor_text": "雪豹闭嘴",
+   "params": {
+    "kind": "stats_with_periodic_slow",
+    "attack_pct": 1,
+    "damage_taken_pct": 0.5,
+    "slow_period_sec": 12,
+    "slow_duration_sec": 2,
+    "move_speed_multiplier": 0.5
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "damage",
+    "damage_taken"
+   ],
+   "active": true
+  },
+  {
+   "id": "weak_kidneys",
+   "name": "肾虚",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_stat",
+   "target": "player",
+   "description": "攻速增加 100%，攻击力减少 50%",
+   "flavor_text": "腰腿酸软，四肢乏力，感觉身体被掏空",
+   "params": {
+    "kind": "stat_modifiers",
+    "modifiers": [
+     {
+      "stat": "attack_speed",
+      "mode": "add_pct",
+      "value": 1
+     },
+     {
+      "stat": "attack",
+      "mode": "add_pct",
+      "value": -0.5
+     }
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "speed",
+    "damage",
+    "stat"
+   ],
+   "active": true
+  },
+  {
+   "id": "electrician",
+   "name": "电工",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_attack",
+   "target": "enemy",
+   "description": "攻击有 10% 概率附加感电，玩家和怪物都可以穿墙",
+   "flavor_text": "电工老哥得会爬电线杆",
+   "params": {
+    "kind": "shock_and_wall_phasing",
+    "status": "shock",
+    "chance": 0.1,
+    "player_wall_phasing": true,
+    "enemy_wall_phasing": true
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "shock",
+    "movement"
+   ],
+   "active": false
+  },
+  {
+   "id": "internet_addiction",
+   "name": "网瘾",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_room_enter",
+   "target": "player",
+   "description": "每次进入新的房间，玩家有 50% 概率获得任意一项数值类加成 100%，有 50% 概率获得任意一项数值类减益 50%，持续一个房间",
+   "flavor_text": "",
+   "params": {
+    "kind": "random_room_stat",
+    "stat_group": "numeric",
+    "mode": "add_pct",
+    "duration": "room",
+    "outcomes": [
+     {
+      "chance": 0.5,
+      "value": 1
+     },
+     {
+      "chance": 0.5,
+      "value": -0.5
+     }
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "stat",
+    "exploration"
+   ],
+   "active": false
+  },
+  {
+   "id": "kondratiev_cycle",
+   "name": "康波周期",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "on_room_enter",
+   "target": "player",
+   "description": "攻击+100% 和攻击-50% 每六个房间切换一次",
+   "flavor_text": "",
+   "params": {
+    "kind": "cyclic_room_stat",
+    "stat": "attack",
+    "mode": "add_pct",
+    "rooms_per_step": 6,
+    "values": [
+     1,
+     -0.5
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "damage",
+    "exploration"
+   ],
+   "active": false
+  },
+  {
+   "id": "all_in",
+   "name": "梭哈",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "效果类词条的触发概率变为 100%",
+   "flavor_text": "",
+   "params": {
+    "kind": "set_effect_proc_chance",
+    "category": "effect",
+    "chance": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "control",
+    "synergy"
+   ],
+   "active": true
+  },
+  {
+   "id": "steal_the_win",
+   "name": "偷鸡",
+   "polarity": "chaos",
+   "category": "mechanic",
+   "sub_group": "mechanic",
+   "trigger": "passive_combat",
+   "target": "player",
+   "description": "正负面效果类及数值类词条交换针对角色",
+   "flavor_text": "",
+   "params": {
+    "kind": "swap_affix_targets",
+    "polarities": [
+     "positive",
+     "negative"
+    ],
+    "categories": [
+     "effect",
+     "stat"
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "synergy"
+   ],
+   "active": false
+  },
+  {
+   "id": "legendary_gaming",
+   "name": "贪玩传奇",
+   "polarity": "chaos",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_kill",
+   "target": "room_enemies",
+   "description": "怪物攻击力+50%，每只怪物都有 5% 的概率爆出材料一个",
+   "flavor_text": "点一下，玩一年，装 b 不花一分钱",
+   "params": {
+    "kind": "material_drop_and_enemy_stat",
+    "enemy_modifier": {
+     "stat": "attack",
+     "mode": "add_pct",
+     "value": 0.5
+    },
+    "drop_chance": 0.05,
+    "materials": 1
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "reward",
+    "damage_taken"
+   ],
+   "active": true
+  },
+  {
+   "id": "fundraising",
+   "name": "融资",
+   "polarity": "chaos",
+   "category": "meta",
+   "sub_group": "meta",
+   "trigger": "on_battle_end",
+   "target": "player",
+   "description": "若游戏胜利则获得的材料乘五倍，反之则清零",
+   "flavor_text": "我要 IPO！",
+   "params": {
+    "kind": "material_result_multiplier",
+    "victory_multiplier": 5,
+    "non_victory_multiplier": 0
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "reward",
+    "economy"
+   ],
+   "active": true
+  },
+  {
+   "id": "capybara",
+   "name": "卡皮巴拉",
+   "polarity": "chaos",
+   "category": "fun",
+   "sub_group": "fun",
+   "trigger": "special_fun",
+   "target": "player",
+   "description": "玩家外观变为卡皮巴拉，移速-50%，减伤+30%",
+   "flavor_text": "不知道啊，我只是一只可爱的卡皮巴拉",
+   "params": {
+    "kind": "appearance_and_stats",
+    "appearance_id": "capybara",
+    "modifiers": [
+     {
+      "stat": "move_speed",
+      "mode": "add_pct",
+      "value": -0.5
+     },
+     {
+      "stat": "damage_reduction",
+      "mode": "add_pct",
+      "value": 0.3
+     }
+    ]
+   },
+   "exclusive_groups": [],
+   "tags": [
+    "chaos",
+    "fun",
+    "transform",
+    "defense"
+   ],
+   "active": true
+  }
+ ]
+}
