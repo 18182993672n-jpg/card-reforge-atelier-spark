@@ -1,0 +1,270 @@
+{
+  "schema": "video2dsprite.provenance.v1",
+  "tool": "engine_export.py",
+  "version": "0.6.0",
+  "params": {
+    "name": "jump",
+    "formats": [
+      "packed",
+      "png",
+      "webm"
+    ],
+    "maxSide": 448,
+    "cropUnion": false,
+    "fps": null,
+    "loopPolicy": "oneshot",
+    "tiers": [],
+    "resampler": "lanczos",
+    "pixelArt": false,
+    "key": [
+      255,
+      0,
+      255
+    ],
+    "keySource": "registration",
+    "allowKeyResidue": false,
+    "crfWebm": 20,
+    "crfPacked": 16,
+    "sourceSize": null,
+    "sourceAnchor": null,
+    "actionPadding": null,
+    "tickExpansion": null,
+    "engineExport": "3.0.0"
+  },
+  "inputs": [
+    {
+      "path": "frame_000000.png",
+      "sha256": "a321c2f8e73a25f826b407b81ffb60c412387182aa2256d33b158d822b03e229",
+      "bytes": 93321,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000002.png",
+      "sha256": "d26e6aaf5d1f8ef900b7f9bed3afa5bedafbf8b9a0805d66bca437304c87b65c",
+      "bytes": 90536,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000003.png",
+      "sha256": "9da4ea02cd8c890ba6b0ff808e744df9cd8f674f36ea25176bef77b8d6809425",
+      "bytes": 90319,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000005.png",
+      "sha256": "90cc7407b2e9f9943867d774b3df2cb1c498ba015e208f9762f03cdca2f95665",
+      "bytes": 90050,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000006.png",
+      "sha256": "351110e022337bbf3f6d3d9d6a2d7416ea52bec4b304832ab9ece13040346f9f",
+      "bytes": 89965,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000008.png",
+      "sha256": "f8f533c5177b8b770999fd0258bb9c82e1728101697a0f9d14b2daea008b0bc9",
+      "bytes": 89151,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000009.png",
+      "sha256": "91d4e501eb141560f0d179963f1b8c2ed0f5123035056162ff522e493c64cc56",
+      "bytes": 89320,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000010.png",
+      "sha256": "9492268830f6da486a195eb30ae80ee409b90c33329be2b675b2c2a9586765b9",
+      "bytes": 89999,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000012.png",
+      "sha256": "aed3fd3d6f7632e1c47bc570fcae6309ee8bd45b04a2dea80daaf68658cae877",
+      "bytes": 90359,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000013.png",
+      "sha256": "ba8c54d7eedcad62a5a118ad68eed19a4348769627f57f71206ca827fe5ff496",
+      "bytes": 90627,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000014.png",
+      "sha256": "2ef46e7b7c80ca26118205724642a74eb0b8314fdecfa42b292ba856461b3d12",
+      "bytes": 90918,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000015.png",
+      "sha256": "d8095ea3f84ffe70d667b06f2bfae61985e47bd33f0b10acd4f1b111f3c9fe2c",
+      "bytes": 90812,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000017.png",
+      "sha256": "e47e693780246af07cb086b3916cfad74726d36a0ad91693ed057e7ef7295f07",
+      "bytes": 90535,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000018.png",
+      "sha256": "9505864bb5406a0f7e965d4ba6ecfc4ac71ef9725661375f7ebe3706ba506f59",
+      "bytes": 89926,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000019.png",
+      "sha256": "d0372d15d10d02f6d5edbe203c50a606999e7031a6b3acfcea8f83e9ade0766b",
+      "bytes": 89629,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000021.png",
+      "sha256": "95cb455f9b70256c1acd71afda8ae776ce8b45b3a35554aa24fd65b6d574a8c4",
+      "bytes": 87648,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000022.png",
+      "sha256": "4e48addf9b80c1f185b06ee63f9c86a7042299df434e85c9b1609c5598b44daa",
+      "bytes": 87706,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000024.png",
+      "sha256": "a0c0595fc12506a615cc2ac941dfea2fac45d02f67879709f314efccd5d2fb4c",
+      "bytes": 88223,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000025.png",
+      "sha256": "4f3d5a2eb5e16ae13ed8dae928d51dd496e2a5140b6291d5d2bfff6c2ec92c0e",
+      "bytes": 88935,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000026.png",
+      "sha256": "5d126ef517acd1632776798d21996a6feb3001e8fed28e01d9bed669ab987dc4",
+      "bytes": 88435,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000028.png",
+      "sha256": "732224b7362aef4e851a6d0cf5e411909ce1a8aafc15f1e7c59dd2dfd7e310df",
+      "bytes": 87939,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000029.png",
+      "sha256": "bff2fb0375416ffcd42aa0c94bee9161b1b6d1a98958fd33f6b298c34dbd2768",
+      "bytes": 87574,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000030.png",
+      "sha256": "86e33efa2e0ed92e7e60339ce776f9cf27080e0660edad43ef5581e8fe3d46fe",
+      "bytes": 87843,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000031.png",
+      "sha256": "fc2cd4f19279c5c53ab2fd8ec79ff061a10dd19c398517752fc00b21ad12e6e0",
+      "bytes": 88124,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000032.png",
+      "sha256": "0a20cc467fd5fbace7f65e43f8ff2eca67030c68294c05413848cc5696693a39",
+      "bytes": 88882,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000033.png",
+      "sha256": "e3e6a81704be489468d984f52b4fd7b1dc2587012ef3ab8d40810c1186ba2034",
+      "bytes": 90129,
+      "role": "frame"
+    },
+    {
+      "path": "frame_000034.png",
+      "sha256": "d879988538d7c407560991c288e80b28c81f3f73f97d8451df7f591f9ad9f996",
+      "bytes": 93227,
+      "role": "frame"
+    },
+    {
+      "path": "selection.json",
+      "sha256": "6ad9cc4ce54344e8fcef4ec7d6def99f497a3c58a31bb9ace8f7c93649cf349a",
+      "bytes": 6278,
+      "role": "selection"
+    },
+    {
+      "path": "registration.json",
+      "sha256": "5b001274d285d5f9cf250275005038cf8390a54ee12ffd62df60846963ca8167",
+      "bytes": 27818,
+      "role": "registration"
+    },
+    {
+      "path": "review-verdict.json",
+      "sha256": "fd76bb0ab0857ccd77846e92a0ff2f522645f013b6a008186f1472f81bb4dd6f",
+      "bytes": 184,
+      "role": "review"
+    }
+  ],
+  "inputDigest": "315f7f2597ad055958ff1636f77ce7361b9aebac9928e9a0a933679d780ef3cf",
+  "libraries": {
+    "forge_core": "1.1",
+    "forge_matte": "1.1",
+    "forge_av": "1"
+  },
+  "inputDirectory": "../../../../../tmp/character-action-work/jump/registered/frames",
+  "renderer": {
+    "name": "ffmpeg",
+    "version": "8.1.1-full_build-www.gyan.dev"
+  },
+  "selection": {
+    "schema": "forge-frame-selection/v2",
+    "start": 0,
+    "endExclusive": 35,
+    "status": "selected-needs-visual-review",
+    "method": "retime --auto-oneshot: range 0:35, motion 0-34 (35 source frames, 0 static hold frames cut), keys in@6, hold@13, impact@21; 27 frames, 900 ms on 60 Hz ticks",
+    "loopPolicy": "oneshot",
+    "sha256": "6ad9cc4ce54344e8fcef4ec7d6def99f497a3c58a31bb9ace8f7c93649cf349a"
+  },
+  "registration": {
+    "mode": "construction",
+    "registrationSha256": "5b001274d285d5f9cf250275005038cf8390a54ee12ffd62df60846963ca8167",
+    "jobSha256": "cd9573ae4176b0a49b4c89211d4925442d74351ad25c4ea0912ed05e07d93681",
+    "baseSize": [
+      384,
+      448
+    ],
+    "baseAnchor": [
+      192.0,
+      416.0
+    ],
+    "padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sourceSize": [
+      384,
+      448
+    ],
+    "sourceAnchor": [
+      192.0,
+      416.0
+    ]
+  },
+  "review": {
+    "status": "accepted",
+    "reviewedSha256": "6ad9cc4ce54344e8fcef4ec7d6def99f497a3c58a31bb9ace8f7c93649cf349a",
+    "boundTo": "selection",
+    "issues": 0,
+    "sha256": "fd76bb0ab0857ccd77846e92a0ff2f522645f013b6a008186f1472f81bb4dd6f"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "authoredPeriodFrames": 14,
+  "gaitHeuristicPeriodFrames": 27.95965565592235,
+  "window": {
+    "start": 17,
+    "endExclusive": 31,
+    "lastInclusive": 30,
+    "frames": 14,
+    "seconds": 0.7,
+    "files": [
+      "frame_000017.png",
+      "frame_000030.png"
+    ],
+    "step_median": 0.04340174222110593,
+    "max_step_over_median": 1.2597508181748323,
+    "max_step_over_same_phase": 1.0035586269379715,
+    "wrap_ratio": 0.9557354619442492,
+    "wrap_ratio_vs_median_step": 0.7188692648957299,
+    "seam_jump_ratio": 0.3972516336435896,
+    "context_repeat_ratio": 0.3975606743546547,
+    "context_pairs": 5,
+    "strides_global": 0.5007214742658875,
+    "strides": 1,
+    "local_period": 27.971393767036577,
+    "phase_error_frames_local": -13.971393767036577,
+    "tempo_vs_source_pct_global": 99.71182611373108,
+    "tempo_vs_source_pct_local": 99.79566976454699,
+    "nn_lag_median": 7.0,
+    "duplicate_phase_fraction": 0.0,
+    "root_dx_px_per_loop": 0.0,
+    "ground_dy_px_per_loop": 0.0,
+    "root_drift_pct_body": 0.0,
+    "covers": "0.50 strides (partial or irregular)",
+    "step_durations_est": [
+      13.882628890159006
+    ],
+    "steps_sum_vs_frames": null,
+    "step_asymmetry": null,
+    "unusable_frames_touched": [],
+    "two_step_ratio_min_in_window": null,
+    "holds_inside": [],
+    "score": 0.6701977331898568,
+    "classification": {
+      "class": "rejected",
+      "reasons": [
+        "half stride: 14 frames hold one step of the 27.96-frame stride, so the loop would repeat one leg"
+      ],
+      "notes": []
+    }
+  },
+  "seam": {
+    "frames": 14,
+    "seam": 16.398713275812643,
+    "adjacent_median": 23.13540403989472,
+    "adjacent_p95": 26.617925259594664,
+    "adjacent_max": 27.067663650407873,
+    "seam_over_median": 0.7088146482133911,
+    "seam_over_p95": 0.616077816579697,
+    "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+    "mask": "union of visible pixels"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "status": "pass",
+  "method": "engine_export package: forge_matte.matte_qa key-residue gate on every packaged source frame (alpha <= 16 cleared, D18; key from registration, D17); body-bounds and premultiplied seam diagnostics; selection, registration and review bound by sha256; forge_av encoders verify packet counts and keyframes; every encoded file is decoded completely",
+  "notProven": [
+    "Visual identity, contact and gait quality: a low seam ratio or stable bounds do not prove a seamless cycle or a planted foot.",
+    "Playback of the encoded files: run engine_export.py verify to decode them and compare them with the atlas, then validate_animation.py.",
+    "Browser, Safari, WebGL or iPhone playback, decoder throughput and memory on target devices.",
+    "Key-residue thresholds were set on one clip (report v2); unusual keys or costumes need a look."
+  ],
+  "checks": [
+    {
+      "id": "opaque_key_px",
+      "value": 0,
+      "threshold": 0,
+      "status": "pass"
+    },
+    {
+      "id": "outer_ring_spill_fraction",
+      "value": 0.0,
+      "threshold": 0.01,
+      "status": "pass"
+    },
+    {
+      "id": "semitransparent_fraction",
+      "status": "pass",
+      "value": 0.102476,
+      "threshold": null
+    },
+    {
+      "id": "enclosed_key_pockets",
+      "value": 0,
+      "threshold": 0,
+      "status": "pass"
+    },
+    {
+      "id": "blank_frames",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "edge_touch_frames",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "loop_seam_over_p95",
+      "value": 0.616078,
+      "threshold": 1.1,
+      "status": "pass"
+    },
+    {
+      "id": "selection_hashes",
+      "status": "pass",
+      "value": "eea31cee9ca67581c8aeab415a14cd78ea99d00fd14ae96585570cfb329c2659",
+      "threshold": null
+    },
+    {
+      "id": "registration",
+      "status": "pass",
+      "value": "construction",
+      "threshold": null
+    },
+    {
+      "id": "fps_cap",
+      "status": "pass",
+      "value": "20/1",
+      "threshold": "60/1"
+    },
+    {
+      "id": "review_verdict",
+      "status": "pass",
+      "value": "accepted",
+      "threshold": "accepted"
+    },
+    {
+      "id": "full_decode_run.webm",
+      "status": "pass",
+      "value": 14,
+      "threshold": 14
+    },
+    {
+      "id": "full_decode_run-packed.mp4",
+      "status": "pass",
+      "value": 14,
+      "threshold": 14
+    }
+  ],
+  "inputs": [
+    {
+      "path": "frame_000017.png",
+      "sha256": "96cb8af7e658c73dc78f88200b1aa5f37d2a5b84762dbb13d9ca33032ad21c8d",
+      "bytes": 91276
+    },
+    {
+      "path": "frame_000018.png",
+      "sha256": "ee0a3b915900296241372052b44df1667dd84135f4e0f8d32efd37c637977176",
+      "bytes": 92488
+    },
+    {
+      "path": "frame_000019.png",
+      "sha256": "811db2862f877b3d4ae461b6b4cebfbc11ed1f3e2beb28b3a88bf7043eee12e4",
+      "bytes": 93909
+    },
+    {
+      "path": "frame_000020.png",
+      "sha256": "78f2f4f687428569c7745a3ec499dee40d090f0ccd19ee9bd19a1f5233d6f8a4",
+      "bytes": 94887
+    },
+    {
+      "path": "frame_000021.png",
+      "sha256": "09a5fb217c26663ba6dd84f69628c6479f61f88e5272fcade562d093d6a61832",
+      "bytes": 97407
+    },
+    {
+      "path": "frame_000022.png",
+      "sha256": "d6a10b369f2ccc60d2febe6b5ffe04f990c585904abe5b61a38427b46755ff7b",
+      "bytes": 94048
+    },
+    {
+      "path": "frame_000023.png",
+      "sha256": "d88cd40906f349d8f0166dddb3b090025bc9e95fbee94c6db77de55b43534ecb",
+      "bytes": 92081
+    },
+    {
+      "path": "frame_000024.png",
+      "sha256": "c517f15811a44739bbb021d58422d52ab42fc198e41ca4568cc7b1395cd2b178",
+      "bytes": 89971
+    },
+    {
+      "path": "frame_000025.png",
+      "sha256": "bce8c83f1627596c0fb344b29bdaaa747d54ddae73cbf5f10371029651a792fb",
+      "bytes": 89524
+    },
+    {
+      "path": "frame_000026.png",
+      "sha256": "744f6f5d89655303102438fee5c8bf632b97f12342c33b5b5ae5da54911aec90",
+      "bytes": 90171
+    },
+    {
+      "path": "frame_000027.png",
+      "sha256": "9f7298a71d1a1723167cf1871b3fff750e744a0e0c947376e3f2e28c85cefdea",
+      "bytes": 90908
+    },
+    {
+      "path": "frame_000028.png",
+      "sha256": "c93c855fdc6630de5278d5d76446b6763174068362105a067a5b9783323d6af9",
+      "bytes": 92446
+    },
+    {
+      "path": "frame_000029.png",
+      "sha256": "bea93b06a28231c9f644c4f76fbd4163c2664af090741edfad7f102bf4db1daf",
+      "bytes": 89559
+    },
+    {
+      "path": "frame_000030.png",
+      "sha256": "18c092fb1c93af396ee207df8cb1e875864c44e22ceb4d7077cc242868deee1a",
+      "bytes": 89622
+    },
+    {
+      "path": "selection.json",
+      "sha256": "eea31cee9ca67581c8aeab415a14cd78ea99d00fd14ae96585570cfb329c2659",
+      "bytes": 2495
+    },
+    {
+      "path": "registration.json",
+      "sha256": "af8122d17373d50e665aa7c6e8049f75df6600205d65b58cc30e0ab59036138d",
+      "bytes": 32147
+    },
+    {
+      "path": "review-verdict.json",
+      "sha256": "4afe17163c83b515ba38a7309c757c303a9ba0efb7b6129145d8ad1d0467a776",
+      "bytes": 184
+    }
+  ],
+  "outputs": [
+    {
+      "path": "run-poster.png",
+      "sha256": "96cb8af7e658c73dc78f88200b1aa5f37d2a5b84762dbb13d9ca33032ad21c8d",
+      "bytes": 91276
+    },
+    {
+      "path": "run-atlas-00.png",
+      "sha256": "7bbbd189da30920c9caaca40f3d5d5ac35d13323ab4e160dca178497efb5e99a",
+      "bytes": 1273169
+    },
+    {
+      "path": "run.webm",
+      "sha256": "8ae78017f1e69279d08488f62cb565807b6be5cf6dd76533b45dde27904484a1",
+      "bytes": 116135
+    },
+    {
+      "path": "run-packed.mp4",
+      "sha256": "d780deac9c34e2ccc708417d4343511a03991e527988bf11f8821ff6b4e0bfc3",
+      "bytes": 100377
+    }
+  ],
+  "tool": {
+    "name": "engine_export.py",
+    "version": "0.6.0"
+  },
+  "loopRequested": true,
+  "frameCount": 14,
+  "durationSeconds": 0.7,
+  "blankFrames": [],
+  "edgeTouchFrames": [],
+  "boundsBottomSpanPx": 7,
+  "boundsCenterXSpanPx": 12.0,
+  "seamPremultipliedMAE": 0.012466,
+  "adjacentMedianMAE": 0.017745,
+  "seamToMedianRatio": 0.703,
+  "adjacentMaxMAE": 0.021337,
+  "notes": [
+    "Bounds bottom is a contact-drift proxy, not a tracked foot/root.",
+    "A similar first/last frame does not prove a seamless cycle or stable identity.",
+    "Airborne poses may legitimately change bottom position; review at runtime scale."
+  ],
+  "keyResidue": {
+    "key": [
+      255,
+      0,
+      255
+    ],
+    "framesMeasured": 14,
+    "opaqueKeyPx": 0,
+    "framesWithOpaqueKey": [],
+    "maxOuterRingSpillFraction": 0.0,
+    "framesOverRingSpill": [],
+    "maxSemitransparentFraction": 0.102476,
+    "minSemitransparentFraction": 0.095454,
+    "enclosedKeyPockets": 0,
+    "keyHuedPx": 0,
+    "limits": {
+      "opaqueKeyPx": 0,
+      "outerRingSpillFraction": 0.01
+    },
+    "thresholds": {
+      "key_tolerance": 48.0,
+      "spill_threshold": 20.0,
+      "min_pocket_area": 16,
+      "opaque_alpha": 128,
+      "spill_hue_balance": 0.5,
+      "alpha_floor": 16
+    },
+    "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced; each frame measured on a copy with alpha <= 16 cleared, so invisible resampling halo is not counted (D18)"
+  },
+  "allowKeyResidue": false,
+  "keySource": "registration",
+  "seamReport": {
+    "frames": 14,
+    "seam": 3.892159,
+    "adjacent_median": 5.491081,
+    "adjacent_p95": 6.317642,
+    "adjacent_max": 6.424385,
+    "seam_over_median": 0.708815,
+    "seam_over_p95": 0.616078,
+    "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first"
+  }
+}

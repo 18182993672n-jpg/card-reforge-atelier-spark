@@ -1,0 +1,333 @@
+{
+  "masterSha256": "de261c123bf4bb4e73b29a56736c826b509f5932c7a7b53939afb0535537f483",
+  "artSource": "Original illustration, animated as raster layers with authored poses",
+  "forgeRevision": "25203d03900b46b444bdd72a75768c33d1895ad6",
+  "sourceSize": [
+    384,
+    448
+  ],
+  "sourceAnchor": [
+    192,
+    416
+  ],
+  "facing": "left",
+  "actions": {
+    "idle": {
+      "frames": 36,
+      "durationMs": 1800,
+      "loop": true,
+      "events": [],
+      "seam": {
+        "frames": 36,
+        "seam": 2.366354,
+        "adjacent_median": 2.081162,
+        "adjacent_p95": 3.529767,
+        "adjacent_max": 3.694978,
+        "seam_over_median": 1.137035,
+        "seam_over_p95": 0.670399,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "mask": "union of visible pixels"
+      },
+      "matte": "warn",
+      "matteChecks": [
+        {
+          "id": "opaque_key_px",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "enclosed_key_pockets",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "outer_ring_spill_fraction",
+          "status": "pass",
+          "value": 0.0,
+          "threshold": 0.01
+        },
+        {
+          "id": "flips_per_frame_pair",
+          "status": "warn",
+          "value": 42.8972,
+          "threshold": 5.7
+        }
+      ]
+    },
+    "walk": {
+      "frames": 20,
+      "durationMs": 1000,
+      "loop": true,
+      "events": [],
+      "seam": {
+        "frames": 20,
+        "seam": 7.84562,
+        "adjacent_median": 14.430491,
+        "adjacent_p95": 17.939221,
+        "adjacent_max": 22.660528,
+        "seam_over_median": 0.543683,
+        "seam_over_p95": 0.437344,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "mask": "union of visible pixels"
+      },
+      "matte": "warn",
+      "matteChecks": [
+        {
+          "id": "opaque_key_px",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "enclosed_key_pockets",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "outer_ring_spill_fraction",
+          "status": "pass",
+          "value": 0.0,
+          "threshold": 0.01
+        },
+        {
+          "id": "flips_per_frame_pair",
+          "status": "warn",
+          "value": 8.2373,
+          "threshold": 5.7
+        }
+      ]
+    },
+    "run": {
+      "frames": 14,
+      "durationMs": 700,
+      "loop": true,
+      "events": [],
+      "seam": {
+        "frames": 14,
+        "seam": 16.398713,
+        "adjacent_median": 23.135404,
+        "adjacent_p95": 26.617925,
+        "adjacent_max": 27.067664,
+        "seam_over_median": 0.708815,
+        "seam_over_p95": 0.616078,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "mask": "union of visible pixels"
+      },
+      "matte": "needs-visual-review",
+      "matteChecks": [
+        {
+          "id": "opaque_key_px",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "enclosed_key_pockets",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "outer_ring_spill_fraction",
+          "status": "pass",
+          "value": 0.0,
+          "threshold": 0.01
+        },
+        {
+          "id": "flips_per_frame_pair",
+          "status": "pass",
+          "value": 5.439,
+          "threshold": 5.7
+        }
+      ]
+    },
+    "attack": {
+      "frames": 42,
+      "durationMs": 700,
+      "loop": false,
+      "events": [
+        {
+          "name": "in",
+          "atMs": 0,
+          "frame": 0
+        },
+        {
+          "name": "hit",
+          "atMs": 267,
+          "frame": 16
+        },
+        {
+          "name": "custom:recover",
+          "atMs": 467,
+          "frame": 28
+        },
+        {
+          "name": "end",
+          "atMs": 700,
+          "frame": 41
+        }
+      ],
+      "seam": null,
+      "matte": "needs-visual-review",
+      "matteChecks": [
+        {
+          "id": "opaque_key_px",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "enclosed_key_pockets",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "outer_ring_spill_fraction",
+          "status": "pass",
+          "value": 0.0,
+          "threshold": 0.01
+        },
+        {
+          "id": "flips_per_frame_pair",
+          "status": "pass",
+          "value": 4.8529,
+          "threshold": 5.7
+        }
+      ]
+    },
+    "jump": {
+      "frames": 27,
+      "durationMs": 900,
+      "loop": false,
+      "events": [
+        {
+          "name": "in",
+          "atMs": 0,
+          "frame": 0
+        },
+        {
+          "name": "custom:takeoff",
+          "atMs": 200,
+          "frame": 6
+        },
+        {
+          "name": "in",
+          "atMs": 200,
+          "frame": 6
+        },
+        {
+          "name": "custom:apex",
+          "atMs": 433,
+          "frame": 13
+        },
+        {
+          "name": "hold",
+          "atMs": 433,
+          "frame": 13
+        },
+        {
+          "name": "custom:land",
+          "atMs": 700,
+          "frame": 21
+        },
+        {
+          "name": "impact",
+          "atMs": 700,
+          "frame": 21
+        },
+        {
+          "name": "end",
+          "atMs": 900,
+          "frame": 26
+        }
+      ],
+      "seam": null,
+      "matte": "needs-visual-review",
+      "matteChecks": [
+        {
+          "id": "opaque_key_px",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "enclosed_key_pockets",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "outer_ring_spill_fraction",
+          "status": "pass",
+          "value": 0.0,
+          "threshold": 0.01
+        },
+        {
+          "id": "flips_per_frame_pair",
+          "status": "pass",
+          "value": 5.4118,
+          "threshold": 5.7
+        }
+      ]
+    },
+    "hurt": {
+      "frames": 15,
+      "durationMs": 500,
+      "loop": false,
+      "events": [
+        {
+          "name": "in",
+          "atMs": 0,
+          "frame": 0
+        },
+        {
+          "name": "impact",
+          "atMs": 133,
+          "frame": 4
+        },
+        {
+          "name": "custom:recover",
+          "atMs": 300,
+          "frame": 9
+        },
+        {
+          "name": "end",
+          "atMs": 500,
+          "frame": 14
+        }
+      ],
+      "seam": null,
+      "matte": "needs-visual-review",
+      "matteChecks": [
+        {
+          "id": "opaque_key_px",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "enclosed_key_pockets",
+          "status": "pass",
+          "value": 0,
+          "threshold": 0
+        },
+        {
+          "id": "outer_ring_spill_fraction",
+          "status": "pass",
+          "value": 0.0,
+          "threshold": 0.01
+        },
+        {
+          "id": "flips_per_frame_pair",
+          "status": "pass",
+          "value": 5.2083,
+          "threshold": 5.7
+        }
+      ]
+    }
+  }
+}

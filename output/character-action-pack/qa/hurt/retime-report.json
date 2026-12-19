@@ -1,0 +1,372 @@
+{
+  "schema": "video2dsprite.retime_report.v1",
+  "tool": {
+    "name": "retime",
+    "version": "0.6.0"
+  },
+  "frames": {
+    "directory": "../registered/frames",
+    "count": 25,
+    "fps": "20/1"
+  },
+  "kind": "hurt",
+  "policy": "oneshot",
+  "source": "auto-oneshot range 0:25",
+  "map": null,
+  "cadence": null,
+  "timeline": [
+    {
+      "frame": 0,
+      "sourceIndex": 0,
+      "startMs": 0,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 0
+    },
+    {
+      "frame": 1,
+      "sourceIndex": 2,
+      "startMs": 33,
+      "durationMs": 34,
+      "ticks": 2,
+      "startTick": 2
+    },
+    {
+      "frame": 2,
+      "sourceIndex": 3,
+      "startMs": 67,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 4
+    },
+    {
+      "frame": 3,
+      "sourceIndex": 5,
+      "startMs": 100,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 6
+    },
+    {
+      "frame": 4,
+      "sourceIndex": 6,
+      "startMs": 133,
+      "durationMs": 34,
+      "ticks": 2,
+      "startTick": 8
+    },
+    {
+      "frame": 5,
+      "sourceIndex": 8,
+      "startMs": 167,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 10
+    },
+    {
+      "frame": 6,
+      "sourceIndex": 10,
+      "startMs": 200,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 12
+    },
+    {
+      "frame": 7,
+      "sourceIndex": 11,
+      "startMs": 233,
+      "durationMs": 34,
+      "ticks": 2,
+      "startTick": 14
+    },
+    {
+      "frame": 8,
+      "sourceIndex": 13,
+      "startMs": 267,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 16
+    },
+    {
+      "frame": 9,
+      "sourceIndex": 15,
+      "startMs": 300,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 18
+    },
+    {
+      "frame": 10,
+      "sourceIndex": 17,
+      "startMs": 333,
+      "durationMs": 34,
+      "ticks": 2,
+      "startTick": 20
+    },
+    {
+      "frame": 11,
+      "sourceIndex": 19,
+      "startMs": 367,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 22
+    },
+    {
+      "frame": 12,
+      "sourceIndex": 20,
+      "startMs": 400,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 24
+    },
+    {
+      "frame": 13,
+      "sourceIndex": 22,
+      "startMs": 433,
+      "durationMs": 34,
+      "ticks": 2,
+      "startTick": 26
+    },
+    {
+      "frame": 14,
+      "sourceIndex": 24,
+      "startMs": 467,
+      "durationMs": 33,
+      "ticks": 2,
+      "startTick": 28
+    }
+  ],
+  "events": [
+    {
+      "name": "in",
+      "atMs": 0,
+      "frame": 0,
+      "tick": 0
+    },
+    {
+      "name": "impact",
+      "atMs": 133,
+      "frame": 4,
+      "tick": 8
+    },
+    {
+      "name": "custom:recover",
+      "atMs": 300,
+      "frame": 9,
+      "tick": 18
+    },
+    {
+      "name": "end",
+      "atMs": 500,
+      "frame": 14,
+      "tick": 30
+    }
+  ],
+  "suggestedContact": {
+    "outputFrame": 4,
+    "sourceIndex": 6,
+    "atMs": 133,
+    "score": 57.0,
+    "method": "largest reach: how far the body box extends left, right or up beyond the first selected frame"
+  },
+  "rules": [],
+  "auto": {
+    "onset": 1,
+    "settle": 24,
+    "first": 0,
+    "holds": [],
+    "cutFrames": 0,
+    "sourceFrames": 25,
+    "activeStep": 4.5431,
+    "outputFps": "30/1",
+    "tickHz": 60,
+    "ticksPerFrame": 2,
+    "keys": [
+      {
+        "name": "impact",
+        "frame": 4,
+        "tick": 8,
+        "holdFrames": 1
+      }
+    ],
+    "durationMs": 500,
+    "motionSteps": [
+      0.0,
+      15.005,
+      15.285,
+      15.885,
+      23.168,
+      28.526,
+      20.973,
+      7.217,
+      9.916,
+      10.729,
+      10.407,
+      18.774,
+      24.311,
+      25.304,
+      21.71,
+      12.08,
+      6.99,
+      8.057,
+      8.555,
+      8.052,
+      6.248,
+      5.14,
+      6.174,
+      6.994,
+      7.496
+    ],
+    "pose": [
+      0.0,
+      15.005,
+      22.794,
+      30.214,
+      42.083,
+      57.068,
+      65.535,
+      66.739,
+      66.501,
+      64.778,
+      62.068,
+      54.451,
+      42.856,
+      31.096,
+      25.99,
+      25.348,
+      24.171,
+      22.259,
+      19.88,
+      17.475,
+      15.872,
+      14.239,
+      11.647,
+      7.61,
+      0.121
+    ]
+  },
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "retime --auto-oneshot: range 0:25, motion 0-24 (25 source frames, 0 static hold frames cut), keys impact@4; 15 frames, 500 ms on 60 Hz ticks",
+    "notProven": [
+      "foot contact, sliding and ground penetration",
+      "hand, hair, scarf or prop identity drift between frames",
+      "art quality, anatomy and facing",
+      "left/right alternation beyond the pixel evidence reported here"
+    ],
+    "checks": [
+      {
+        "id": "durations-sum",
+        "status": "pass",
+        "value": 500,
+        "threshold": 500
+      },
+      {
+        "id": "integer-durations",
+        "status": "pass",
+        "value": 33,
+        "threshold": 1
+      },
+      {
+        "id": "policy-rules",
+        "status": "pass",
+        "value": [
+          "none for this kind"
+        ]
+      },
+      {
+        "id": "visual-review",
+        "status": "needs-visual-review",
+        "value": null
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../registered/frames/frame_000000.png",
+        "sha256": "a321c2f8e73a25f826b407b81ffb60c412387182aa2256d33b158d822b03e229",
+        "bytes": 93321
+      },
+      {
+        "path": "../registered/frames/frame_000002.png",
+        "sha256": "09153ebaac99bfa6ea76d70d72dac39f4cc89cb549e2e4300ed49396308b0157",
+        "bytes": 91197
+      },
+      {
+        "path": "../registered/frames/frame_000003.png",
+        "sha256": "9f065dd5a40babb08a7a67969b899bbb1ae2cf2ad35733e116eb09e6f10a7916",
+        "bytes": 90913
+      },
+      {
+        "path": "../registered/frames/frame_000005.png",
+        "sha256": "f4ee3f4ec59142098079753191128509f91f0ccb019ab76b027db5dbfec98b54",
+        "bytes": 88604
+      },
+      {
+        "path": "../registered/frames/frame_000006.png",
+        "sha256": "7e3ba5ab29fcfae7659eeecbbf3d14a1d1ad7cbf3f8b6c4c5c78749ba279a23e",
+        "bytes": 88463
+      },
+      {
+        "path": "../registered/frames/frame_000008.png",
+        "sha256": "be7f4ccbb6be58dcae3c89b15e5fb72992bbe34adc6153f1e2c46e7408c4d568",
+        "bytes": 88118
+      },
+      {
+        "path": "../registered/frames/frame_000010.png",
+        "sha256": "9bedafdeec28f337a1b8768b3edab78685f5652e8c8d0449aa7ddbdb3355c5ab",
+        "bytes": 87963
+      },
+      {
+        "path": "../registered/frames/frame_000011.png",
+        "sha256": "0ed3f09ac21e57b246865993696029495f9cc22e3114f2f6bfb92b727114880e",
+        "bytes": 87935
+      },
+      {
+        "path": "../registered/frames/frame_000013.png",
+        "sha256": "e370aed14a089d71e128bf5b3691afeb5b5fa365710c7df23560d97e7efb53b2",
+        "bytes": 89434
+      },
+      {
+        "path": "../registered/frames/frame_000015.png",
+        "sha256": "d84eadc50511a0a54e3c751c8a614574abba89e2410d64910e547aae49acd68d",
+        "bytes": 90122
+      },
+      {
+        "path": "../registered/frames/frame_000017.png",
+        "sha256": "e445035b29d25999cfb4d93c15691975bb83c5063ea0159ca650ce6343f30a49",
+        "bytes": 90310
+      },
+      {
+        "path": "../registered/frames/frame_000019.png",
+        "sha256": "cd0d6f6d5c5aa9f0ef8085a33228f2059bb74bdec9736af10af80d5bee525220",
+        "bytes": 91471
+      },
+      {
+        "path": "../registered/frames/frame_000020.png",
+        "sha256": "3c7a2c033bfbfbae5d9fc6244c49f76b1736adbf43fa772c0eda035dca4f91ff",
+        "bytes": 93289
+      },
+      {
+        "path": "../registered/frames/frame_000022.png",
+        "sha256": "1e2e19b2d6d19e83183fea2d261e873d52ce596e1558e7d736150beac1cc7559",
+        "bytes": 93394
+      },
+      {
+        "path": "../registered/frames/frame_000024.png",
+        "sha256": "28cd48dccca6191389e00e273631c9a8f7eb8321a82801d4ae2a0cab80107362",
+        "bytes": 93186
+      }
+    ],
+    "outputs": [
+      {
+        "path": "selection.json",
+        "sha256": "d1460fb80e6e22011e28e42428dfe347ed0d51711ec180b55f2e02cb70ab38e9",
+        "bytes": 4398
+      }
+    ],
+    "tool": {
+      "name": "retime",
+      "version": "0.6.0"
+    }
+  }
+}
