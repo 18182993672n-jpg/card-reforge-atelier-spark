@@ -18,3 +18,5 @@ export_credentials.cfg
 Codex/local/
 .DS_Store
 Thumbs.db
+/tmp/character-action-work/
+/tmp/walk-kit/

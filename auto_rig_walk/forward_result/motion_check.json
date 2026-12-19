@@ -1,0 +1,22 @@
+{
+  "duration_seconds": 3.6,
+  "step_count": 6,
+  "root_forward_distance_px": 210,
+  "initial_scale": 0.65,
+  "final_scale": 0.95,
+  "sampled_poses": 241,
+  "max_flipped_triangles": 0,
+  "root_motion_included": true,
+  "animation_loop": false,
+  "browser_check": {
+    "page_errors": 0,
+    "webgl_errors": 0,
+    "max_vertex_difference_px": 3.1e-05,
+    "replay_verified": true
+  },
+  "godot_static_check": {
+    "valid_tracks": 21,
+    "keys_per_track": 181,
+    "engine_runtime_tested": false
+  }
+}
