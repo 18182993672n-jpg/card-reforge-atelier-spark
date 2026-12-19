@@ -1,0 +1,111 @@
+{
+  "order_bonus": 24,
+  "orders": [
+    "effect",
+    "mechanic",
+    "stat",
+    "fun",
+    "meta"
+  ],
+  "capital": 240,
+  "blanks": {
+    "3": 30,
+    "5": 65,
+    "8": 115
+  },
+  "roll": 6,
+  "risk": [
+    0.12,
+    0.28,
+    0.5
+  ],
+  "visitors": {
+    "interval": 7,
+    "browse": 1.5,
+    "budget": [
+      125,
+      425
+    ],
+    "chances": [
+      1,
+      0.88,
+      0.48,
+      0.19,
+      0.06
+    ],
+    "rates": [
+      0.8,
+      1,
+      1.2,
+      1.5,
+      2
+    ],
+    "likes": [
+      "stat",
+      "effect",
+      "mechanic",
+      "fun"
+    ]
+  },
+  "monster": {
+    "slime": [
+      42,
+      32,
+      8
+    ],
+    "bat": [
+      34,
+      47,
+      9
+    ],
+    "shroom": [
+      47,
+      21,
+      10
+    ],
+    "mole": [
+      72,
+      25,
+      14
+    ],
+    "stag": [
+      380,
+      23,
+      16
+    ],
+    "snake": [
+      52,
+      28,
+      11
+    ],
+    "wolf": [
+      50,
+      54,
+      10
+    ],
+    "spider": [
+      55,
+      48,
+      10
+    ]
+  },
+  "hero": {
+    "max_hp": 110,
+    "move_speed": 92,
+    "attack": 16,
+    "attack_speed": 2.7,
+    "crit_rate": 0.1,
+    "crit_damage": 1.5,
+    "damage_reduction": 0,
+    "evasion": 0.04,
+    "lifesteal": 0,
+    "damage_taken": 1
+  },
+  "drops": {
+    "kill": 6,
+    "cache": 35,
+    "win": 80,
+    "plate": 4,
+    "copy": 1
+  }
+}
