@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://36fisuemj2fu"
+
+[deps]
+
+files=["res://orders.order.translation", "res://orders.initial.translation", "res://orders.rerolled.translation", "res://orders.gained.translation", "res://orders.mean.translation", "res://orders.improved.translation", "res://orders.failures.translation", "res://orders.negative.translation", "res://orders.negative.translation", "res://orders.other.translation", "res://orders.other.translation"]
+
+source_file="res://orders.csv"
+dest_files=["res://orders.order.translation", "res://orders.initial.translation", "res://orders.rerolled.translation", "res://orders.gained.translation", "res://orders.mean.translation", "res://orders.improved.translation", "res://orders.failures.translation", "res://orders.negative.translation", "res://orders.negative.translation", "res://orders.other.translation", "res://orders.other.translation"]
+
+[params]
+
+compress=true
+delimiter=0
