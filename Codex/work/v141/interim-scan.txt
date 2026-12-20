@@ -1,0 +1,14 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+HIDDEN 1 frame=102 at=(534, 608) color=(0.0902, 0.0824, 0.102, 1)
+HIDDEN 1 frame=277 at=(751, 360) color=(1, 0.8431, 0.6824, 1)
+HIDDEN 1 frame=292 at=(717, 580) color=(0.5294, 0.3765, 0.2784, 1)
+HIDDEN 1 frame=293 at=(718, 588) color=(0.0902, 0.0824, 0.102, 1)
+HIDDEN 1 frame=296 at=(606, 587) color=(0.0902, 0.0824, 0.102, 1)
+HIDDEN 1 frame=297 at=(846, 584) color=(0.0902, 0.0824, 0.102, 1)
+ROOM 1 frames=1..482 seed=1708 events={ "enter": 23, "wind": 61, "clash": 88, "tell": 124, "bloom": 259, "dodge": 286, "ward": 392 } result={ "uid": 1, "mark": "dash", "won": true, "time": 16.0666666666666, "normal": 36, "fan": 30, "echo": 0, "perfect": 3, "parries": 0, "absorbed": 12, "dashes": 3, "hp": 95, "kills": 1, "enemies": 1 } clear=true errors=
+ROOM 2 frames=485..911 seed=1709 events={ "enter": 23, "wind": 61, "dodge": 76, "clash": 88, "tell": 106, "guards": 214, "echo": 240, "ward": 262 } result={ "uid": 1, "mark": "fan", "won": true, "time": 14.2333333333333, "normal": 68, "fan": 51, "echo": 14, "perfect": 4, "parries": 0, "absorbed": 12, "dashes": 4, "hp": 106, "kills": 3, "enemies": 3 } clear=true errors=
+ROOM 3 frames=914..1197 seed=1705 events={ "enter": 23, "wind": 61, "dodge": 86, "clash": 88, "tell": 107, "guards": 125, "ward": 237 } result={ "uid": 1, "mark": "ward", "won": true, "time": 9.46666666666664, "normal": 24, "fan": 21, "echo": 0, "perfect": 4, "parries": 0, "absorbed": 18, "dashes": 4, "hp": 81, "kills": 2, "enemies": 2 } clear=true errors=
+PROJECTILE samples=5388 coincident=571 hidden=78
+DUELS frames=1199 FAILED=1

@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+package: name='com.starlit.forge.spark' versionCode='16' versionName='0.15.0-playtest' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+launchable-activity: name='com.godot.game.GodotApp'  label='卡牌词条重铸大师·星火' icon=''
+native-code: 'arm64-v8a' 'armeabi-v7a'
+SparkAtelier.exe: PE32+ executable (GUI) x86-64 (stripped to external PDB), for MS Windows
+SparkAtelier.apk archive ok
+SparkAtelier.zip archive ok
+Windows embedded PCK 41031444
+Codex/local/v15/../v15/mac/卡牌词条重铸大师 · 星火.app: valid on disk
+Codex/local/v15/../v15/mac/卡牌词条重铸大师 · 星火.app: satisfies its Designated Requirement

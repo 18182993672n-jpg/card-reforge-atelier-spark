@@ -1,0 +1,7 @@
+Source files 210 rigs 66 WAV 23 fonts ['type/Body.otf', 'type/Story.ttf', 'type/Title.ttf']
+Byte-identical to Opal 90 others ['art/plates.png', 'audio/chime.wav', 'audio/resonate.wav', 'audio/ward.wav', 'type/Story.ttf']
+Version 0.15.0
+Android entries 204 code 35 required files 70 OFL, rules, rigs, audio, font data, plates and cover OK
+macOS entries 203 code 35 required files 70 OFL, rules, rigs, audio, font data, plates and cover OK
+Windows entries 203 code 35 required files 70 OFL, rules, rigs, audio, font data, plates and cover OK
+No tests, authoring tools, signing keys or save files matched the name checks.

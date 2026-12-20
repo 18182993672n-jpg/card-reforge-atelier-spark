@@ -1,0 +1,16 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+Movie Maker mode enabled, recording movie at 30 FPS...
+WARNING: Current available space on disk is low (3.95 GiB). MovieWriter will fail during movie recording if the disk runs out of available space.
+     at: begin (servers/movie_writer/movie_writer.cpp:110)
+ROOM 1 frames=19..500 seed=1708 events={ "enter": 23, "wind": 61, "clash": 88, "tell": 124, "bloom": 259, "dodge": 286, "ward": 392 } result={ "uid": 1, "mark": "dash", "won": true, "time": 16.0666666666666, "normal": 36, "fan": 30, "echo": 0, "perfect": 3, "parries": 0, "absorbed": 12, "dashes": 3, "hp": 95, "kills": 1, "enemies": 1 } clear=true errors=
+ROOM 2 frames=566..992 seed=1709 events={ "enter": 23, "wind": 61, "dodge": 76, "clash": 88, "tell": 106, "guards": 214, "echo": 240, "ward": 262 } result={ "uid": 1, "mark": "fan", "won": true, "time": 14.2333333333333, "normal": 68, "fan": 51, "echo": 14, "perfect": 4, "parries": 0, "absorbed": 12, "dashes": 4, "hp": 106, "kills": 3, "enemies": 3 } clear=true errors=
+ROOM 3 frames=1058..1341 seed=1705 events={ "enter": 23, "wind": 61, "dodge": 86, "clash": 88, "tell": 107, "guards": 125, "ward": 237 } result={ "uid": 1, "mark": "ward", "won": true, "time": 9.46666666666664, "normal": 24, "fan": 21, "echo": 0, "perfect": 4, "parries": 0, "absorbed": 18, "dashes": 4, "hp": 82, "kills": 2, "enemies": 2 } clear=true errors=
+DUELS frames=1388 FAILED=0
+----------------
+Done recording movie at path: Codex/local/v15/combat.avi
+1395 frames at 30 FPS (movie length: 00:00:46), recorded in 00:00:51 (90% of real-time speed).
+CPU time: 7.35 seconds (average: 5.27 ms/frame)
+GPU time: 0.00 seconds (average: 0.00 ms/frame)
+----------------

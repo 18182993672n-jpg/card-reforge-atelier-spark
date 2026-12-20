@@ -1,0 +1,9 @@
+No errors detected in compressed data of BlindTest.zip.
+Spark.mp4 stream|codec_name=h264|duration=46.500000|nb_frames=1395
+stream|codec_name=aac|duration=46.500000|nb_frames=2181
+Blind/1A.mp4 stream|codec_name=h264|duration=6.000000|nb_frames=180
+Blind/1B.mp4 stream|codec_name=h264|duration=6.000000|nb_frames=180
+Blind/2A.mp4 stream|codec_name=h264|duration=6.000000|nb_frames=180
+Blind/2B.mp4 stream|codec_name=h264|duration=6.000000|nb_frames=180
+Blind/3A.mp4 stream|codec_name=h264|duration=6.000000|nb_frames=180
+Blind/3B.mp4 stream|codec_name=h264|duration=6.000000|nb_frames=180

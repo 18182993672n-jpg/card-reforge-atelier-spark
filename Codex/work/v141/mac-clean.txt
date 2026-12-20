@@ -1,0 +1,26 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+Using "default" pen tablet driver...
+OpenGL debugging not supported!
+Shader 'CanvasSdfShaderGLES3' SHA256: d2ee5600e77200b912a5bf96dcf0aa635b319146e12b705283fc6a6224e7da19
+Shader 'SkeletonShaderGLES3' SHA256: 33658ee8981cccec8650d930b17246276f4819f218daabf318b911d0a08bd971
+Shader 'ParticlesShaderGLES3' SHA256: 174b8f91ad1b4f75f542e3c4b2f91b30b017865543c00f25eaaa2eb4443a4454
+Shader 'ParticlesCopyShaderGLES3' SHA256: 19f80e2bcaf8af08a3c3ceb5094cf99f10c08e983141878b3807e7a6091c4ee4
+Shader 'CopyShaderGLES3' SHA256: 4961d4dca13cd7df78a0d8d416714b8804feb658457d242234169059f0894c4f
+Shader 'CubemapFilterShaderGLES3' SHA256: 4c16259e24e00c96f04f7a3f45134ad6613afbb8705351b4ec57d697298b367a
+Shader 'GlowShaderGLES3' SHA256: e6d75eae67449d5a15a2d05a04f11dc8935bade272ee0b3ee9ecb4ea7c83b47e
+Shader 'PostShaderGLES3' SHA256: fb8dbad0b452513f7567ebab2a472cc7998bf308f4da6d27934739f1f564bc31
+Shader 'CanvasShaderGLES3' SHA256: 2ac8566021e38ddd9b28bc4b7d2e1f7fba279ccbf629ddd1f4a799b95da5f67d
+Shader 'CanvasOcclusionShaderGLES3' SHA256: 03eec6a0086549de733a4a335f2d60e6374a6950c5f33f4db7227b27cfd555b4
+Shader 'SceneShaderGLES3' SHA256: fc6f5a04ca7119188656491fb9b40accd8eef639f28ac7198330a9538f900c5a
+Shader 'SkyShaderGLES3' SHA256: 84315550169209f1caf0ab0388e64de5f83be6fa9ff7869a330da9bc86abd298
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+CORE API HASH: 0
+EDITOR API HASH: 0
+Loaded system CA certificates
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"

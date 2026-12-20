@@ -1,5 +1,7 @@
 # 《卡牌词条重铸大师》 Shared Project Memory (AGENTS.md)
 
+**当前开发入口**　[星火 0.15 交接说明](docs/HANDOFF.md) · [Godot 4.3 工程](Codex/outputs/Spark/project.godot)。下方 game/、旧工具路径和早期人员分工属于历史记录。当前版本的交易、战斗与存档测试从 Spark 目录运行 python3 tools/verify.py --godot godot --window。
+
 ## Project Goal
 - Build **《卡牌词条重铸大师》** into a high-craft 2D Hi-Bit Pixel Art indie game targeting **TapTap (Android + PC/Steam)** using **Godot 4.3 (GDScript)** + pure-JSON data-driven architecture.
 - Core Loop: Buy Blank Card (3/5/8 slots) -> Roll/Reforge Affixes -> Finalize Card -> Sell in Shop to NPC Customers OR Equip & Dungeon Expedition -> Earn Gold & Materials -> Craft again.
@@ -64,3 +66,11 @@
 - 2026-12-19 | Codex + Company Codex | 逐风 0.11 Codex/outputs/Stride。三向 66 份彩色网格，tools/rear.py 可重建背面，art/company.gd、motion.gd 和 cast.gd 负责分部动画与出手表现。74 项动作测试及既有玩法、跨幕、地图和触控检查通过。
 
 - 2026-12-19 | Codex + Company Codex | 星纹 0.12 Codex/outputs/Opal。四枚刻印、追踪、引导重铸和实际概率预览。tests/marks.gd、temper.gd、touch_marks.gd 及原有回归通过，见 PLAYTEST.md。
+
+- 2026-12-20 | Codex | 归灯 0.13 开发工程 Codex/outputs/Lantern，基于独立保留的 Opal 0.12。萤的三封委托、逐槽刻印概率、同卡试打归因、飞牌与护盾反馈、删槽初抽记录修复。桌面独立 lantern-v1 双档，Android 新包名 com.starlit.forge.lantern。Godot 4.3 下在工程中运行 python3 tools/verify.py --godot godot --window。设计见 docs/director-013.md，实测见 Codex/work/v13/README.md。真人首局、安卓真机与 Windows 实测仍待安排。
+
+- 2026-12-20 | Codex | 星火 0.14 在 Codex/outputs/Spark，保留归灯 0.13。新手指引、施法动作、精准闪避、寻灯试炼、旅人来信与场景缓存。桌面双档 spark-v1，Android com.starlit.forge.spark。Godot 4.3 下用 python3 tools/verify.py --godot godot --window。测试记录与待验证项见 Codex/work/v14/README.md。手机模拟器的结果不能当作真机验收。
+
+- 2026-12-20 | Codex | 星火 0.14.1 延续 Spark 存档与安卓包名，versionCode 15。首领各有独立徽记，地面预警按威胁和命中时间排序。修改卡胚后运行 godot --script res://tools/plates.gd 重建图集。完整图形复测含逐帧检查，详见 Codex/work/v141/README.md。
+
+- 2026-12-20 | Codex | 最新开发版为星火 0.15（Codex/outputs/Spark，versionCode 16）。最后六次有战斗的远征存入 spark-v1 双档，重练从房间入口快照建立内存副本。保持制卡试打、远征重练与正式进度相互隔离。Godot 4.3 下 python3 tools/verify.py --godot godot --window 跑 33 项检查。流程、脚本对照和设备风险见 Codex/work/v15/README.md。六人首局和静音识别仍需真人。

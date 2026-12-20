@@ -1,0 +1,84 @@
+0.15.0 first start
+Physical size: 1080x2400
+Override size: 540x1200
+Both synthetic slots preserved after emulator reboot
+MemTotal:        2025916 kB
+MemFree:          298708 kB
+MemAvailable:    1229344 kB
+ 02:41:34 up 0 min,  0 users,  load average: 2.09, 0.48, 0.16
+4
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Status: ok
+LaunchState: COLD
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 17518
+WaitTime: 17534
+Complete
+2333
+  mCurrentFocus=Window{7d8afc9 u0 com.starlit.forge.spark/com.godot.game.GodotApp}
+At journal before retry
+b02c8a6a8b93cb0e282f0f040679bb11ecb6b24dcc6513641306adccfed8a3db  spark-v1.0
+3a4335401b7e284882e010a3ae05e1a5c68126467dad4eb017de90c111434c2e  spark-v1.1
+After leaving retry
+b02c8a6a8b93cb0e282f0f040679bb11ecb6b24dcc6513641306adccfed8a3db  spark-v1.0
+3a4335401b7e284882e010a3ae05e1a5c68126467dad4eb017de90c111434c2e  spark-v1.1
+Return from home
+  mCurrentFocus=Window{5a8eae1 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 2554
+WaitTime: 2562
+Complete
+2333
+Save digests unchanged after resume
+Force stop and cold start
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Status: ok
+LaunchState: COLD
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 4650
+WaitTime: 4791
+Complete
+5449
+Save digests unchanged after restart
+  mCurrentFocus=Window{bf01b6 u0 com.starlit.forge.spark/com.godot.game.GodotApp}
+ANR and crash events in current log for com.starlit.forge.spark
+       0
+Save digests unchanged after return to journal
+Second trip to HOME
+  mCurrentFocus=Window{ad926bb u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 356
+WaitTime: 361
+Complete
+5449
+ 02:47:24 up 6 min,  0 users,  load average: 6.02, 12.40, 6.89
+ 02:47:40 up 6 min,  0 users,  load average: 4.91, 11.84, 6.79
+Save digests unchanged after second resume
+  mCurrentFocus=Window{bf01b6 u0 com.starlit.forge.spark/com.godot.game.GodotApp}
+ANR and crash events in current log for com.starlit.forge.spark
+       0
+Third trip to HOME. Repeat first wait of 5 seconds.
+  mCurrentFocus=Window{ad926bb u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 337
+WaitTime: 341
+Complete
+5449
+ 02:48:03 up 7 min,  0 users,  load average: 3.86, 11.04, 6.66
+ 02:48:15 up 7 min,  0 users,  load average: 3.42, 10.71, 6.60
+Save digests unchanged after third resume and journal navigation
+  mCurrentFocus=Window{bf01b6 u0 com.starlit.forge.spark/com.godot.game.GodotApp}
+ANR and crash events in current log for com.starlit.forge.spark
+       0

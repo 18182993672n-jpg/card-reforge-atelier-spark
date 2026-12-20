@@ -1,6 +1,10 @@
 # 卡牌词条重铸大师 · Codex 工程与试玩包
 
-最新试玩为星纹 0.12。[Windows](https://github.com/kunkun-11/card-reforge-atelier/releases/download/v0.12.0/OpalAtelier.exe) · [安卓](https://github.com/kunkun-11/card-reforge-atelier/releases/download/v0.12.0/OpalAtelier.apk) · [玩法](outputs/Opal/README.md) · [测试安排](outputs/Opal/PLAYTEST.md)。
+开发版为[星火 0.15](outputs/Spark/README.md)，在旅人来信与寻灯试炼之外，账簿可以逐房重练最近六次远征的战斗。见[连续远征、存档和平台复测](work/v15/README.md)。上一补丁优化制卡渲染、地面预警和敌弹可见性。[补丁实测](work/v141/README.md)。[复测及平台限制](work/v14/README.md)。
+
+上一开发版为[归灯 0.13](outputs/Lantern/README.md)，支持守灯人委托、逐槽刻印概率对照与同卡试打战报。见[试玩验收](work/v13/README.md)。
+
+当前公开下载为星纹 0.12。[Windows](https://github.com/kunkun-11/card-reforge-atelier/releases/download/v0.12.0/OpalAtelier.exe) · [安卓](https://github.com/kunkun-11/card-reforge-atelier/releases/download/v0.12.0/OpalAtelier.apk) · [玩法](outputs/Opal/README.md) · [测试安排](outputs/Opal/PLAYTEST.md)。
 
 上一版为逐风 0.11。[Windows](https://github.com/kunkun-11/card-reforge-atelier/releases/download/v0.11.0/StrideAtelier.exe) · [安卓](https://github.com/kunkun-11/card-reforge-atelier/releases/download/v0.11.0/StrideAtelier.apk) · [动作实录](outputs/Stride.mp4) · [源码](https://github.com/kunkun-11/card-reforge-atelier/releases/download/v0.11.0/StrideAtelier-Source.zip)。
 

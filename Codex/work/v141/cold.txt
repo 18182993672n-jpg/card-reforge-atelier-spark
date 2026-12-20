@@ -1,0 +1,24 @@
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Status: ok
+LaunchState: COLD
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 2499
+WaitTime: 2510
+Complete
+7855
+Cold start 2 verified both saves
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Status: ok
+LaunchState: COLD
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 1789
+WaitTime: 1799
+Complete
+7920
+Cold start 3 verified both saves
+12-20 02:10:29.157  7557  7604 E godot   : USER WARNING: Failed to load cached shader, recompiling.
+12-20 02:10:30.936  7557  7604 I godot   : OpenGL API OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc)) - Compatibility - Using Device: Google (Google Inc. (Go
+12-20 02:11:57.361  7855  7885 E godot   : USER WARNING: Failed to load cached shader, recompiling.
+12-20 02:11:57.664  7855  7885 I godot   : OpenGL API OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc)) - Compatibility - Using Device: Google (Google Inc. (Go
+12-20 02:12:08.833  7920  7945 E godot   : USER WARNING: Failed to load cached shader, recompiling.
+12-20 02:12:09.303  7920  7945 I godot   : OpenGL API OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc)) - Compatibility - Using Device: Google (Google Inc. (Go

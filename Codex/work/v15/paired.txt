@@ -1,0 +1,9 @@
+3 active  clears=29/30  median_net=954  median_net_per_minute=330.84  stops={'3/7': 1}
+3 movement only  clears=21/30  median_net=954  median_net_per_minute=256.02  stops={'3/4': 6, '1/4': 2, '2/2': 1}
+  paired clears=21  active=171.07s  movement only=201.43s  median within-pair saving=39.47s  faster=21
+5 active  clears=29/30  median_net=919  median_net_per_minute=344.46  stops={'2/2': 1}
+5 movement only  clears=26/30  median_net=919  median_net_per_minute=292.41  stops={'3/4': 3, '1/2': 1}
+  paired clears=26  active=160.12s  movement only=188.58s  median within-pair saving=29.73s  faster=26
+8 active  clears=29/30  median_net=869  median_net_per_minute=340.26  stops={'2/2': 1}
+8 movement only  clears=25/30  median_net=869  median_net_per_minute=292.05  stops={'3/4': 2, '2/5': 1, '2/2': 1, '1/7': 1}
+  paired clears=25  active=157.40s  movement only=182.43s  median within-pair saving=26.14s  faster=25

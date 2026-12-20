@@ -1,0 +1,205 @@
+=== import ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+=== run ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+30000 draws [14938, 5945, 9117]
+active affixes 119
+CHECKS=279 FAILED=0
+=== marks ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+fan predicted 0.44210526315789 measured 0.417
+dash predicted 0.99789473684211 measured 0.997
+ward predicted 0.11052631578947 measured 0.116
+sale predicted 0 measured 0
+3 slots /1000 [271, 278, 111, 108] any 634
+5 slots /1000 [550, 519, 278, 259] any 922
+8 slots /1000 [786, 755, 525, 469] any 960
+MARKS=48 FAILED=0
+=== temper ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+effect predicted 0.47032474804031 observed 0.46333333333333
+mechanic predicted 0.60450819672131 observed 0.61
+stat predicted 0.47032474804031 observed 0.474
+fun predicted 0.25339366515837 observed 0.256
+meta predicted 0.4180602006689 observed 0.42133333333333
+TEMPER PASS
+=== forecast ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+fan  [0.99542857142857, 0.99542857142857, 0.99542857142857, 0.99542857142857, 0.21, 0.99542857142857, 0.99542857142857, 0.99542857142857]
+fan effect [0.99759398496241, 0.99759398496241, 0.99759398496241, 0.99759398496241, 0.44210526315789, 0.99759398496241, 0.99759398496241, 0.99759398496241]
+fan stat [0.99759398496241, 0.99759398496241, 0.99759398496241, 0.99759398496241, 0.11052631578947, 0.99759398496241, 0.99759398496241, 0.99759398496241]
+fan grid cross-check us 91745
+dash grid cross-check us 58558
+ward grid cross-check us 110209
+sale grid cross-check us 140049
+FORECAST=98 FAILED=0
+=== lantern ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+3 SAVED DELIVERIES  gold=419  sales=554
+LANTERN=72 FAILED=0
+=== migration ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+MIGRATION=11 FAILED=0
+=== loop ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+shop gold=284 dust=0 sales=74 active=fan
+expedition gold=309 dust=4 sales=74 active=fan
+lantern gold=354 dust=4 sales=234 active=
+LOOP=39 FAILED=0
+=== trial ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+ward { "uid": 1, "mark": "ward", "won": true, "time": 5.07999999999998, "normal": 7, "fan": 5, "echo": 0, "perfect": 0, "parries": 0, "absorbed": 0, "dashes": 2, "hp": 110, "kills": 4, "enemies": 4 }
+fan { "uid": 1, "mark": "fan", "won": true, "time": 5.11999999999998, "normal": 6, "fan": 7, "echo": 0, "perfect": 0, "parries": 0, "absorbed": 0, "dashes": 2, "hp": 110, "kills": 4, "enemies": 4 }
+TRIAL=17 FAILED=0
+=== movement ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+MOVEMENT=74 FAILED=0
+=== fx ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+FX=31608 FAILED=0
+=== campaign ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+CAMPAIGN=130 FAILED=0
+=== paths ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+3 CHAPTERS x 100 SEEDS, 297 LAYOUTS, CHECKS=28772 FAILED=0
+=== advice ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+0 predicted 0.994 observed 0.9935
+1 predicted 0.21 observed 0.207
+2 predicted 0.1848 observed 0.18475
+3 predicted 0.21 observed 0.215
+ADVICE FAILED=0
+=== orders ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+3,effect,251,249,47,2.413655,121,0,120,1485,129,-884
+3,mechanic,330,170,66,8.041176,104,0,89,1731,81,-364
+3,stat,247,253,60,4.695652,134,0,118,1780,135,-592
+3,fun,160,340,57,3.241176,179,0,175,2236,165,-1134
+3,meta,208,292,48,3.482877,141,0,146,1757,146,-740
+5,effect,331,169,32,3.538462,96,0,113,1340,56,-742
+5,mechanic,424,76,26,8.526316,52,0,52,803,24,-155
+5,stat,341,159,30,10.339623,99,0,102,1494,57,150
+5,fun,251,249,29,6.578313,142,0,176,2314,73,-676
+5,meta,300,200,28,5.710000,109,0,139,1460,61,-318
+8,effect,405,95,22,12.136842,69,0,80,1409,15,-256
+8,mechanic,462,38,13,14.578947,32,0,36,566,2,-12
+8,stat,407,93,20,16.451613,68,0,74,1414,19,116
+8,fun,330,170,15,9.682353,119,0,137,1852,33,-206
+8,meta,385,115,17,7.721739,77,0,94,990,21,-102
+=== balance ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+3 avgNet=34.456 loss=30 browse=0.89899506644519 unreachable2x=0 bossWins=50 median=11.6399999999998
+5 avgNet=51.272 loss=23 browse=0.91869636212625 unreachable2x=16 bossWins=46 median=10.8799999999999
+8 avgNet=78.648 loss=26 browse=0.79447647840532 unreachable2x=53 bossWins=48 median=7.31999999999993
+=== decisions ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+3 slots ready=0 n=729 first=15.37% best=19.91% better=135
+3 slots ready=1 n=271 first=53.48% best=99.19% better=166
+5 slots ready=0 n=450 first=20.50% best=21.98% better=26
+5 slots ready=1 n=550 first=80.82% best=99.47% better=272
+8 slots ready=0 n=214 first=19.61% best=19.72% better=1
+8 slots ready=1 n=786 first=92.01% best=99.53% better=204
+DECISIONS FAILED=0
+=== handling ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+DASH fps=20 moved=(62.3999, 0)
+DASH fps=24 moved=(62.40002, 0)
+DASH fps=30 moved=(62.39998, 0)
+DASH fps=45 moved=(62.39993, 0)
+DASH fps=60 moved=(62.39999, 0)
+DASH fps=90 moved=(62.40015, 0)
+DASH fps=120 moved=(62.39999, 0)
+CHAPTER 1 threats=223 peak shots=19 result={ "uid": 1, "mark": "dash", "won": true, "time": 16.0666666666666, "normal": 36, "fan": 30, "echo": 0, "perfect": 3, "parries": 0, "absorbed": 12, "dashes": 3, "hp": 95, "kills": 1, "enemies": 1 }
+CHAPTER 2 threats=114 peak shots=6 result={ "uid": 1, "mark": "fan", "won": true, "time": 14.2333333333333, "normal": 68, "fan": 51, "echo": 14, "perfect": 4, "parries": 0, "absorbed": 12, "dashes": 4, "hp": 106, "kills": 3, "enemies": 3 }
+CHAPTER 3 threats=108 peak shots=21 result={ "uid": 1, "mark": "ward", "won": true, "time": 9.46666666666664, "normal": 24, "fan": 21, "echo": 0, "perfect": 4, "parries": 0, "absorbed": 18, "dashes": 4, "hp": 81, "kills": 2, "enemies": 2 }
+HANDLING=499 FAILED=0
+=== oath ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+OATH 1 follow=true lit=2 hp=95 time=17.8666666666667 gold=32 dust=5 
+OATH 1 follow=false lit=0 hp=68 time=16.5 gold=6 dust=4 
+OATH 2 follow=true lit=3 hp=79 time=14.7666666666666 gold=129 dust=9 
+OATH 2 follow=false lit=0 hp=69 time=13.6666666666666 gold=91 dust=7 
+OATH 3 follow=true lit=3 hp=68.5 time=10.6 gold=233 dust=13 
+OATH 3 follow=false lit=0 hp=220 time=7.76666666666665 gold=181 dust=10 
+OATH=118 FAILED=0
+=== lessons ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+LESSONS=1403 slots=30 prices=12 FAILED=0
+=== warnings ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+WARNINGS=145 FAILED=0
+=== touch ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+TOUCH=36 FAILED=0
+=== touch_marks ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+TOUCH MARKS=14 FAILED=0
+=== touch_lantern ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+TOUCH LANTERN=31 FAILED=0
+=== touch_intro ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+TOUCH INTRO=11 FAILED=0
+=== touch_oath ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+TOUCH OATH=12 FAILED=0
+=== duels ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+ROOM 1 frames=1..482 seed=1708 events={ "enter": 23, "wind": 61, "clash": 88, "tell": 124, "bloom": 259, "dodge": 286, "ward": 392 } result={ "uid": 1, "mark": "dash", "won": true, "time": 16.0666666666666, "normal": 36, "fan": 30, "echo": 0, "perfect": 3, "parries": 0, "absorbed": 12, "dashes": 3, "hp": 95, "kills": 1, "enemies": 1 } clear=true errors=
+ROOM 2 frames=485..911 seed=1709 events={ "enter": 23, "wind": 61, "dodge": 76, "clash": 88, "tell": 106, "guards": 214, "echo": 240, "ward": 262 } result={ "uid": 1, "mark": "fan", "won": true, "time": 14.2333333333333, "normal": 68, "fan": 51, "echo": 14, "perfect": 4, "parries": 0, "absorbed": 12, "dashes": 4, "hp": 106, "kills": 3, "enemies": 3 } clear=true errors=
+ROOM 3 frames=914..1197 seed=1705 events={ "enter": 23, "wind": 61, "dodge": 86, "clash": 88, "tell": 107, "guards": 125, "ward": 237 } result={ "uid": 1, "mark": "ward", "won": true, "time": 9.46666666666664, "normal": 24, "fan": 21, "echo": 0, "perfect": 4, "parries": 0, "absorbed": 18, "dashes": 4, "hp": 81, "kills": 2, "enemies": 2 } clear=true errors=
+PROJECTILE samples=5388 coincident=0 hidden=0
+DUELS frames=1199 FAILED=0
+=== backdrop ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+BACKDROP cover original=7 cached=7 mean_channel_delta=0.00533924971117
+BACKDROP shop original=5278 cached=801 mean_channel_delta=0.00659781916321
+BACKDROP fight original=864 cached=658 mean_channel_delta=0.0033999985516
+BACKDROP pause original=1434 cached=1228 mean_channel_delta=0.00000438458032
+BACKDROP forge original=4230 cached=433 mean_channel_delta=0.00464921431233
+BACKDROP draft original=3772 cached=638 mean_channel_delta=0.00255396942108
+BACKDROP FAILED=0
+=== surfaces ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+SURFACES=128 FAILED=0
+=== atelier_motion ===
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+Passed 30/30 (including import)

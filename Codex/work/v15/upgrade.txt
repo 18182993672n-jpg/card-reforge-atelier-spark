@@ -1,0 +1,15 @@
+Codex/local/v15/dist/SparkAtelier.apk: 1 file pushed, 0 skipped. 65.5 MB/s (69749361 bytes in 1.016s)
+Performing Push Install
+Success
+    versionCode=16 minSdk=21 targetSdk=34
+    versionName=0.15.0-playtest
+0.14.1 to 0.15.0: original single save unchanged on install
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Status: ok
+LaunchState: COLD
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 9974
+WaitTime: 10157
+Complete
+6148
+Existing save preserved on cold start

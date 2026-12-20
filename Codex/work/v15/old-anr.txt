@@ -1,0 +1,1 @@
+12-20 02:34:32.330   513  4604 I am_anr  : [0,3624,com.starlit.forge.spark,849919558,Input dispatching timed out (1f3ebcc com.starlit.forge.spark/com.godot.game.GodotApp (server) is not responding. Waited 5011ms for MotionEvent)]

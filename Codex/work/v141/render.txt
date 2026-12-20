@@ -1,0 +1,10 @@
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+OpenGL API 4.1 Metal - 88.1 - Compatibility - Using Device: Apple - Apple M1
+
+BACKDROP cover original=7 cached=7 mean_channel_delta=0.00733071475655
+BACKDROP shop original=5278 cached=801 mean_channel_delta=0.00806127529137
+BACKDROP fight original=864 cached=658 mean_channel_delta=0.00408757728251
+BACKDROP pause original=1438 cached=1232 mean_channel_delta=0.00000436685083
+BACKDROP forge original=4230 cached=433 mean_channel_delta=0.0080271592785
+BACKDROP draft original=3772 cached=638 mean_channel_delta=0.00496354037555
+BACKDROP FAILED=0

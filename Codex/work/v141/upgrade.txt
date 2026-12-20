@@ -1,0 +1,15 @@
+dist/SparkAtelier.apk: 1 file pushed, 0 skipped. 56.9 MB/s (69732836 bytes in 1.168s)
+Performing Push Install
+Success
+    versionCode=15 minSdk=21 targetSdk=34
+    versionName=0.14.1-playtest
+Both save files unchanged after install
+Starting: Intent { cmp=com.starlit.forge.spark/com.godot.game.GodotApp }
+Status: ok
+LaunchState: COLD
+Activity: com.starlit.forge.spark/com.godot.game.GodotApp
+TotalTime: 12133
+WaitTime: 12280
+Complete
+7557
+Both save files unchanged after resume
